@@ -1,121 +1,46 @@
-# AI Market Research System
+# McKinsey AI Market Research Engine
 
-An agent-based AI market research application that automates research planning, web search, evidence extraction, evidence validation, market analysis, and report generation.
+An agentic market research and executive brief generation system powered by **LangGraph**, **FastAPI**, **Groq LLMs**, **Neon PostgreSQL**, and an **Express.js** frontend proxy.
 
-## Features
+## 1. Business Problem & Product Goal
+Manual market research requires gathering web sources, verifying claims against excerpts, separating confirmed evidence from statements needing review, and compiling an executive brief. This application automates that workflow end-to-end with citations, structured sections, PDF export, and database persistence.
 
-- **Research planning:** Breaks a research question into focused research tasks.
-- **Web search:** Finds relevant sources using Tavily.
-- **Evidence extraction:** Extracts claims and supporting information from research sources.
-- **Evidence validation:** Classifies evidence as accepted, needs review, or rejected.
-- **Market analysis:** Aggregates accepted evidence into findings, trends, and charts.
-- **Report generation:** Generates a structured research report with citations.
-- **PDF export:** Produces a downloadable PDF report.
+## 2. System Architecture & 9-Stage AI Workflow
+- **Frontend (`Frontend/server.js`, `Frontend/public/`, `Frontend/app/api/research/route.js`):** Serves the UI and proxies requests to the FastAPI backend.
+- **Backend (`main.py`, `schemas.py`):** Exposes FastAPI endpoints for running research jobs, checking results, and downloading PDFs.
+- **LangGraph Pipeline (`langgraph_runner.py`, `workflow/`, `agents/`, `services/`):**
+  1. Research Planning
+  2. Source Discovery
+  3. Evidence Extraction
+  4. Evidence Validation
+  5. Semantic Support Verification
+  6. Research Analysis and Aggregation
+  7. Research Report Generation
+  8. PDF Generation (`services/pdf.py`)
+  9. Artifact Persistence (`workflow/db.py`, `storage/`)
 
-## Architecture
+## 3. Tools, Data Sources & Environment Variables
+- **LLM Provider:** Groq (`openai/gpt-oss-120b`, `openai/gpt-oss-20b`, `qwen/qwen3.8-27b`)
+- **Search & Retrieval:** Search API (`TAVILY_API_KEY`) + web fetching/credibility checks (`services/fetch.py`, `services/credibility.py`)
+- **Persistence:** Neon PostgreSQL (`POSTGRES_URL`) + LangGraph checkpointing
+- Copy `.env.example` to `.env` for local runs; never commit real secrets.
 
-The application uses six agents:
+## 4. How to Run Locally (PowerShell)
+Backend (FastAPI on port 8000):
+`.\.venv\Scripts\Activate.ps1`
+`.\.venv\Scripts\python.exe -m uvicorn main:app --host 127.0.0.1 --port 8000`
 
-1. Planner
-2. Search
-3. Extract
-4. Validate
-5. Aggregate
-6. Report
+Frontend (Express on port 3000):
+`cd Frontend`
+`npm install`
+`node server.js`
 
-Supporting services handle language-model access, web-page fetching, source credibility, chart generation, and PDF creation.
+## 5. Evaluation, Reliability & Known Limitations
+- Automated unit and workflow tests live in `test_*.py`.
+- Evidence is tracked with IDs (`[E1]`, `[E2]`, ...) and unverified claims are separated for consultant review.
+- Free-tier Groq rate limits (`429`) can trigger cooldowns and graceful fallbacks (such as skipping chart extraction or wording checks while still generating a draft PDF). Free web hosting tiers may also cold-start after idle periods and use ephemeral local disk, so rely on Neon PostgreSQL for persistence.
 
-## Technology Stack
-
-- Python
-- Google Gemini API
-- Tavily Search API
-- Pydantic
-- Matplotlib
-- Plotly
-- ReportLab
-
-## Project Setup
-
-### 1. Clone or download the project
-
-Open a terminal in the project directory.
-
-### 2. Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-Activate it on Windows PowerShell:
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure environment variables
-
-Create a `.env` file in the project root:
-
-```env
-GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=your_gemini_model
-TAVILY_API_KEY=your_tavily_api_key
-```
-
-Replace the example values with your own credentials.
-
-**Never commit or share your actual `.env` file.**
-
-## Run the Application
-
-Example:
-
-```bash
-python orchestrator.py "Artificial Intelligence market opportunities and challenges in India" --geography India --timeframe "2025-2030" --industry "Artificial Intelligence"
-```
-
-The orchestrator executes the research pipeline and generates the report.
-
-## Output
-
-Generated files are stored under `storage/`:
-
-- `storage/jobs/` — Research plans, validated evidence, reports, and run summaries.
-- `storage/reports/` — Generated PDF reports.
-- `storage/charts/` — Generated chart images.
-
-## Testing
-
-Run the offline regression tests:
-
-```bash
-python test_report_rules.py
-python test_text_cleaning.py
-python test_report_snapshot.py
-python test_aggregate_rules.py
-python test_aggregate_competitors.py
-python test_pdf.py
-python test_charts.py
-```
-
-Some additional `test_*_ai.py` tests call external APIs and may require valid API keys and internet access.
-
-Compile the application:
-
-```bash
-python -m compileall -q orchestrator.py schemas.py agents services
-```
-
-## Important Notes
-
-- Only accepted evidence is used for the main findings and charts.
-- Evidence requiring review is kept separate from accepted findings.
-- Generated research reports should be reviewed before being used for business decisions or publication.
-- Market estimates and forecasts depend on the sources collected and are not independently guaranteed to be accurate.
+## 6. Submission Links
+- **GitHub Repository:** https://github.com/Akash-0012/mckinsey-ai-market-research-engine
+- **Live Working Product Demo:** Pending deployment
+- **Demo Video (Google Drive):** Pending recording

@@ -1,52 +1,93 @@
-﻿# McKinsey AI Market Research Engine
+<div align="center">
 
-An agentic market research and executive brief generation system powered by **LangGraph**, **FastAPI**, **Groq LLMs**, **Neon PostgreSQL**, and an **Express.js** frontend proxy.
+# McKinsey AI Market Research & Strategy Engine
 
-## 1. Business Problem & Product Goal
-Manual market research requires gathering web sources, verifying claims against excerpts, separating confirmed evidence from statements needing review, and compiling an executive brief. This application automates that workflow end-to-end with citations, structured sections, PDF export, and database persistence.
+**Turn a business research prompt into a structured, 12-section strategic brief using live web search, a multi-agent LangGraph workflow, Groq LLMs, Neon PostgreSQL, and ReportLab PDF export.**
 
-## 2. System Architecture & 9-Stage AI Workflow
-- **Frontend (`Frontend/server.js`, `Frontend/public/`, `Frontend/app/api/research/route.js`):** Serves the UI and proxies requests to the FastAPI backend.
-- **Backend (`main.py`, `schemas.py`):** Exposes FastAPI endpoints for running research jobs, checking results, and downloading PDFs.
-- **LangGraph Pipeline (`langgraph_runner.py`, `workflow/`, `agents/`, `services/`):**
-  1. Research Planning
-  2. Source Discovery
-  3. Evidence Extraction
-  4. Evidence Validation
-  5. Semantic Support Verification
-  6. Research Analysis and Aggregation
-  7. Research Report Generation
-  8. PDF Generation (`services/pdf.py`)
-  9. Artifact Persistence (`workflow/db.py`, `storage/`)
+[![Live App](https://img.shields.io/badge/Live%20App-Vercel-000000?style=for-the-badge)](https://mckinsey-ai-market-research-engine-beta.vercel.app/)
+[![Demo Video](https://img.shields.io/badge/Demo%20Video-Google%20Drive-4285F4?style=for-the-badge)](https://drive.google.com/file/d/1RqSxV6iYUBraAJwa5GuN9wQOtFiQyxYJ/view?usp=sharing)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge)](https://github.com/Akash-0012/mckinsey-ai-market-research-engine)
 
-## 3. Tools, Data Sources & Environment Variables
-- **LLM Provider:** Groq (`openai/gpt-oss-120b`, `openai/gpt-oss-20b`, `qwen/qwen3.8-27b`)
-- **Search & Retrieval:** Search API (`TAVILY_API_KEY`) + web fetching/credibility checks (`services/fetch.py`, `services/credibility.py`)
-- **Persistence:** Neon PostgreSQL (`POSTGRES_URL`) + LangGraph checkpointing
-- Copy `.env.example` to `.env` for local runs; never commit real secrets.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square)
+![Express](https://img.shields.io/badge/Express-Frontend-339933?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-Agents-FF6F00?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq-LLMs-F55036?style=flat-square)
+![Neon PostgreSQL](https://img.shields.io/badge/Neon-PostgreSQL-4169E1?style=flat-square)
 
-## 4. How to Run Locally (PowerShell)
-Backend (FastAPI on port 8000):
-`.\.venv\Scripts\Activate.ps1`
-`.\.venv\Scripts\python.exe -m uvicorn main:app --host 127.0.0.1 --port 8000`
+</div>
 
-Frontend (Express on port 3000):
-`cd Frontend`
-`npm install`
-`node server.js`
+---
 
-## 5. Evaluation, Reliability & Known Limitations
-- Automated unit and workflow tests live in `test_*.py`.
-- Evidence is tracked with IDs (`[E1]`, `[E2]`, ...) and unverified claims are separated for consultant review.
-- Free-tier Groq rate limits (`429`) can trigger cooldowns and graceful fallbacks (such as skipping chart extraction or wording checks while still generating a draft PDF). Free web hosting tiers may also cold-start after idle periods and use ephemeral local disk, so rely on Neon PostgreSQL for persistence.
+## Project Links
 
-## 6. Submission Links
-- **GitHub Repository:** https://github.com/Akash-0012/mckinsey-ai-market-research-engine
-- **Live Working Product Demo:** Pending deployment
-- **Demo Video (Google Drive):** Pending recording
+| Deliverable | Link |
+| :--- | :--- |
+| **Live App** | https://mckinsey-ai-market-research-engine-beta.vercel.app/ |
+| **GitHub Repository** | https://github.com/Akash-0012/mckinsey-ai-market-research-engine |
+| **Demo Video (Google Drive)** | https://drive.google.com/file/d/1RqSxV6iYUBraAJwa5GuN9wQOtFiQyxYJ/view?usp=sharing |
 
+---
 
-## Live Deployment & Demo Links
-- **Live App:** https://mckinsey-ai-market-research-engine-beta.vercel.app/
-- **GitHub Repository:** https://github.com/Akash-0012/mckinsey-ai-market-research-engine
-- **Demo Video (Google Drive):** https://drive.google.com/file/d/1RqSxV6iYUBraAJwa5GuN9wQOtFiQyxYJ/view?usp=sharing
+## Overview & Business Problem
+
+Manual market research across sizing, competition, strategic frameworks, financials, and risk takes days of fragmented desk work. This project automates that workflow into a guided web experience where users enter a research question, target market, geography, optional timeframe, and optional competitors to generate a structured consulting report and downloadable PDF.
+
+- **Domain & Function:** Corporate strategy, market intelligence, product planning, and growth research
+- **Target Users:** Strategy consultants, founders, product managers, analysts, and business researchers
+- **Inputs:** Research question, target market, geography, optional timeframe, and optional competitors
+- **Outputs:** Structured 12-section consulting brief in the web UI, persisted job/report records in Neon PostgreSQL, and a ReportLab PDF report
+
+### 12 Sections in the Generated Brief
+1. **Executive Strategy Synthesis** — Core takeaways, positioning, and priority recommendations
+2. **Market Sizing & TAM** — TAM, SAM, SOM estimates, growth drivers, and market outlook
+3. **Competitive Landscape** — Key competitors, differentiation, and market dynamics
+4. **Customer Personas** — Target segments, pain points, and adoption triggers
+5. **Industry Trends (5-Year)** — Macro, technology, and regulatory shifts
+6. **SWOT & Porter's Five Forces** — Internal capabilities and external market forces
+7. **Pricing Strategy (3-Tier)** — Tiered pricing and monetization models
+8. **Go-To-Market (GTM) Plan** — Channels, partnerships, and launch sequencing
+9. **Customer Journey Mapping** — Key stages from awareness to retention
+10. **Financial Modeling (3-Year)** — Revenue projections, unit economics, and margin assumptions
+11. **Risk Assessment (15 Risks)** — Market, operational, and regulatory risks with mitigations
+12. **Market Entry Strategy (12-Month)** — Phased execution roadmap
+
+---
+
+## System Architecture & Agent Workflow
+
+```text
++-----------------------------------------------------------------------+
+|                             User Browser                              |
+|          Research Input Form  |  Report View  |  PDF Download         |
++-----------------------------------+-----------------------------------+
+                                    | HTTPS / REST
+                                    v
++-----------------------------------------------------------------------+
+|                   Frontend & Proxy (Express.js)                       |
+|            Frontend/server.js  |  UI Delivery  |  API Proxy          |
++-----------------------------------+-----------------------------------+
+                                    | JSON API
+                                    v
++-----------------------------------------------------------------------+
+|                     Backend Service (FastAPI)                         |
+|      Backend/main.py  |  Validation  |  Job State  |  Error Logs     |
++------------------+------------------------------------+---------------+
+                   |                                    |
+                   v                                    v
++------------------------------------+  +-------------------------------+
+|    LangGraph Multi-Agent Engine    |  |    Neon PostgreSQL (pg8000)   |
+|  - Search & Query Planning Agent   |  |  - Research jobs & status     |
+|  - Web Retrieval Agent (Tavily)    |  |  - Saved report outputs       |
+|  - Extraction & Structuring Agent  |  |  - Persistent run history     |
+|  - Market, Competitor & Framework  |  +-------------------------------+
+|    Analysis Agents (Groq LLMs)     |
+|  - Strategy, Financial & Risk      |
+|    Synthesis Agent                 |
++------------------+-----------------+
+                   |
+                   v
++-----------------------------------------------------------------------+
+|                     PDF Export (ReportLab)                            |
+|               Generates Formatted Consulting Brief (.pdf)             |
++-----------------------------------------------------------------------+

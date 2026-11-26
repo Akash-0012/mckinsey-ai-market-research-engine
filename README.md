@@ -47,9 +47,6 @@ Frontend (Express on port 3000):
 
 
 ## Live Deployment & Demo Links
-- **Live Frontend App:** https://mckinsey-research-frontend.onrender.com
-- **Live FastAPI Backend:** https://mckinsey-research-backend.onrender.com
+- **Live App:** https://mckinsey-ai-market-research-engine-beta.vercel.app/
 - **GitHub Repository:** https://github.com/Akash-0012/mckinsey-ai-market-research-engine
 - **Demo Video (Google Drive):** https://drive.google.com/file/d/1RqSxV6iYUBraAJwa5GuN9wQOtFiQyxYJ/view?usp=sharing
-
-

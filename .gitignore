@@ -3,3 +3,9 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.venv-1/
+node_modules/
+Frontend/node_modules/
+storage/
+*.bak
+*.zip

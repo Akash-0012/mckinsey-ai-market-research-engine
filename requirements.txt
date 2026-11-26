@@ -1,5 +1,7 @@
 ﻿fastapi
 uvicorn
+groq
+pg8000
 google-genai
 pydantic
 python-dotenv

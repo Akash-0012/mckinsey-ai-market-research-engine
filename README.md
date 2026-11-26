@@ -1,4 +1,4 @@
-# McKinsey AI Market Research Engine
+﻿# McKinsey AI Market Research Engine
 
 An agentic market research and executive brief generation system powered by **LangGraph**, **FastAPI**, **Groq LLMs**, **Neon PostgreSQL**, and an **Express.js** frontend proxy.
 
@@ -44,3 +44,11 @@ Frontend (Express on port 3000):
 - **GitHub Repository:** https://github.com/Akash-0012/mckinsey-ai-market-research-engine
 - **Live Working Product Demo:** Pending deployment
 - **Demo Video (Google Drive):** Pending recording
+
+
+## Live Deployment & Demo Links
+- **Live Frontend App:** https://mckinsey-research-frontend.onrender.com
+- **Live FastAPI Backend:** https://mckinsey-research-backend.onrender.com
+- **GitHub Repository:** https://github.com/Akash-0012/mckinsey-ai-market-research-engine
+- **Demo Video (Google Drive):** *(To be added after recording)*
+

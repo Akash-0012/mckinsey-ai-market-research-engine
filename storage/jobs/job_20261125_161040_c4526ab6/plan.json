@@ -1,0 +1,105 @@
+{
+  "research_objectives": [
+    "Estimate the size and growth trajectory of the AI market in India through 2030",
+    "Identify key regulatory and policy trends affecting AI adoption in India",
+    "Analyze the competitive landscape, including major domestic and foreign AI providers",
+    "Assess business models, unit economics, and potential risks for AI ventures in India"
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market size and growth projection",
+      "search_queries": [
+        "India AI market size 2025",
+        "AI services revenue forecast India 2025-2030",
+        "Artificial intelligence industry growth rate India latest report",
+        "Projected AI adoption spending India 2026"
+      ],
+      "research_questions": [
+        "What is the total addressable market (TAM) for AI solutions in India by 2030?",
+        "How has AI spending in India grown annually over the past five years?",
+        "Which AI sub‑segments (e.g., SaaS, consulting, hardware) drive the majority of market growth?"
+      ],
+      "expected_evidence": "industry reports",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Regulatory environment analysis",
+      "search_queries": [
+        "India AI policy framework 2025",
+        "Regulatory guidelines for artificial intelligence India latest",
+        "Data protection laws impacting AI deployment India",
+        "Government AI strategy India 2026"
+      ],
+      "research_questions": [
+        "What national policies or strategies support AI development in India through 2030?",
+        "Which data protection or privacy regulations affect AI applications in India?",
+        "Are there upcoming legislative initiatives that could create barriers or incentives for AI firms?"
+      ],
+      "expected_evidence": "government policy documents",
+      "priority": "high"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Competitive landscape assessment",
+      "search_queries": [
+        "Leading AI companies operating in India 2025",
+        "Market share of AI service providers India latest analysis",
+        "Foreign AI investment trends India 2025",
+        "Startup ecosystem AI India funding reports"
+      ],
+      "research_questions": [
+        "Who are the dominant domestic and foreign AI vendors in the Indian market?",
+        "What market share percentages do the top AI players hold in key segments?",
+        "What recent investment trends indicate entry of new competitors or consolidation?"
+      ],
+      "expected_evidence": "consulting whitepapers",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Business models and unit economics",
+      "search_queries": [
+        "AI SaaS pricing models India 2025",
+        "Unit economics of AI consulting firms India",
+        "Revenue models for AI platform providers India recent study",
+        "Cost structure of AI hardware deployments India"
+      ],
+      "research_questions": [
+        "What are the prevalent revenue models (e.g., subscription, licensing, services) used by AI firms in India?",
+        "What are typical cost drivers and profit margins for AI product and service offerings?",
+        "How do pricing strategies differ between domestic startups and multinational AI corporations?"
+      ],
+      "expected_evidence": "company filings and market analyses",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Risks and infrastructure review",
+      "search_queries": [
+        "AI talent shortage India 2025",
+        "Cloud and compute infrastructure availability for AI in India",
+        "Risk factors for AI deployment India latest report",
+        "Cybersecurity challenges for AI applications India"
+      ],
+      "research_questions": [
+        "What are the main talent and skills gaps affecting AI deployment in India?",
+        "How adequate is the compute and data infrastructure (e.g., cloud, data centers) for scaling AI solutions?",
+        "What cybersecurity and ethical risks are identified for AI projects in the Indian context?"
+      ],
+      "expected_evidence": "industry risk assessments",
+      "priority": "low"
+    }
+  ],
+  "industry": "Artificial Intelligence",
+  "geography": "India",
+  "timeframe": "2025-2030",
+  "assumptions": [
+    "The term \"AI market\" includes software, services, hardware, and platform solutions",
+    "No specific AI sub‑sector is singled out, so analysis covers the overall market",
+    "Publicly available data up to 2024 will be used to project 2025‑2030",
+    "Regulatory environment is assumed to remain under the same central government jurisdiction",
+    "The 2025‑2030 timeframe is interpreted as a forward‑looking horizon for forecasts"
+  ]
+}

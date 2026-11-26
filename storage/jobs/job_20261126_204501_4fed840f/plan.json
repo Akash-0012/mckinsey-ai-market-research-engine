@@ -1,0 +1,102 @@
+{
+  "research_objectives": [
+    "Assess the current size and growth trajectory of the EV charging infrastructure market in Europe.",
+    "Identify key drivers and barriers influencing market expansion.",
+    "Analyze regulatory and policy frameworks affecting deployment.",
+    "Examine the competitive landscape and major market participants.",
+    "Identify technology trends, infrastructure developments, and evidence gaps."
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market size and growth",
+      "search_queries": [
+        "Europe electric vehicle charging infrastructure market size 2022-2026",
+        "European EV charging stations revenue forecast",
+        "EV charger market valuation Europe recent report"
+      ],
+      "research_questions": [
+        "What is the total market value of EV charging infrastructure in Europe?",
+        "What has been the annual growth rate over the last three years?",
+        "What is the projected market size for the next five years?"
+      ],
+      "expected_evidence": "industry reports",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Demand and adoption trends",
+      "search_queries": [
+        "EV charging station utilization rates Europe",
+        "Number of electric vehicles on European roads 2021-2023",
+        "Growth of public EV charging points Europe recent data"
+      ],
+      "research_questions": [
+        "How many EVs are currently on European roads and what is the growth trend?",
+        "What is the utilization rate of existing charging stations?",
+        "How does consumer demand vary across major European countries?"
+      ],
+      "expected_evidence": "government statistics and industry analyses",
+      "priority": "high"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Regulatory and policy framework",
+      "search_queries": [
+        "European Union EV charging infrastructure policy 2022",
+        "National incentives for EV charger installation Europe",
+        "Regulations affecting private charging networks Europe"
+      ],
+      "research_questions": [
+        "What EU-level policies support charging infrastructure deployment?",
+        "What national incentives exist in major European countries?",
+        "What regulatory barriers affect expansion of charging networks?"
+      ],
+      "expected_evidence": "regulatory documents and policy briefs",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Technology and infrastructure developments",
+      "search_queries": [
+        "Fast charging technology Europe 2023",
+        "Standardization of EV chargers Europe",
+        "Integration of renewable energy with EV charging Europe"
+      ],
+      "research_questions": [
+        "What are the latest fast‑charging technologies being deployed?",
+        "How are standards (e.g., CCS, CHAdeMO) evolving in Europe?",
+        "How is renewable energy being integrated into charging stations?"
+      ],
+      "expected_evidence": "technical assessments and industry whitepapers",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Competitive landscape",
+      "search_queries": [
+        "leading EV charging providers Europe 2023",
+        "market share of major EV charging companies Europe",
+        "case studies of commercial EV charging networks Europe",
+        "independent analysis of EV charger operators Europe"
+      ],
+      "research_questions": [
+        "Who are the major commercial providers of EV charging services in Europe?",
+        "What market share do they hold?",
+        "What business models and use cases are they pursuing?"
+      ],
+      "expected_evidence": "company filings and independent market analyses",
+      "priority": "medium"
+    }
+  ],
+  "industry": "EV",
+  "geography": "Europe",
+  "timeframe": "Last 3 Years",
+  "assumptions": [
+    "Assume geography is Europe despite provided context of India.",
+    "Assume timeframe refers to the last three years up to 2026.",
+    "Assume the market includes both public and private charging stations.",
+    "Assume data sources are publicly available and primarily in English.",
+    "Assume 'EV' refers to battery electric vehicles."
+  ]
+}

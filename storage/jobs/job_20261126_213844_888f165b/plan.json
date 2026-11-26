@@ -1,0 +1,123 @@
+{
+  "research_objectives": [
+    "Determine the current market size and growth trajectory of drone delivery services in India",
+    "Identify key drivers and barriers for drone delivery adoption in India",
+    "Assess regulatory environment and policy developments affecting drone delivery",
+    "Analyze competitive landscape among domestic and international drone delivery providers",
+    "Examine technological and infrastructure requirements for scaling drone delivery"
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market Size and Growth",
+      "search_queries": [
+        "India drone delivery market size 2024",
+        "India commercial drone delivery market growth 2023",
+        "India UAV parcel delivery market CAGR 2021-2025",
+        "India drone logistics market value 2023"
+      ],
+      "research_questions": [
+        "What is the estimated market value of drone delivery services in India for 2023?",
+        "What CAGR has the drone delivery market experienced over the past 3 years?",
+        "Which sectors (e.g., e-commerce, healthcare) dominate the drone delivery market in India?"
+      ],
+      "expected_evidence": "industry reports and market research studies",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Demand and Adoption Drivers",
+      "search_queries": [
+        "factors driving drone delivery adoption in India",
+        "India e-commerce drone delivery pilots 2022",
+        "Indian hospitals drone delivery use cases 2023",
+        "India government incentives for drone logistics 2024"
+      ],
+      "research_questions": [
+        "What are the main drivers encouraging businesses to adopt drone delivery in India?",
+        "How have pilot programs influenced adoption rates?",
+        "What specific sectors show the highest adoption potential?"
+      ],
+      "expected_evidence": "case studies, pilot reports, industry whitepapers",
+      "priority": "high"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Regulatory and Policy Landscape",
+      "search_queries": [
+        "India drone delivery regulations 2023",
+        "Civil Aviation Authority of India drone delivery policy",
+        "Indian government drone logistics rules 2024",
+        "India UAV operational guidelines for commercial use"
+      ],
+      "research_questions": [
+        "What regulatory approvals are required for commercial drone delivery operations in India?",
+        "How have recent policy changes impacted operational feasibility?",
+        "What are the safety and airspace management requirements?"
+      ],
+      "expected_evidence": "government publications, official policy releases",
+      "priority": "high"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Competitive Landscape",
+      "search_queries": [
+        "leading drone delivery companies India",
+        "Indian drone logistics startups",
+        "international drone delivery providers operating in India",
+        "Indian e-commerce companies drone delivery partnerships"
+      ],
+      "research_questions": [
+        "Who are the primary competitors in India's drone delivery market?",
+        "What products or services do they offer, and to which customer segments?",
+        "What are the notable use cases and operational footprints of these competitors?"
+      ],
+      "expected_evidence": "company filings, product pages, credible industry profiles, independent reporting",
+      "priority": "high"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Technology and Infrastructure Needs",
+      "search_queries": [
+        "drone delivery infrastructure India",
+        "India airspace integration for UAVs 2024",
+        "Indian drone technology requirements for logistics",
+        "India 4G/5G connectivity for drone operations"
+      ],
+      "research_questions": [
+        "What technological capabilities are essential for scaling drone delivery in India?",
+        "What infrastructure gaps exist that could impede deployment?",
+        "How are connectivity and data management addressed?"
+      ],
+      "expected_evidence": "technical reports, industry whitepapers, telecom sector reports",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t6",
+      "task_name": "Risks and Challenges",
+      "search_queries": [
+        "risks of drone delivery India 2023",
+        "India drone delivery safety incidents",
+        "public perception of drones India",
+        "drone delivery insurance India"
+      ],
+      "research_questions": [
+        "What are the primary risks associated with drone delivery in India?",
+        "How have safety incidents influenced regulatory or public perception?",
+        "What insurance or liability frameworks exist?"
+      ],
+      "expected_evidence": "news articles, safety incident reports, regulatory advisories, insurance industry reports",
+      "priority": "medium"
+    }
+  ],
+  "industry": "Drone",
+  "geography": "India",
+  "timeframe": "Last 3 Years",
+  "assumptions": [
+    "Drone delivery is defined as commercial parcel delivery via UAVs",
+    "The focus is exclusively on the Indian market",
+    "The timeframe considered is the last 3 years from 2024",
+    "Regulatory references pertain to the Civil Aviation Authority of India",
+    "Competitive analysis includes both domestic startups and international entrants"
+  ]
+}

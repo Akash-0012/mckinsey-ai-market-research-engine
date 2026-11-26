@@ -1,0 +1,4384 @@
+[
+  {
+    "claim": "The NIST Post-Quantum Cryptography Standardization process was initiated in 2016 and published its first standardized algorithms in 2022.",
+    "entity": "NIST",
+    "topic": "technology",
+    "excerpt": "The NIST Post-Quantum Cryptography Standardization process, initiated in 2016, culminated in the publication of the first standardized algorithms in 2022, including CRYSTALS-Kyber for key encapsulation and CRYSTALS-Dilithium for digital signatures.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CRYSTALS-Kyber was one of the first standardized post-quantum algorithms published in 2022.",
+    "entity": "CRYSTALS-Kyber",
+    "topic": "technology",
+    "excerpt": "The NIST Post-Quantum Cryptography Standardization process, initiated in 2016, culminated in the publication of the first standardized algorithms in 2022, including CRYSTALS-Kyber for key encapsulation and CRYSTALS-Dilithium for digital signatures.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CRYSTALS-Dilithium was one of the first standardized post-quantum algorithms published in 2022.",
+    "entity": "CRYSTALS-Dilithium",
+    "topic": "technology",
+    "excerpt": "The NIST Post-Quantum Cryptography Standardization process, initiated in 2016, culminated in the publication of the first standardized algorithms in 2022, including CRYSTALS-Kyber for key encapsulation and CRYSTALS-Dilithium for digital signatures.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_49265d32_e2",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_49265d32_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "RSA could be broken by quantum computers.",
+    "entity": "RSA",
+    "topic": "technology",
+    "excerpt": "Traditional encryption methods that currently protect cloud infrastructure face potential obsolescence when quantum computers achieve sufficient computational power to break RSA, ECC, and other widely-used cryptographic algorithms.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.724,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ECC could be broken by quantum computers.",
+    "entity": "ECC",
+    "topic": "technology",
+    "excerpt": "Traditional encryption methods that currently protect cloud infrastructure face potential obsolescence when quantum computers achieve sufficient computational power to break RSA, ECC, and other widely-used cryptographic algorithms.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_49265d32_e4",
+    "confidence": 0.724,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.869,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_49265d32_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "NIST is finalizing post-quantum cryptographic standards.",
+    "entity": "NIST",
+    "topic": "policy",
+    "excerpt": "Regulatory compliance frameworks are evolving rapidly to address quantum threats, with organizations like NIST finalizing post-quantum cryptographic standards and government agencies establishing quantum-readiness requirements.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e6",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "NIST has published initial post-quantum cryptography standards",
+    "entity": "NIST",
+    "topic": "policy",
+    "excerpt": "Although NIST has published initial PQC standards, the cryptographic community remains cautious about premature implementation given the potential for future algorithmic breaks or standard revisions.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e7",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RSA-2048 keys are 256 bytes, while some post-quantum cryptography algorithms require keys exceeding 1MB",
+    "entity": "RSA-2048",
+    "topic": "technology",
+    "excerpt": "While RSA-2048 keys are 256 bytes, some PQC algorithms require keys exceeding 1MB, creating storage and transmission bottlenecks.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e8",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Post-quantum cryptography algorithms typically require substantially more processing power and memory resources compared to traditional cryptographic methods",
+    "entity": "PQC algorithms",
+    "topic": "technology",
+    "excerpt": "The primary challenge stems from the computational overhead associated with PQC algorithms, which typically require substantially more processing power and memory resources compared to traditional cryptographic methods.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e9",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Digital signature verification with post-quantum cryptography can be orders of magnitude slower than classical alternatives, impacting user authentication systems and API security protocols",
+    "entity": "digital signature verification",
+    "topic": "technology",
+    "excerpt": "Digital signature verification, in particular, can be orders of magnitude slower than classical alternatives, impacting user authentication systems and API security protocols.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e10",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Cloud service providers are developing quantum-ready security offerings and establishing partnerships with post-quantum cryptography specialists",
+    "entity": "Cloud service providers",
+    "topic": "technology",
+    "excerpt": "Cloud service providers are responding to this demand by developing quantum-ready security offerings and establishing partnerships with post-quantum cryptography specialists.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e11",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Enterprises are willing to pay premium pricing for early access to proven quantum-resistant technologies that ensure long-term data protection and regulatory compliance",
+    "entity": "Enterprises",
+    "topic": "market size",
+    "excerpt": "The market is witnessing increased investment in quantum-safe cloud services, with enterprises willing to pay premium pricing for early access to proven quantum-resistant technologies that ensure long-term data protection and regulatory compliance.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e12",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Qusecure leads specialized post-quantum solutions.",
+    "entity": "Qusecure",
+    "topic": "other",
+    "excerpt": "Technology maturity varies considerably across players, with established cybersecurity firms like Qusecure and DigiCert leading specialized post-quantum solutions, while quantum computing companies such as Origin Quantum and Norma develop foundational quantum technologies.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e13",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "DigiCert leads specialized post-quantum solutions.",
+    "entity": "DigiCert",
+    "topic": "other",
+    "excerpt": "Technology maturity varies considerably across players, with established cybersecurity firms like Qusecure and DigiCert leading specialized post-quantum solutions, while quantum computing companies such as Origin Quantum and Norma develop foundational quantum technologies.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e14",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_49265d32_e13",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_49265d32_e13",
+    "conflict_with": []
+  },
+  {
+    "claim": "Origin Quantum develops foundational quantum technologies.",
+    "entity": "Origin Quantum",
+    "topic": "other",
+    "excerpt": "Technology maturity varies considerably across players, with established cybersecurity firms like Qusecure and DigiCert leading specialized post-quantum solutions, while quantum computing companies such as Origin Quantum and Norma develop foundational quantum technologies.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e15",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.724,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Norma develops foundational quantum technologies.",
+    "entity": "Norma",
+    "topic": "other",
+    "excerpt": "Technology maturity varies considerably across players, with established cybersecurity firms like Qusecure and DigiCert leading specialized post-quantum solutions, while quantum computing companies such as Origin Quantum and Norma develop foundational quantum technologies.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e16",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.724,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IBM provides CRYSTALS‑Kyber for key encapsulation and CRYSTALS‑Dilithium for digital signatures in its enterprise cloud platforms.",
+    "entity": "IBM",
+    "topic": "other",
+    "excerpt": "IBM has developed comprehensive post-quantum cryptography solutions through its IBM Quantum Safe initiative, offering cryptographic agility frameworks that enable seamless migration from classical to quantum-resistant algorithms. The company provides CRYSTALS-Kyber for key encapsulation and CRYSTALS-Dilithium for digital signatures, integrated into their enterprise cloud platforms.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e17",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IBM is a market leader with extensive quantum research capabilities and established enterprise relationships.",
+    "entity": "IBM",
+    "topic": "market share",
+    "excerpt": "Strengths: Market leader with extensive quantum research capabilities and established enterprise relationships.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e18",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.574,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "TCS offers enterprise‑grade post‑quantum cryptography consulting and implementation services for large‑scale cloud deployments.",
+    "entity": "TCS",
+    "topic": "other",
+    "excerpt": "TCS has developed enterprise-grade post-quantum cryptography consulting and implementation services, focusing on compliance-driven migration strategies for large-scale cloud deployments.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e19",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Bank of America is an early adopter implementing compliance frameworks.",
+    "entity": "Bank of America",
+    "topic": "other",
+    "excerpt": "Financial institutions like Bank of America and Agricultural Bank of China are early adopters implementing compliance frameworks.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e20",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.754,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.869,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Agricultural Bank of China is an early adopter implementing compliance frameworks.",
+    "entity": "Agricultural Bank of China",
+    "topic": "other",
+    "excerpt": "Financial institutions like Bank of America and Agricultural Bank of China are early adopters implementing compliance frameworks.",
+    "source_id": "s_49265d32",
+    "date": "2025-04-01",
+    "excerpt_found": true,
+    "evidence_id": "s_49265d32_e21",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_49265d32_e20",
+    "confidence": 0.724,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.869,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_49265d32_e20",
+    "conflict_with": []
+  },
+  {
+    "claim": "Companies that had to comply with GDPR saw their market value drop by 0.6-1.1%, or from $42 to $76 billion in total, in the week it became enforceable.",
+    "entity": "GDPR",
+    "topic": "market size",
+    "excerpt": "They found companies that had to comply with GDPR saw their market value drop by 0.6-1.1% - or from $42 to $76 billion in total - in the week it became enforceable.",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e1",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.696,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.728,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The GDPR reduction prevented up to 34 million records from being leaked each year, costing firms between $205 million and $561 million annually.",
+    "entity": "GDPR",
+    "topic": "other",
+    "excerpt": "However, these companies invested more money in data protection than those not affected by GDPR and were less likely to experience data breaches. This reduction was significant, preventing up to 34 million records from being leaked each year, which would have cost firms between $205 million and $561 million annually to deal with.",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e2",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.676,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.728,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2018, the GDPR came into force on May 25, 2018.",
+    "entity": "GDPR",
+    "topic": "policy",
+    "excerpt": "The EU approved the GDPR to address growing concerns around data privacy and security. It came into force on May 25, 2018, and requires greater transparency in how firms collect consumer data by establishing clear opt-in consent for collection, imposing stricter data management and control, and assigning substantial penalties and liability risks for data processing or data flow violations.",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e3",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2018,
+    "status": "needs_review",
+    "reason": "Figure is about 8 years old",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Firms exposed to the GDPR experienced sales growth 5.8‑6.6 percentage points slower than comparable firms after the law took effect.",
+    "entity": "GDPR",
+    "topic": "growth",
+    "excerpt": "They also find that firms exposed to the GDPR exhibit statistically slower sales growth than those not exposed to GDPR - those affected saw their sales grow 5.8-6.6 percentage points slower than control firms after the law came into effect.",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e4",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.696,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.728,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Post‑GDPR, a data breach was associated with up to a 5.3% drop in stock prices in the five days around the announcement.",
+    "entity": "GDPR",
+    "topic": "other",
+    "excerpt": "The effect is economically significant, with a data breach being associated with up to a 5.3% drop in stock prices in the five days around the announcement of the breach compared to firms not under the regulations.",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e5",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.546,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.728,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The decrease in data breach likelihood represented 10 fewer breaches in a year.",
+    "entity": "GDPR",
+    "topic": "other",
+    "excerpt": "The decrease in data breach likelihood represented 10 fewer breaches in a year.",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e6",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.516,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 0.728,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The article titled \"Regulating Data: Evidence from Corporate America\" was published on 18-Jul-2024.",
+    "entity": "Regulating Data: Evidence from Corporate America",
+    "topic": "policy",
+    "excerpt": "Article Title\nRegulating Data: Evidence from Corporate America\nArticle Publication Date\n18-Jul-2024",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e7",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.726,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.728,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The journal is Journal of Business Finance &amp Accounting.",
+    "entity": "Journal of Business Finance &amp Accounting",
+    "topic": "other",
+    "excerpt": "Journal of Business Finance &amp Accounting",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e8",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.676,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.728,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The method of research is Data/statistical analysis.",
+    "entity": "Data/statistical analysis",
+    "topic": "other",
+    "excerpt": "Method of Research\nData/statistical analysis",
+    "source_id": "s_44dde6be",
+    "date": "2024-07-17",
+    "excerpt_found": true,
+    "evidence_id": "s_44dde6be_e9",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.726,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.728,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The National Institute of Standards and Technology (NIST) has been leading a multi-year standardization process to evaluate and select quantum‑resistant public key algorithms.",
+    "entity": "National Institute of Standards and Technology",
+    "topic": "policy",
+    "excerpt": "The National Institute of Standards and Technology (NIST) has been leading a multi-year standardization process to evaluate and select quantum‑resistant public key algorithms.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": false,
+    "evidence_id": "s_c5c4227a_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RSA remains secure against classical computers when key sizes are appropriately chosen.",
+    "entity": "RSA",
+    "topic": "technology",
+    "excerpt": "Algorithms including RSA and elliptic curve cryptography (ECC) remain secure against classical computers when key sizes are appropriately chosen.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ECC remains secure against classical computers when key sizes are appropriately chosen.",
+    "entity": "ECC",
+    "topic": "technology",
+    "excerpt": "Algorithms including RSA and elliptic curve cryptography (ECC) remain secure against classical computers when key sizes are appropriately chosen.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_c5c4227a_e2",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_c5c4227a_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "Shor’s algorithm demonstrates that a sufficiently powerful cryptographically relevant quantum computer could solve these problems exponentially faster than classical systems.",
+    "entity": "Shor’s algorithm",
+    "topic": "technology",
+    "excerpt": "However, quantum algorithms, such as Shor’s algorithm, demonstrate that a sufficiently powerful cryptographically relevant quantum computer (CRQC) could solve these problems exponentially faster than classical systems.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ML‑KEM is standardized as FIPS 203.",
+    "entity": "ML-KEM",
+    "topic": "technology",
+    "excerpt": "- ML-KEM (FIPS 203)",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ML‑DSA is standardized as FIPS 204.",
+    "entity": "ML-DSA",
+    "topic": "technology",
+    "excerpt": "- ML-DSA (FIPS 204)",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SL‑DSH is standardized as FIPS 205.",
+    "entity": "SL-DSH",
+    "topic": "technology",
+    "excerpt": "- SL-DSH (FIPS 205)",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Post‑quantum cryptography does not require quantum computers.",
+    "entity": "Post-quantum cryptography",
+    "topic": "technology",
+    "excerpt": "- Post‑quantum cryptography does not require quantum computers.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": false,
+    "evidence_id": "s_c5c4227a_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.735,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Post‑quantum cryptography does not depend on quantum key distribution (QKD).",
+    "entity": "Post-quantum cryptography",
+    "topic": "technology",
+    "excerpt": "- It does not depend on quantum key distribution (QKD).",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.735,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Standardization of post‑quantum cryptography is already underway.",
+    "entity": "Post-quantum cryptography",
+    "topic": "policy",
+    "excerpt": "- It is not speculative research. Standardization is already underway.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.735,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PQShield focuses on delivering deployable PQC solutions across software, hardware, and cloud environments.",
+    "entity": "PQShield",
+    "topic": "other",
+    "excerpt": "PQShield focuses on delivering deployable PQC solutions across software, hardware, and cloud environments.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PQShield was founded as a University of Oxford spin-out.",
+    "entity": "PQShield",
+    "topic": "other",
+    "excerpt": "Founded as a University of Oxford spin-out, PQShield contributes to international standardization efforts while translating advanced cryptographic research into commercial products.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PQShield contributes to international standardization efforts.",
+    "entity": "PQShield",
+    "topic": "other",
+    "excerpt": "Founded as a University of Oxford spin-out, PQShield contributes to international standardization efforts while translating advanced cryptographic research into commercial products.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PQShield's portfolio includes software libraries optimized for constrained and high-performance environments, SDKs and OpenSSL integration layers, hardware IP cores for lattice-based acceleration, and secure subsystem architectures incorporating side-channel and fault injection protections.",
+    "entity": "PQShield",
+    "topic": "other",
+    "excerpt": "Its portfolio includes:\n- Software libraries optimized for constrained and high-performance environments\n- SDKs and OpenSSL integration layers\n- Hardware IP cores for lattice-based acceleration\n- Secure subsystem architectures incorporating side-channel and fault injection protections",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.685,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Hybrid deployment enables gradual migration while preserving interoperability.",
+    "entity": "Hybrid deployment",
+    "topic": "technology",
+    "excerpt": "Hybrid deployment enables gradual migration while preserving interoperability.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In hybrid cryptography, traditional and PQC algorithms operate together within the same protocol (Hybrid PQ/T).",
+    "entity": "Hybrid cryptography",
+    "topic": "technology",
+    "excerpt": "In this model, traditional and PQC algorithms operate together within the same protocol (Hybrid PQ/T).",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e16",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PQShield focuses exclusively on delivering production-ready post quantum cryptography solutions.",
+    "entity": "PQShield",
+    "topic": "technology",
+    "excerpt": "PQShield focuses exclusively on delivering production-ready post quantum cryptography solutions.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e17",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PQShield supports enterprises and industries such as semiconductors, telecommunications, automotive, aerospace, defense, healthcare, and industrial IoT.",
+    "entity": "PQShield",
+    "topic": "infrastructure",
+    "excerpt": "PQShield supports enterprises and industries such as semiconductors, telecommunications, automotive, aerospace, defense, healthcare, and industrial IoT.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e18",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PQShield's portfolio includes software libraries, SDKs, OpenSSL integration layers, and hardware IP cores designed for performance, scalability, and security.",
+    "entity": "PQShield",
+    "topic": "technology",
+    "excerpt": "Its portfolio includes software libraries, SDKs, OpenSSL integration layers, and hardware IP cores designed for performance, scalability, and security.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e19",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.705,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Post quantum cryptography is an emerging operational requirement for enterprises with long-lived data, complex infrastructure, and regulatory obligations.",
+    "entity": "post quantum cryptography",
+    "topic": "policy",
+    "excerpt": "Post quantum cryptography is not a distant research topic. It is an emerging operational requirement for enterprises with long-lived data, complex infrastructure, and regulatory obligations.",
+    "source_id": "s_c5c4227a",
+    "date": "2026-03-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c5c4227a_e20",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PQShield has raised over $63 million and provides hardware and software PQC IP that can be embedded in chips, firmware, and applications, and supplies PQC solutions to semiconductor vendors and government agencies.",
+    "entity": "PQShield",
+    "topic": "other",
+    "excerpt": "PQShield(UK), which has raised over $63 million, provides hardware and software PQC IP that can be embedded in chips, firmware, and applications, and supplies PQC solutions to semiconductor vendors and government agencies.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SandboxAQ has raised over $1 billion and offers AQtive Guard to help enterprises secure AI across the enterprise and works with government agencies and large enterprises across defense, finance, and telecommunications.",
+    "entity": "SandboxAQ",
+    "topic": "competitors",
+    "excerpt": "SandboxAQ (US), spun out of Alphabet and having raised over $1 billion, offers AQtive Guard to help enterprises secure AI across the enterprise and works with government agencies and large enterprises across defense, finance, and telecommunications.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IBM offers PQC integration through its broader quantum-safe transformation services, building on its role in developing the lattice-based algorithms that underpin NIST’s standards.",
+    "entity": "IBM",
+    "topic": "other",
+    "excerpt": "IBM offers PQC integration through its broader quantum-safe transformation services, building on its role in developing the lattice-based algorithms that underpin NIST’s standards.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IBM is building quantum-safe protection into its platforms, following NIST’s 2024 PQC standards.",
+    "entity": "IBM",
+    "topic": "other",
+    "excerpt": "Major vendors including IBM, AWS, Microsoft, Google Cloud, Thales and Cisco are also building quantum-safe protection into their platforms, following NIST’s 2024 PQC standards.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AWS is building quantum-safe protection into its platforms, following NIST’s 2024 PQC standards.",
+    "entity": "AWS",
+    "topic": "other",
+    "excerpt": "Major vendors including IBM, AWS, Microsoft, Google Cloud, Thales and Cisco are also building quantum-safe protection into their platforms, following NIST’s 2024 PQC standards.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e4",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "Microsoft is building quantum-safe protection into its platforms, following NIST’s 2024 PQC standards.",
+    "entity": "Microsoft",
+    "topic": "other",
+    "excerpt": "Major vendors including IBM, AWS, Microsoft, Google Cloud, Thales and Cisco are also building quantum-safe protection into their platforms, following NIST’s 2024 PQC standards.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e4",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "Google Cloud is building quantum-safe protection into its platforms, following NIST’s 2024 PQC standards.",
+    "entity": "Google Cloud",
+    "topic": "other",
+    "excerpt": "Major vendors including IBM, AWS, Microsoft, Google Cloud, Thales and Cisco are also building quantum-safe protection into their platforms, following NIST’s 2024 PQC standards.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e4",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "Thales is building quantum-safe protection into its platforms, following NIST’s 2024 PQC standards.",
+    "entity": "Thales",
+    "topic": "other",
+    "excerpt": "Major vendors including IBM, AWS, Microsoft, Google Cloud, Thales and Cisco are also building quantum-safe protection into their platforms, following NIST’s 2024 PQC standards.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e4",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "Cisco is building quantum-safe protection into its platforms, following NIST’s 2024 PQC standards.",
+    "entity": "Cisco",
+    "topic": "other",
+    "excerpt": "Major vendors including IBM, AWS, Microsoft, Google Cloud, Thales and Cisco are also building quantum-safe protection into their platforms, following NIST’s 2024 PQC standards.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e4",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "ID Quantique is listed among the leading quantum cryptography companies in 2026.",
+    "entity": "ID Quantique",
+    "topic": "other",
+    "excerpt": "The leading quantum cryptography companies in 2026 include post-quantum cryptography (PQC) specialists such as PQShield, SandboxAQ, QuSecure and evolutionQ, and quantum key distribution (QKD) providers such as ID Quantique, Toshiba, QuantumCTek and KETS Quantum Security.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Toshiba is listed among the leading quantum cryptography companies in 2026.",
+    "entity": "Toshiba",
+    "topic": "other",
+    "excerpt": "The leading quantum cryptography companies in 2026 include post-quantum cryptography (PQC) specialists such as PQShield, SandboxAQ, QuSecure and evolutionQ, and quantum key distribution (QKD) providers such as ID Quantique, Toshiba, QuantumCTek and KETS Quantum Security.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e10",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e10",
+    "conflict_with": []
+  },
+  {
+    "claim": "QuantumCTek is listed among the leading quantum cryptography companies in 2026.",
+    "entity": "QuantumCTek",
+    "topic": "other",
+    "excerpt": "The leading quantum cryptography companies in 2026 include post-quantum cryptography (PQC) specialists such as PQShield, SandboxAQ, QuSecure and evolutionQ, and quantum key distribution (QKD) providers such as ID Quantique, Toshiba, QuantumCTek and KETS Quantum Security.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e10",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e10",
+    "conflict_with": []
+  },
+  {
+    "claim": "KETS Quantum Security is listed among the leading quantum cryptography companies in 2026.",
+    "entity": "KETS Quantum Security",
+    "topic": "other",
+    "excerpt": "The leading quantum cryptography companies in 2026 include post-quantum cryptography (PQC) specialists such as PQShield, SandboxAQ, QuSecure and evolutionQ, and quantum key distribution (QKD) providers such as ID Quantique, Toshiba, QuantumCTek and KETS Quantum Security.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QuSecure is listed among the leading quantum cryptography companies in 2026.",
+    "entity": "QuSecure",
+    "topic": "other",
+    "excerpt": "The leading quantum cryptography companies in 2026 include post-quantum cryptography (PQC) specialists such as PQShield, SandboxAQ, QuSecure and evolutionQ, and quantum key distribution (QKD) providers such as ID Quantique, Toshiba, QuantumCTek and KETS Quantum Security.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e10",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e10",
+    "conflict_with": []
+  },
+  {
+    "claim": "evolutionQ is listed among the leading quantum cryptography companies in 2026.",
+    "entity": "evolutionQ",
+    "topic": "other",
+    "excerpt": "The leading quantum cryptography companies in 2026 include post-quantum cryptography (PQC) specialists such as PQShield, SandboxAQ, QuSecure and evolutionQ, and quantum key distribution (QKD) providers such as ID Quantique, Toshiba, QuantumCTek and KETS Quantum Security.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e10",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e10",
+    "conflict_with": []
+  },
+  {
+    "claim": "NIST finalized post-quantum cryptography standards in August 2024.",
+    "entity": "NIST",
+    "topic": "policy",
+    "excerpt": "Following NIST’s finalization of post-quantum cryptography (PQC) standards in August 2024 and the selection of HQC as an additional algorithm in March 2025, organizations across every sector are now working to migrate their cryptographic infrastructure.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e16",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HQC was selected as an additional algorithm in March 2025.",
+    "entity": "HQC",
+    "topic": "technology",
+    "excerpt": "Following NIST’s finalization of post-quantum cryptography (PQC) standards in August 2024 and the selection of HQC as an additional algorithm in March 2025, organizations across every sector are now working to migrate their cryptographic infrastructure.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e17",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Global Risk Institute’s 2026 Quantum Threat Timeline, produced with evolutionQ, estimates a CRQC is quite possible within 10 years and likely within 15.",
+    "entity": "Global Risk Institute",
+    "topic": "other",
+    "excerpt": "The Global Risk Institute’s 2026 Quantum Threat Timeline, produced with evolutionQ, estimates a CRQC is quite possible within 10 years and likely within 15.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e18",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is North America",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "evolutionQ co-produced the Global Risk Institute’s Quantum Threat Timeline.",
+    "entity": "evolutionQ",
+    "topic": "other",
+    "excerpt": "The Global Risk Institute’s 2026 Quantum Threat Timeline, produced with evolutionQ, estimates a CRQC is quite possible within 10 years and likely within 15.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e19",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is North America",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CryptoNext Security develops PQC libraries and migration tools, and was among the first to offer a PQC-ready VPN.",
+    "entity": "CryptoNext Security",
+    "topic": "other",
+    "excerpt": "CryptoNext Security develops PQC libraries and migration tools, and was among the first to offer a PQC-ready VPN.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e20",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "DigiCert offers PQC-ready digital certificates.",
+    "entity": "DigiCert",
+    "topic": "other",
+    "excerpt": "DigiCert offers PQC-ready digital certificates.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e21",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fortanix offers confidential computing with PQC integration.",
+    "entity": "Fortanix",
+    "topic": "other",
+    "excerpt": "Fortanix offers confidential computing with PQC integration.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e22",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ISARA Corporation builds PQC solutions for certificate management and has been working on crypto‑agility since before the NIST standards were finalized.",
+    "entity": "ISARA Corporation",
+    "topic": "other",
+    "excerpt": "ISARA Corporation (Canada) builds PQC solutions for certificate management and has been working on crypto‑agility since before the NIST standards were finalized.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": false,
+    "evidence_id": "s_1ac37ead_e23",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.45,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Keyfactor provides crypto‑agility platforms that help enterprises discover, manage, and rotate cryptographic assets as they transition to quantum‑safe algorithms.",
+    "entity": "Keyfactor",
+    "topic": "other",
+    "excerpt": "Keyfactor provides crypto‑agility platforms that help enterprises discover, manage, and rotate cryptographic assets as they transition to quantum‑safe algorithms.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": false,
+    "evidence_id": "s_1ac37ead_e24",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Palo Alto Networks has begun integrating PQC capabilities into its security platforms.",
+    "entity": "Palo Alto Networks",
+    "topic": "other",
+    "excerpt": "Palo Alto Networks has begun integrating PQC capabilities into its security platforms.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e25",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Post‑Quantum (UK) develops quantum‑safe encryption products including a VPN and identity verification system.",
+    "entity": "Post‑Quantum",
+    "topic": "other",
+    "excerpt": "Post‑Quantum (UK) develops quantum‑safe encryption products including a VPN and identity verification system.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": false,
+    "evidence_id": "s_1ac37ead_e26",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Quantum Xchange provides a key distribution platform that supports both PQC and QKD, offering a migration path for organizations that want to start with software‑based PQC and add hardware QKD later.",
+    "entity": "Quantum Xchange",
+    "topic": "other",
+    "excerpt": "Quantum Xchange (US) provides a key distribution platform that supports both PQC and QKD, offering a migration path for organizations that want to start with software‑based PQC and add hardware QKD later.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": false,
+    "evidence_id": "s_1ac37ead_e27",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Sectigo offers PQC‑ready digital certificates.",
+    "entity": "Sectigo",
+    "topic": "other",
+    "excerpt": "Sectigo offers PQC‑ready digital certificates.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": false,
+    "evidence_id": "s_1ac37ead_e28",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e21",
+    "confidence": 0.43,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e21",
+    "conflict_with": []
+  },
+  {
+    "claim": "Encryption Consulting’s CBOM helps organizations discover and inventory all cryptographic assets across their enterprise.",
+    "entity": "Encryption Consulting",
+    "topic": "technology",
+    "excerpt": "Encryption Consulting’s CBOM (Cryptographic Bill of Materials) helps organizations discover and inventory all cryptographic assets across their enterprise.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e29",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QuSecure provides a quantum-safe orchestration platform designed for rapid deployment across enterprise networks.",
+    "entity": "QuSecure",
+    "topic": "technology",
+    "excerpt": "QuSecure (US) provides a quantum-safe orchestration platform designed for rapid deployment across enterprise networks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e30",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Arqit delivers a comprehensive platform spanning cryptographic inventory discovery and quantum-safe protection, with Encryption Intelligence identifying cryptography across the organisation and NetworkSecure providing efficient software-based symmetric key agreement to secure data in transit.",
+    "entity": "Arqit",
+    "topic": "technology",
+    "excerpt": "Arqit delivers a comprehensive platform spanning both cryptographic inventory discovery and quantum-safe protection, with its Encryption Intelligence capability identifying cryptography across the organisation, and its NetworkSecure platform providing efficient software-based symmetric key agreement to secure data in transit.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e31",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "American Binary provides a post-quantum enterprise VPN and a formally validated cryptographic network protocol that meets the NSA’s CNSA 2.0 requirements for National Security Systems, delivering protection against Harvest Now, Decrypt Later attacks.",
+    "entity": "American Binary",
+    "topic": "technology",
+    "excerpt": "American Binary provides a post-quantum enterprise VPN and formally validated cryptographic network protocol that meets the NSA’s CNSA 2.0 requirements for National Security Systems, delivering protection against Harvest Now, Decrypt Later attacks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e32",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Crypto Quantique develops quantum-driven IoT security using quantum tunneling effects for device-level entropy generation.",
+    "entity": "Crypto Quantique",
+    "topic": "technology",
+    "excerpt": "Crypto Quantique (UK) develops quantum-driven IoT security using quantum tunneling effects for device-level entropy generation.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e33",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ID Quantique was acquired by IonQ in 2025.",
+    "entity": "ID Quantique",
+    "topic": "other",
+    "excerpt": "ID Quantique (Switzerland), acquired by IonQ in 2025, is a pioneer in commercial QKD systems and quantum random number generators, with deployments across financial and government networks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e34",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ID Quantique has deployments across financial and government networks.",
+    "entity": "ID Quantique",
+    "topic": "other",
+    "excerpt": "ID Quantique (Switzerland), acquired by IonQ in 2025, is a pioneer in commercial QKD systems and quantum random number generators, with deployments across financial and government networks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e35",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "KETS Quantum Security develops chip-scale QKD systems that could significantly reduce the cost and size of quantum-secure hardware.",
+    "entity": "KETS Quantum Security",
+    "topic": "technology",
+    "excerpt": "KETS Quantum Security (UK) develops chip-scale QKD systems that could significantly reduce the cost and size of quantum-secure hardware.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e36",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QuantumCTek is publicly listed on the Shanghai STAR Market.",
+    "entity": "QuantumCTek",
+    "topic": "other",
+    "excerpt": "QuantumCTek (China), publicly listed on the Shanghai STAR Market, is one of the largest QKD providers globally and was consolidated under the China Telecom Quantum Group in 2025, and has deployed QKD infrastructure across Chinese government and financial networks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e37",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QuantumCTek is one of the largest QKD providers globally.",
+    "entity": "QuantumCTek",
+    "topic": "market share",
+    "excerpt": "QuantumCTek (China), publicly listed on the Shanghai STAR Market, is one of the largest QKD providers globally and was consolidated under the China Telecom Quantum Group in 2025, and has deployed QKD infrastructure across Chinese government and financial networks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e38",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is North America",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QuantumCTek was consolidated under the China Telecom Quantum Group in 2025.",
+    "entity": "QuantumCTek",
+    "topic": "other",
+    "excerpt": "QuantumCTek (China), publicly listed on the Shanghai STAR Market, is one of the largest QKD providers globally and was consolidated under the China Telecom Quantum Group in 2025, and has deployed QKD infrastructure across Chinese government and financial networks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e39",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QuantumCTek has deployed QKD infrastructure across Chinese government and financial networks.",
+    "entity": "QuantumCTek",
+    "topic": "technology",
+    "excerpt": "QuantumCTek (China), publicly listed on the Shanghai STAR Market, is one of the largest QKD providers globally and was consolidated under the China Telecom Quantum Group in 2025, and has deployed QKD infrastructure across Chinese government and financial networks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e40",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QNu Labs has deployed a 500km QKD network.",
+    "entity": "QNu Labs",
+    "topic": "technology",
+    "excerpt": "QNu Labs (India) builds QKD systems tailored for Indian government and financial institutions, and has deployed a 500km QKD network.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e41",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Toshiba operates one of the most mature QKD programs globally, with deployed metropolitan networks in London and Tokyo, and has demonstrated long-distance QKD over existing fiber.",
+    "entity": "Toshiba",
+    "topic": "technology",
+    "excerpt": "Toshiba (Japan) operates one of the most mature QKD programs globally, with deployed metropolitan networks in London and Tokyo, and has demonstrated long-distance QKD over existing fiber.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e42",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is North America",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AWS is integrating PQC into its TLS implementations and key management services.",
+    "entity": "AWS",
+    "topic": "technology",
+    "excerpt": "AWS, Microsoft Azure, and Google Cloud are integrating PQC into their TLS implementations and key management services.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e43",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Microsoft Azure is integrating PQC into its TLS implementations and key management services.",
+    "entity": "Microsoft Azure",
+    "topic": "technology",
+    "excerpt": "AWS, Microsoft Azure, and Google Cloud are integrating PQC into their TLS implementations and key management services.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e44",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e43",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e43",
+    "conflict_with": []
+  },
+  {
+    "claim": "Google Cloud is integrating PQC into its TLS implementations and key management services.",
+    "entity": "Google Cloud",
+    "topic": "technology",
+    "excerpt": "AWS, Microsoft Azure, and Google Cloud are integrating PQC into their TLS implementations and key management services.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e45",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e43",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e43",
+    "conflict_with": []
+  },
+  {
+    "claim": "Thales provides hardware security modules (HSMs) with PQC support.",
+    "entity": "Thales",
+    "topic": "technology",
+    "excerpt": "Thales provides hardware security modules (HSMs) with PQC support.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e46",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Cisco is integrating quantum-safe networking features.",
+    "entity": "Cisco",
+    "topic": "technology",
+    "excerpt": "Cisco is integrating quantum-safe networking features.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e47",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Nokia has been actively testing quantum-safe network blueprints, including the Blueprint 7 validation in Canada with Numana and evolutionQ.",
+    "entity": "Nokia",
+    "topic": "technology",
+    "excerpt": "Nokia has been actively testing quantum-safe network blueprints, including the Blueprint 7 validation in Canada with Numana and evolutionQ.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e48",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Entrust offers PQC-ready certificate authority solutions.",
+    "entity": "Entrust",
+    "topic": "technology",
+    "excerpt": "Entrust offers PQC-ready certificate authority solutions.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e49",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Utimaco provides quantum-safe HSMs for banking and government.",
+    "entity": "Utimaco",
+    "topic": "technology",
+    "excerpt": "Utimaco provides quantum-safe HSMs for banking and government.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e50",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Honeywell is beginning to address quantum-safe requirements in its control systems and embedded devices.",
+    "entity": "Honeywell",
+    "topic": "technology",
+    "excerpt": "Honeywell, Siemens, Schneider Electric, and Rockwell Automation are among the industrial OEM players beginning to address quantum-safe requirements in their control systems and embedded devices.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e51",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Siemens is beginning to address quantum-safe requirements in its control systems and embedded devices.",
+    "entity": "Siemens",
+    "topic": "technology",
+    "excerpt": "Honeywell, Siemens, Schneider Electric, and Rockwell Automation are among the industrial OEM players beginning to address quantum-safe requirements in their control systems and embedded devices.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e52",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e51",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e51",
+    "conflict_with": []
+  },
+  {
+    "claim": "Schneider Electric is beginning to address quantum-safe requirements in its control systems and embedded devices.",
+    "entity": "Schneider Electric",
+    "topic": "technology",
+    "excerpt": "Honeywell, Siemens, Schneider Electric, and Rockwell Automation are among the industrial OEM players beginning to address quantum-safe requirements in their control systems and embedded devices.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e53",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e51",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e51",
+    "conflict_with": []
+  },
+  {
+    "claim": "Rockwell Automation is beginning to address quantum-safe requirements in its control systems and embedded devices.",
+    "entity": "Rockwell Automation",
+    "topic": "technology",
+    "excerpt": "Honeywell, Siemens, Schneider Electric, and Rockwell Automation are among the industrial OEM players beginning to address quantum-safe requirements in their control systems and embedded devices.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e54",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e51",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e51",
+    "conflict_with": []
+  },
+  {
+    "claim": "Kyndryl is developing quantum-safe managed services offerings.",
+    "entity": "Kyndryl",
+    "topic": "technology",
+    "excerpt": "Kyndryl (spun off from IBM’s managed infrastructure services) is developing quantum-safe managed services offerings.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e55",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Orange Business Services is exploring quantum-safe networking for its enterprise customers.",
+    "entity": "Orange Business Services",
+    "topic": "technology",
+    "excerpt": "Orange Business Services and Telefonica are exploring quantum-safe networking for their enterprise customers.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e56",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Telefonica is exploring quantum-safe networking for its enterprise customers.",
+    "entity": "Telefonica",
+    "topic": "technology",
+    "excerpt": "Orange Business Services and Telefonica are exploring quantum-safe networking for their enterprise customers.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e57",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e56",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e56",
+    "conflict_with": []
+  },
+  {
+    "claim": "01 Quantum develops IronCAP PQC technology for digital asset security, email encryption, and enterprise infrastructure.",
+    "entity": "01 Quantum",
+    "topic": "technology",
+    "excerpt": "01 Quantum (Canada, formerly 01 Communique Laboratory) develop IronCAP PQC technology for digital asset security, email encryption, and enterprise infrastructure.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e58",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Crypto4A provides quantum-safe hardware security modules and participated in the Nokia-Numana Blueprint 7 testing.",
+    "entity": "Crypto4A",
+    "topic": "technology",
+    "excerpt": "Crypto4A (Canada) provides quantum-safe hardware security modules and participated in the Nokia-Numana Blueprint 7 testing.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e59",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Quantum Dice produces quantum random number generators certified for high-entropy randomness.",
+    "entity": "Quantum Dice",
+    "topic": "technology",
+    "excerpt": "Quantum Dice (UK) produces quantum random number generators certified for high-entropy randomness.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e60",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QuintessenceLabs combines quantum random number generation with key management for data-at-rest protection.",
+    "entity": "QuintessenceLabs",
+    "topic": "technology",
+    "excerpt": "QuintessenceLabs (Australia) combines quantum random number generation with key management for data-at-rest protection.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e61",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Qrypt creates encryption keys locally using quantum random number generation, eliminating key transmission entirely.",
+    "entity": "Qrypt",
+    "topic": "technology",
+    "excerpt": "Qrypt (US) takes a distinctive approach to key generation by creating encryption keys locally using quantum random number generation, eliminating key transmission entirely.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e62",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Xiphera develops PQC IP cores optimized for FPGA and ASIC hardware integration.",
+    "entity": "Xiphera",
+    "topic": "technology",
+    "excerpt": "Xiphera (Finland) develops PQC IP cores optimized for FPGA and ASIC hardware integration.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e63",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "NIST finalized three PQC standards (FIPS 203, FIPS 204, FIPS 205) in August 2024.",
+    "entity": "NIST",
+    "topic": "policy",
+    "excerpt": "NIST’s August 2024 finalization of three PQC standards created the regulatory foundation for enterprise migration: - FIPS 203 (ML-KEM, based on CRYSTALS-Kyber) covers key encapsulation. - FIPS 204 (ML-DSA, based on CRYSTALS-Dilithium) covers digital signatures. - FIPS 205 (SLH-DSA, based on SPHINCS+) provides a hash-based signature alternative.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e64",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.69,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In March 2025, NIST selected HQC as a backup key encapsulation mechanism.",
+    "entity": "NIST",
+    "topic": "policy",
+    "excerpt": "In March 2025, NIST selected HQC as a backup key encapsulation mechanism.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e65",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The US government requires federal agencies to inventory and begin transitioning cryptographic systems.",
+    "entity": "US government",
+    "topic": "policy",
+    "excerpt": "The US government requires federal agencies to inventory and begin transitioning cryptographic systems.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e66",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Canada has set deadlines requiring federal departments to submit PQC migration plans by April 2026, prioritize critical systems by 2031, and complete full migration by 2035.",
+    "entity": "Canada",
+    "topic": "policy",
+    "excerpt": "Canada has set deadlines requiring federal departments to submit PQC migration plans by April 2026, prioritize critical systems by 2031, and complete full migration by 2035.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e67",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The EU is developing similar frameworks.",
+    "entity": "EU",
+    "topic": "policy",
+    "excerpt": "The EU is developing similar frameworks.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e68",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "QuantumCTek has deployed hybrid QKD+PQC systems in production.",
+    "entity": "QuantumCTek",
+    "topic": "other",
+    "excerpt": "QuantumCTek has deployed hybrid QKD+PQC systems in production.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": false,
+    "evidence_id": "s_1ac37ead_e69",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.43,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ID Quantique provides commercial QKD services.",
+    "entity": "ID Quantique",
+    "topic": "other",
+    "excerpt": "The main QKD providers include ID Quantique (Switzerland, now owned by IonQ), Toshiba (Japan), QuantumCTek (China), KETS Quantum Security (UK) and QNu Labs (India).",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e70",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: excerpt does not specify commercial nature",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Toshiba provides commercial QKD services.",
+    "entity": "Toshiba",
+    "topic": "other",
+    "excerpt": "The main QKD providers include ID Quantique (Switzerland, now owned by IonQ), Toshiba (Japan), QuantumCTek (China), KETS Quantum Security (UK) and QNu Labs (India).",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e71",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e70",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e70",
+    "conflict_with": []
+  },
+  {
+    "claim": "QuantumCTek provides commercial QKD services.",
+    "entity": "QuantumCTek",
+    "topic": "other",
+    "excerpt": "The main QKD providers include ID Quantique (Switzerland, now owned by IonQ), Toshiba (Japan), QuantumCTek (China), KETS Quantum Security (UK) and QNu Labs (India).",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e72",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e70",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e70",
+    "conflict_with": []
+  },
+  {
+    "claim": "KETS Quantum Security provides commercial QKD services.",
+    "entity": "KETS Quantum Security",
+    "topic": "other",
+    "excerpt": "The main QKD providers include ID Quantique (Switzerland, now owned by IonQ), Toshiba (Japan), QuantumCTek (China), KETS Quantum Security (UK) and QNu Labs (India).",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e73",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e70",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e70",
+    "conflict_with": []
+  },
+  {
+    "claim": "QNu Labs provides commercial QKD services.",
+    "entity": "QNu Labs",
+    "topic": "other",
+    "excerpt": "The main QKD providers include ID Quantique (Switzerland, now owned by IonQ), Toshiba (Japan), QuantumCTek (China), KETS Quantum Security (UK) and QNu Labs (India).",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e74",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e70",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e70",
+    "conflict_with": []
+  },
+  {
+    "claim": "Quantum Xchange offers a platform that supports both QKD and post-quantum cryptography.",
+    "entity": "Quantum Xchange",
+    "topic": "other",
+    "excerpt": "Quantum Xchange (US) offers a platform that supports both QKD and post-quantum cryptography, so organizations can start with software and add hardware later.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e75",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Global Risk Institute’s 2026 Quantum Threat Timeline estimates a cryptographically relevant quantum computer is quite possible within 10 years and likely within 15 years.",
+    "entity": "Global Risk Institute",
+    "topic": "other",
+    "excerpt": "The Global Risk Institute’s 2026 Quantum Threat Timeline, produced with evolutionQ, estimates a cryptographically relevant quantum computer is “quite possible” within 10 years and “likely” within 15.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e76",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e18",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e18",
+    "conflict_with": []
+  },
+  {
+    "claim": "In August 2024, NIST finalized three post-quantum cryptography standards: FIPS 203, FIPS 204, and FIPS 205.",
+    "entity": "NIST",
+    "topic": "technology",
+    "excerpt": "In August 2024, NIST finalized three post-quantum cryptography standards: FIPS 203 (ML-KEM for key encapsulation), FIPS 204 (ML-DSA for digital signatures), and FIPS 205 (SLH-DSA for hash-based signatures).",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e77",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Duplicate of s_1ac37ead_e64",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_1ac37ead_e64",
+    "conflict_with": []
+  },
+  {
+    "claim": "In March 2025, HQC was selected as an additional key encapsulation mechanism.",
+    "entity": "NIST",
+    "topic": "technology",
+    "excerpt": "In March 2025, HQC was selected as an additional key encapsulation mechanism.",
+    "source_id": "s_1ac37ead",
+    "date": "2026-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_1ac37ead_e78",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America's Zero Trust Security Market will nearly double from $12.01B in 2024 to $22.51B in 2029, reflecting a 13.4% CAGR.",
+    "entity": "North America",
+    "topic": "market size",
+    "excerpt": "North America's Zero Trust Security Market will nearly double from $12.01B (2024) to $22.51B (2029), reflecting a 13.4% CAGR.",
+    "source_id": "s_e3b61d8c",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e3b61d8c_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America leads global zero trust adoption due to regulatory pressures, advanced threat landscapes, and enterprise cloud migration.",
+    "entity": "North America",
+    "topic": "market share",
+    "excerpt": "North America leads global zero trust adoption due to regulatory pressures, advanced threat landscapes, and enterprise cloud migration.",
+    "source_id": "s_e3b61d8c",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e3b61d8c_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HIPAA is a stringent regulation compelling North American organizations to implement zero trust frameworks across their IT infrastructure.",
+    "entity": "HIPAA",
+    "topic": "policy",
+    "excerpt": "Stringent regulations including HIPAA, GDPR compliance requirements, and federal cybersecurity mandates are compelling North American organizations to implement zero trust frameworks across their IT infrastructure.",
+    "source_id": "s_e3b61d8c",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e3b61d8c_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "GDPR is a stringent regulation compelling North American organizations to implement zero trust frameworks across their IT infrastructure.",
+    "entity": "GDPR",
+    "topic": "policy",
+    "excerpt": "Stringent regulations including HIPAA, GDPR compliance requirements, and federal cybersecurity mandates are compelling North American organizations to implement zero trust frameworks across their IT infrastructure.",
+    "source_id": "s_e3b61d8c",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e3b61d8c_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_e3b61d8c_e3",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_e3b61d8c_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "NTT DATA and Fortanix announced a global partnership on October 14, 2025.",
+    "entity": "NTT DATA",
+    "topic": "other",
+    "excerpt": "LONDON & SANTA CLARA, Calif., October 14, 2025--(BUSINESS WIRE)--NTT DATA, a global leader in digital business and technology services, and Fortanix® Inc., a global leader in data security for an AI world, today announced a global partnership to help enterprises safeguard sensitive data, counter emerging AI threats and prepare for looming post-quantum cryptography challenges.",
+    "source_id": "s_a378e1f4",
+    "date": "2025-10-14",
+    "excerpt_found": true,
+    "evidence_id": "s_a378e1f4_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is North America",
+    "confidence": 0.725,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.977,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "NTT DATA will launch a new Cryptography-as-a-Service offering as part of its Data Security services portfolio.",
+    "entity": "NTT DATA",
+    "topic": "technology",
+    "excerpt": "Through this agreement, NTT DATA will launch a new Cryptography-as-a-Service offering as part of its Data Security services portfolio.",
+    "source_id": "s_a378e1f4",
+    "date": "2025-10-14",
+    "excerpt_found": true,
+    "evidence_id": "s_a378e1f4_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.775,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.977,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Fortanix platform, powered by Confidential Computing technology, isolates and encrypts data while it is being processed, protecting it at rest, in motion and in use across hybrid, multicloud and AI environments.",
+    "entity": "Fortanix",
+    "topic": "technology",
+    "excerpt": "The Fortanix platform, powered by Confidential Computing technology, isolates and encrypts data while it is being processed, protecting it at rest, in motion and in use across hybrid, multicloud and AI environments.",
+    "source_id": "s_a378e1f4",
+    "date": "2025-10-14",
+    "excerpt_found": true,
+    "evidence_id": "s_a378e1f4_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.745,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.977,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Fortanix platform provides centralized visibility and policy control, simplifying audits, compliance and regulatory reporting.",
+    "entity": "Fortanix",
+    "topic": "technology",
+    "excerpt": "The Fortanix platform, powered by Confidential Computing technology, isolates and encrypts data while it is being processed, protecting it at rest, in motion and in use across hybrid, multicloud and AI environments. Its unified security architecture provides centralized visibility and policy control, which simplifies audits, compliance and regulatory reporting.",
+    "source_id": "s_a378e1f4",
+    "date": "2025-10-14",
+    "excerpt_found": true,
+    "evidence_id": "s_a378e1f4_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.745,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.977,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IDC warns that enterprises that fail to prepare for the post-quantum era risk data breaches, operational disruptions, regulatory penalties, competitive disadvantage and erosion of customer trust.",
+    "entity": "IDC",
+    "topic": "policy",
+    "excerpt": "\"The stakes could not be higher. Enterprises that fail to prepare for the post-quantum era risk data breaches, operational disruptions, regulatory penalties, competitive disadvantage and a fundamental erosion of customer trust,\" said Cathy Huang, senior research director, Worldwide Security Services, IDC.",
+    "source_id": "s_a378e1f4",
+    "date": "2025-10-14",
+    "excerpt_found": true,
+    "evidence_id": "s_a378e1f4_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.775,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.977,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SEALSQ focuses on selling integrated solutions based on semiconductors, PKI and provisioning services, while developing post-quantum technology hardware and software products.",
+    "entity": "SEALSQ",
+    "topic": "technology",
+    "excerpt": "SEALSQ focuses on selling integrated solutions based on Semiconductors, PKI and Provisioning services, while developing Post-Quantum technology hardware and software products.",
+    "source_id": "s_849913c0",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_849913c0_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SEALSQ's solutions can be used in a variety of applications, including multi-factor authentication tokens, smart energy, smart home appliances, medical and healthcare, IT network infrastructure, automotive, industrial automation and control systems.",
+    "entity": "SEALSQ",
+    "topic": "infrastructure",
+    "excerpt": "Our solutions can be used in a variety of applications, from Multi-Factor Authentication tokens, Smart Energy, Smart Home Appliances, Medical and Healthcare and IT Network Infrastructure, to Automotive, Industrial Automation and Control Systems.",
+    "source_id": "s_849913c0",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_849913c0_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.605,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SEALSQ Corp announced its intention to complete traditional existing PKI technology with advanced post-quantum cryptography (PQC) and post-quantum semiconductors.",
+    "entity": "SEALSQ Corp",
+    "topic": "technology",
+    "excerpt": "SEALSQ Corp (NASDAQ: LAES) (\"SEALSQ\" or \"Company\"), a company that focuses on developing and selling Semiconductors, PKI and Post-Quantum technology hardware and software products, today announces its intention to complete traditional existing Public Key Infrastructure (PKI) technology with advanced Post-Quantum Cryptography (PQC) and post-quantum semiconductors.",
+    "source_id": "s_849913c0",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_849913c0_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SEALSQ Corp is listed on NASDAQ under the ticker LAES.",
+    "entity": "SEALSQ Corp",
+    "topic": "other",
+    "excerpt": "SEALSQ Corp (NASDAQ: LAES) (\"SEALSQ\" or \"Company\"),",
+    "source_id": "s_849913c0",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_849913c0_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America's cybersecurity market was valued at $47.3 billion in 2025.",
+    "entity": "North America",
+    "topic": "market size",
+    "excerpt": "North America's cybersecurity market will expand from $47.3B in 2025 to $63.3B in 2030 at a 6.0% CAGR.",
+    "source_id": "s_a83912b6",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_a83912b6_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.768,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America's cybersecurity market is projected to reach $63.3 billion in 2030.",
+    "entity": "North America",
+    "topic": "market size",
+    "excerpt": "North America's cybersecurity market will expand from $47.3B in 2025 to $63.3B in 2030 at a 6.0% CAGR.",
+    "source_id": "s_a83912b6",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_a83912b6_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America's cybersecurity market will grow at a 6.0% compound annual growth rate from 2025 to 2030.",
+    "entity": "North America",
+    "topic": "growth",
+    "excerpt": "North America's cybersecurity market will expand from $47.3B in 2025 to $63.3B in 2030 at a 6.0% CAGR.",
+    "source_id": "s_a83912b6",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_a83912b6_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America leads global cybersecurity spending.",
+    "entity": "North America",
+    "topic": "market share",
+    "excerpt": "North America leads global cybersecurity spending due to regulatory compliance requirements and advanced threat landscapes.",
+    "source_id": "s_a83912b6",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_a83912b6_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America is experiencing accelerated adoption of AI-driven security and zero-trust architecture solutions.",
+    "entity": "North America",
+    "topic": "technology",
+    "excerpt": "North America is experiencing accelerated adoption of AI-driven security and zero-trust architecture solutions.",
+    "source_id": "s_a83912b6",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_a83912b6_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America's market growth is driven by increased cloud migration, digital transformation, and managed security service demand.",
+    "entity": "North America",
+    "topic": "other",
+    "excerpt": "North America's market growth is driven by increased cloud migration, digital transformation, and managed security service demand.",
+    "source_id": "s_a83912b6",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_a83912b6_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America commands the largest share of the global cybersecurity market, valued at $47.3 billion in 2025.",
+    "entity": "North America",
+    "topic": "market share",
+    "excerpt": "North America commands the largest share of the global cybersecurity market, valued at $47.3 billion in 2025, reflecting the region's critical role in digital infrastructure and enterprise security investments.",
+    "source_id": "s_a83912b6",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_a83912b6_e7",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.768,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

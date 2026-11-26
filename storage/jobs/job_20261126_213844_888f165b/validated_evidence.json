@@ -1,0 +1,1832 @@
+[
+  {
+    "claim": "Training is conducted at DGCA approved remote pilot training organizations.",
+    "entity": "DGCA",
+    "topic": "policy",
+    "excerpt": "Training is conducted at DGCA approved remote pilot training organizations.",
+    "source_id": "s_034dac56",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_034dac56_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source; age unknown (no page date or figure year)",
+    "confidence": 0.568,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Drones above the nano category must be registered on the digital sky platform before operation, and after registration DGCA issues a unique identification number or UIN that must be marked on the drone to help authorities track registered drones.",
+    "entity": "DGCA",
+    "topic": "policy",
+    "excerpt": "Most drones above the nano category must be registered on the digital sky platform before they can be operated. After successful registration, DGCA issues a unique identification number or UIN which must be clearly marked on the drone. This identification helps aviation and security authorities track registered drones.",
+    "source_id": "s_034dac56",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_034dac56_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source; age unknown (no page date or figure year)",
+    "confidence": 0.618,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Drone operators must obtain a remote pilot certificate issued by DGCA.",
+    "entity": "DGCA",
+    "topic": "policy",
+    "excerpt": "Most drone operators must obtain a remote pilot certificate issued by DGCA. This certificate is granted after",
+    "source_id": "s_034dac56",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_034dac56_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source; age unknown (no page date or figure year)",
+    "confidence": 0.588,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The India Commercial Drone Market is projected to grow from USD 12.8 billion in 2025 to USD 38.5 billion by 2032, at a CAGR of 17.1% during the forecast period.",
+    "entity": "India Commercial Drone Market",
+    "topic": "market size",
+    "excerpt": "The India Commercial Drone Market is projected to grow from USD 12.8 billion in 2025 to USD 38.5 billion by 2032, at a CAGR of 17.1% during the forecast period.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Governments and regulatory bodies will continue to refine policies to support safe drone usage.",
+    "entity": "Governments and regulatory bodies",
+    "topic": "policy",
+    "excerpt": "Governments and regulatory bodies will continue to refine policies to support safe drone usage.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Increasing investment in drone infrastructure and ecosystems will accelerate market development.",
+    "entity": "drone infrastructure and ecosystems",
+    "topic": "infrastructure",
+    "excerpt": "Increasing investment in drone infrastructure and ecosystems will accelerate market development.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Advancements in battery technology are enhancing drone performance.",
+    "entity": "battery technology",
+    "topic": "technology",
+    "excerpt": "Advancements in battery technology, AI-based navigation, and imaging systems are enhancing drone performance.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Advancements in AI-based navigation are enhancing drone performance.",
+    "entity": "AI-based navigation",
+    "topic": "technology",
+    "excerpt": "Advancements in battery technology, AI-based navigation, and imaging systems are enhancing drone performance.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e5",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_5511b9b5_e4",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_5511b9b5_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "Advancements in imaging systems are enhancing drone performance.",
+    "entity": "imaging systems",
+    "topic": "technology",
+    "excerpt": "Advancements in battery technology, AI-based navigation, and imaging systems are enhancing drone performance.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e6",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_5511b9b5_e4",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_5511b9b5_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "High-resolution cameras are enabling accurate data collection.",
+    "entity": "High-resolution cameras",
+    "topic": "technology",
+    "excerpt": "High-resolution cameras, LiDAR, and thermal sensors are enabling accurate data collection.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e7",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "LiDAR is enabling accurate data collection.",
+    "entity": "LiDAR",
+    "topic": "technology",
+    "excerpt": "High-resolution cameras, LiDAR, and thermal sensors are enabling accurate data collection.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e8",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_5511b9b5_e7",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_5511b9b5_e7",
+    "conflict_with": []
+  },
+  {
+    "claim": "Thermal sensors are enabling accurate data collection.",
+    "entity": "thermal sensors",
+    "topic": "technology",
+    "excerpt": "High-resolution cameras, LiDAR, and thermal sensors are enabling accurate data collection.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e9",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_5511b9b5_e7",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_5511b9b5_e7",
+    "conflict_with": []
+  },
+  {
+    "claim": "Autonomous drones reduce the need for manual intervention, improving operational efficiency.",
+    "entity": "Autonomous drones",
+    "topic": "technology",
+    "excerpt": "Autonomous drones reduce the need for manual intervention, improving operational efficiency.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e10",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AI enables drones to perform complex tasks such as object detection, route optimization, and obstacle avoidance.",
+    "entity": "AI",
+    "topic": "technology",
+    "excerpt": "AI enables drones to perform complex tasks such as object detection, route optimization, and obstacle avoidance.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e11",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "High-endurance drones enable longer missions without frequent recharging.",
+    "entity": "High-endurance drones",
+    "topic": "technology",
+    "excerpt": "High-endurance drones enable longer missions without frequent recharging.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e12",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Heavy payload drones are capable of carrying advanced equipment and cargo.",
+    "entity": "Heavy payload drones",
+    "topic": "technology",
+    "excerpt": "Heavy payload drones are capable of carrying advanced equipment and cargo.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e13",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Manufacturers are focusing on integrating advanced sensors into drone systems.",
+    "entity": "Manufacturers",
+    "topic": "technology",
+    "excerpt": "Manufacturers are focusing on integrating advanced sensors into drone systems.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e14",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Commercial drones are increasingly being used across diverse industries in India, including agriculture, construction, energy, and media.",
+    "entity": "Commercial drones",
+    "topic": "other",
+    "excerpt": "Commercial drones are increasingly being used across diverse industries in India, including agriculture, construction, energy, and media.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e15",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Drones enable efficient last-mile delivery, reducing transportation time and costs.",
+    "entity": "Drones",
+    "topic": "other",
+    "excerpt": "Drones enable efficient last-mile delivery, reducing transportation time and costs.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e16",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The expansion of infrastructure projects and smart city initiatives is boosting demand for commercial drones in India.",
+    "entity": "India",
+    "topic": "infrastructure",
+    "excerpt": "The expansion of infrastructure projects and smart city initiatives is boosting demand for commercial drones in India.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e17",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Technological improvements in battery systems and communication networks are enhancing drone performance in India.",
+    "entity": "India",
+    "topic": "technology",
+    "excerpt": "Technological improvements in battery systems and communication networks are enhancing drone performance in India.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e18",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Governments in India are developing regulatory frameworks to support commercial drone operations.",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "Governments in India are developing regulatory frameworks to support commercial drone operations.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e19",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "DJI Technology Co., Ltd. expanded its commercial drone portfolio in India with advanced AI-enabled drone systems.",
+    "entity": "DJI Technology Co., Ltd.",
+    "topic": "other",
+    "excerpt": "DJI Technology Co., Ltd. expanded its commercial drone portfolio in India with advanced AI-enabled drone systems.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e20",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Parrot Drones SAS introduced new professional drones in India focused on enterprise applications.",
+    "entity": "Parrot Drones SAS",
+    "topic": "other",
+    "excerpt": "Parrot Drones SAS introduced new professional drones in India focused on enterprise applications.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e21",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AeroVironment, Inc. enhanced its drone technologies in India for industrial and commercial use cases.",
+    "entity": "AeroVironment, Inc.",
+    "topic": "other",
+    "excerpt": "AeroVironment, Inc. enhanced its drone technologies in India for industrial and commercial use cases.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e22",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Skydio Inc. launched autonomous drone solutions in India with advanced navigation capabilities.",
+    "entity": "Skydio Inc.",
+    "topic": "other",
+    "excerpt": "Skydio Inc. launched autonomous drone solutions in India with advanced navigation capabilities.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e23",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Autel Robotics developed high-performance drones in India for mapping and inspection applications.",
+    "entity": "Autel Robotics",
+    "topic": "other",
+    "excerpt": "Autel Robotics developed high-performance drones in India for mapping and inspection applications.",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e24",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Major changes are expected in the India Commercial Drone Market.",
+    "entity": "India Commercial Drone Market",
+    "topic": "growth",
+    "excerpt": "| 13 | Major changes expected in India Commercial Drone Market |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e25",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The government offers incentives for the India Commercial Drone Market.",
+    "entity": "India Commercial Drone Market",
+    "topic": "policy",
+    "excerpt": "| 14 | Incentives by the government for India Commercial Drone Market |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e26",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Private investments impact the India Commercial Drone Market.",
+    "entity": "India Commercial Drone Market",
+    "topic": "growth",
+    "excerpt": "| 15 | Private investments and their impact on India Commercial Drone Market |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e27",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The market size, dynamics, and forecast by type for the India Commercial Drone Market is projected for 2025-2031.",
+    "entity": "India Commercial Drone Market",
+    "topic": "market size",
+    "excerpt": "| 16 | Market Size, Dynamics, And Forecast, By Type, 2025-2031 |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e28",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.735,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The market size, dynamics, and forecast by output for the India Commercial Drone Market is projected for 2025-2031.",
+    "entity": "India Commercial Drone Market",
+    "topic": "market size",
+    "excerpt": "| 17 | Market Size, Dynamics, And Forecast, By Output, 2025-2031 |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e29",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.735,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The market size, dynamics, and forecast by end user for the India Commercial Drone Market is projected for 2025-2031.",
+    "entity": "India Commercial Drone Market",
+    "topic": "market size",
+    "excerpt": "| 18 | Market Size, Dynamics, And Forecast, By End User, 2025-2031 |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e30",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.735,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The competitive landscape of the India Commercial Drone Market is covered.",
+    "entity": "India Commercial Drone Market",
+    "topic": "other",
+    "excerpt": "| 19 | Competitive Landscape Of India Commercial Drone Market |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e31",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Mergers and acquisitions are discussed.",
+    "entity": "Mergers and Acquisitions",
+    "topic": "other",
+    "excerpt": "| 20 | Mergers and Acquisitions |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e32",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Competitive Landscape is examined.",
+    "entity": "Competitive Landscape",
+    "topic": "other",
+    "excerpt": "| 21 | Competitive Landscape |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e33",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The growth strategy of leading players is outlined.",
+    "entity": "Growth strategy of leading players",
+    "topic": "growth",
+    "excerpt": "| 22 | Growth strategy of leading players |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e34",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The market share of vendors in the India Commercial Drone Market for 2024 is reported.",
+    "entity": "Market share of vendors, 2024",
+    "topic": "market share",
+    "excerpt": "| 23 | Market share of vendors, 2024 |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e35",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Company profiles are provided.",
+    "entity": "Company Profiles",
+    "topic": "other",
+    "excerpt": "| 24 | Company Profiles |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e36",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Unmet needs and opportunities for new suppliers are identified.",
+    "entity": "Unmet needs and opportunities for new suppliers",
+    "topic": "other",
+    "excerpt": "| 25 | Unmet needs and opportunities for new suppliers |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e37",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; semantic support check not run",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The report concludes.",
+    "entity": "Conclusion",
+    "topic": "other",
+    "excerpt": "| 26 | Conclusion |",
+    "source_id": "s_5511b9b5",
+    "date": "2026-04-09",
+    "excerpt_found": true,
+    "evidence_id": "s_5511b9b5_e38",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; semantic support check not run",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Founded in 2019 by Ankit Kumar",
+    "entity": "Ankit Kumar",
+    "topic": "other",
+    "excerpt": "Founded in 2019 by Ankit Kumar, Skye Air operates a hyperlocal drone delivery platform for sectors such as ecommerce, healthcare, and industrial supply chains.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "search",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Skye Air operates a hyperlocal drone delivery platform for sectors such as ecommerce, healthcare, and industrial supply chains",
+    "entity": "Skye Air",
+    "topic": "other",
+    "excerpt": "Founded in 2019 by Ankit Kumar, Skye Air operates a hyperlocal drone delivery platform for sectors such as ecommerce, healthcare, and industrial supply chains.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "search",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Skye Air has completed 3.6 million autonomous deliveries",
+    "entity": "Skye Air",
+    "topic": "market size",
+    "excerpt": "The company has already completed 3.6 million autonomous deliveries, with drones capable of carrying payloads up to 10 kg.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "search",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.623,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.85,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Skye Air drones are capable of carrying payloads up to 10 kg",
+    "entity": "Skye Air",
+    "topic": "technology",
+    "excerpt": "The company has already completed 3.6 million autonomous deliveries, with drones capable of carrying payloads up to 10 kg.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "search",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.643,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.85,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The fresh capital will help expand operations beyond Delhi-NCR into Bengaluru, Mumbai, Pune, Hyderabad, and Kolkata over the next 18 months",
+    "entity": "Skye Air",
+    "topic": "growth",
+    "excerpt": "The fresh capital will help expand operations beyond Delhi-NCR into Bengaluru, Mumbai, Pune, Hyderabad, and Kolkata over the next 18 months, while strengthening its AI-powered drone logistics infrastructure.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "search",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.623,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.85,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Skye Air Mobility raised $9 million in a Series B round led by IAN Alpha Fund",
+    "entity": "Skye Air Mobility",
+    "topic": "other",
+    "excerpt": "Drone logistics startup Skye Air Mobility has raised $9 million in a Series B round led by IAN Alpha Fund, with participation from AVNM Ventures, Faad Capital, and Bajaj Capital.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "search",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AVNM Ventures participated in the Series B round",
+    "entity": "AVNM Ventures",
+    "topic": "other",
+    "excerpt": "Drone logistics startup Skye Air Mobility has raised $9 million in a Series B round led by IAN Alpha Fund, with participation from AVNM Ventures, Faad Capital, and Bajaj Capital.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "search",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Faad Capital participated in the Series B round",
+    "entity": "Faad Capital",
+    "topic": "other",
+    "excerpt": "Drone logistics startup Skye Air Mobility has raised $9 million in a Series B round led by IAN Alpha Fund, with participation from AVNM Ventures, Faad Capital, and Bajaj Capital.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "search",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_76fdd5ee_e7",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_76fdd5ee_e7",
+    "conflict_with": []
+  },
+  {
+    "claim": "Bajaj Capital participated in the Series B round",
+    "entity": "Bajaj Capital",
+    "topic": "other",
+    "excerpt": "Drone logistics startup Skye Air Mobility has raised $9 million in a Series B round led by IAN Alpha Fund, with participation from AVNM Ventures, Faad Capital, and Bajaj Capital.",
+    "source_id": "s_76fdd5ee",
+    "date": "2026-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_76fdd5ee_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "search",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_76fdd5ee_e7",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_76fdd5ee_e7",
+    "conflict_with": []
+  },
+  {
+    "claim": "Drone insurance is not legally required in India as of 2025.",
+    "entity": "DGCA",
+    "topic": "policy",
+    "excerpt": "According to current DGCA regulations, drone insurance is not legally required in India as of 2025.",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": true,
+    "evidence_id": "s_c20dd9d8_e1",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.705,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The DGCA strongly advises insurance for commercial drone operations.",
+    "entity": "DGCA",
+    "topic": "policy",
+    "excerpt": "The DGCA and other aviation authorities strongly advise insurance, even though it is not required, particularly for commercial drone operations.",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": true,
+    "evidence_id": "s_c20dd9d8_e2",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.705,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HDFC ERGO provides drone insurance.",
+    "entity": "HDFC ERGO",
+    "topic": "other",
+    "excerpt": "Several well‑known insurance companies in India that provide drone insurance include: HDFC ERGO, Tata AIG, ICICI Lombard, New India Assurance, Turtlemint (Broker Platform), Avaana Insurance Brokers (Drone‑specialized brokers).",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": false,
+    "evidence_id": "s_c20dd9d8_e3",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.405,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Tata AIG provides drone insurance.",
+    "entity": "Tata AIG",
+    "topic": "other",
+    "excerpt": "Several well‑known insurance companies in India that provide drone insurance include: HDFC ERGO, Tata AIG, ICICI Lombard, New India Assurance, Turtlemint (Broker Platform), Avaana Insurance Brokers (Drone‑specialized brokers).",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": false,
+    "evidence_id": "s_c20dd9d8_e4",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_c20dd9d8_e3",
+    "confidence": 0.405,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_c20dd9d8_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "ICICI Lombard provides drone insurance.",
+    "entity": "ICICI Lombard",
+    "topic": "other",
+    "excerpt": "Several well‑known insurance companies in India that provide drone insurance include: HDFC ERGO, Tata AIG, ICICI Lombard, New India Assurance, Turtlemint (Broker Platform), Avaana Insurance Brokers (Drone‑specialized brokers).",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": false,
+    "evidence_id": "s_c20dd9d8_e5",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_c20dd9d8_e3",
+    "confidence": 0.405,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_c20dd9d8_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "New India Assurance provides drone insurance.",
+    "entity": "New India Assurance",
+    "topic": "other",
+    "excerpt": "Several well‑known insurance companies in India that provide drone insurance include: HDFC ERGO, Tata AIG, ICICI Lombard, New India Assurance, Turtlemint (Broker Platform), Avaana Insurance Brokers (Drone‑specialized brokers).",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": false,
+    "evidence_id": "s_c20dd9d8_e6",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_c20dd9d8_e3",
+    "confidence": 0.405,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_c20dd9d8_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "Turtlemint provides drone insurance through a broker platform.",
+    "entity": "Turtlemint",
+    "topic": "other",
+    "excerpt": "Several well‑known insurance companies in India that provide drone insurance include: HDFC ERGO, Tata AIG, ICICI Lombard, New India Assurance, Turtlemint (Broker Platform), Avaana Insurance Brokers (Drone‑specialized brokers).",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": false,
+    "evidence_id": "s_c20dd9d8_e7",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.405,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Avaana Insurance Brokers provides drone insurance as a specialized broker.",
+    "entity": "Avaana Insurance Brokers",
+    "topic": "other",
+    "excerpt": "Several well‑known insurance companies in India that provide drone insurance include: HDFC ERGO, Tata AIG, ICICI Lombard, New India Assurance, Turtlemint (Broker Platform), Avaana Insurance Brokers (Drone‑specialized brokers).",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": false,
+    "evidence_id": "s_c20dd9d8_e8",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.405,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Having insurance protects your investment",
+    "entity": "insurance",
+    "topic": "policy",
+    "excerpt": "In addition to protecting your investment, having insurance also boosts your reputation, keeps you safe from lawsuits, and increases client trust in your business.",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": true,
+    "evidence_id": "s_c20dd9d8_e9",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.675,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Having insurance boosts your reputation",
+    "entity": "insurance",
+    "topic": "policy",
+    "excerpt": "In addition to protecting your investment, having insurance also boosts your reputation, keeps you safe from lawsuits, and increases client trust in your business.",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": true,
+    "evidence_id": "s_c20dd9d8_e10",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.675,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Having insurance keeps you safe from lawsuits",
+    "entity": "insurance",
+    "topic": "policy",
+    "excerpt": "In addition to protecting your investment, having insurance also boosts your reputation, keeps you safe from lawsuits, and increases client trust in your business.",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": true,
+    "evidence_id": "s_c20dd9d8_e11",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.675,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Having insurance increases client trust in your business",
+    "entity": "insurance",
+    "topic": "policy",
+    "excerpt": "In addition to protecting your investment, having insurance also boosts your reputation, keeps you safe from lawsuits, and increases client trust in your business.",
+    "source_id": "s_c20dd9d8",
+    "date": "2025-07-31",
+    "excerpt_found": true,
+    "evidence_id": "s_c20dd9d8_e12",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.675,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.936,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

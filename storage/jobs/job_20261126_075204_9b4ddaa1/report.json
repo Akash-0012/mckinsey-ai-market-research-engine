@@ -1,0 +1,440 @@
+{
+  "job_id": "job_20261126_075204_9b4ddaa1",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "North America’s enterprise cybersecurity market was worth $47.3 billion in 2025, the largest share of the global market. (verify the current status) [E1][E2] Post‑quantum cryptography is becoming an operational requirement for enterprises that hold long‑lived data, run complex infrastructure, or face regulatory obligations.[E3] Enterprises are willing to pay premium pricing for early access to proven quantum‑resistant technologies, and major vendors are already embedding PQC into their platforms.[E4][E5] Zero‑trust adoption is not addressed in the available evidence.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The North American cybersecurity market was valued at $47.3 billion in 2025, representing the largest share of the global market.[E1][E2] Enterprises are paying premium prices for early access to proven quantum‑resistant technologies, and major vendors such as Palo Alto Networks and Cisco are integrating PQC capabilities into their security platforms.[E4][E5][E6]",
+      "citations": [
+        "E1",
+        "E2",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "Confirmed competitors include IBM, which provides CRYSTALS‑Kyber and CRYSTALS‑Dilithium in its enterprise cloud platforms and offers PQC integration services.[E7][E8] Palo Alto Networks has begun integrating PQC capabilities into its security platforms.[E5] Cisco is integrating quantum‑safe networking features.[E6] QuSecure offers a quantum‑safe orchestration platform for rapid deployment across enterprise networks.[E9] Arqit delivers a comprehensive platform spanning cryptographic inventory discovery and quantum‑safe protection.[E10] Preliminary leads include TCS, PQShield, SandboxAQ, ID Quantique, and KETS Quantum Security, but evidence is limited or not corroborated.[E11][E12][E13][E14][E15]",
+      "citations": [
+        "E7",
+        "E8",
+        "E5",
+        "E6",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Cloud providers are creating quantum‑ready security services and partnering with PQC specialists, opening a market for integrated solutions [E16].\n• Adopting PQC can protect enterprises from quantum attacks that could break RSA‑2048 keys, helping secure long‑term data [E17][E18][E7].\n• Early adopters can partner with emerging quantum‑safe vendors such as PQShield, ID Quantique, and KETS Quantum Security to build secure infrastructure [E19][E14][E15].\nRisks:\n• PQC algorithms need more processing power and memory, and digital signature verification can be orders of magnitude slower, which may affect authentication performance [E20][E21].\n• The high cost of PQC solutions and the complexity of integrating them into legacy systems can be a barrier for enterprises [E4][E20].\n• Implementing PQC before standards are finalized risks using unverified algorithms, potentially exposing organizations to security gaps (verify the current status) [E22][E23].",
+      "citations": [
+        "E16",
+        "E17",
+        "E18",
+        "E7",
+        "E19",
+        "E14",
+        "E15",
+        "E20",
+        "E21",
+        "E4",
+        "E22",
+        "E23"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: Cloud providers are creating quantum‑ready security services and partnering with PQC specialists, opening a market for integrated solutions [E16].\n• Validate this opportunity with a small pilot before scaling: Early adopters can partner with emerging quantum‑safe vendors such as PQShield, ID Quantique, and KETS Quantum Security to build secure infrastructure [E19][E14].\n• Use this finding as a hypothesis to validate with primary sources before acting: North America’s enterprise cybersecurity market was worth $47.3 billion in 2025, the largest share of the global market [E1][E2].",
+      "citations": [
+        "E16",
+        "E19",
+        "E14",
+        "E1",
+        "E2"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "Limited accepted evidence for: Zero‑Trust Adoption Assessment.\nThese 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• North America's Zero Trust Security Market will nearly double from $12.01B in 2024 to $22.51B in 2029, reflecting a 13.4% CAGR [E24] (publication date unknown).\n• North America leads global zero trust adoption due to regulatory pressures, advanced threat landscapes, and enterprise cloud migration [E25] (publication date unknown).\n• The Global Risk Institute’s 2026 Quantum Threat Timeline, produced with evolutionQ, estimates a CRQC is quite possible within 10 years and likely within 15 [E26] (a worldwide figure, not specific to the research region).\n• evolutionQ co-produced the Global Risk Institute’s Quantum Threat Timeline [E27] (a worldwide figure, not specific to the research region).\n• NTT DATA and Fortanix announced a global partnership on October 14, 2025 [E28] (a worldwide figure, not specific to the research region).\n• SEALSQ focuses on selling integrated solutions based on semiconductors, PKI and provisioning services, while developing post-quantum technology hardware and software products [E29] (publication date unknown).\n• SEALSQ Corp announced its intention to complete traditional existing PKI technology with advanced post-quantum cryptography (PQC) and post-quantum semiconductors [E30] (publication date unknown).\n• North America's cybersecurity market is projected to reach $63.3 billion in 2030 [E31] (publication date unknown).",
+      "citations": [
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 89 accepted, 24 need review (the 8 most relevant are listed in the review section) and 35 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nAbout 2% of the accepted facts come from market-research seller pages. These often repeat one another's figures, so two of them agreeing is weaker proof than it looks.\nOnly one market-size estimate was confirmed from accepted evidence, so it could not be corroborated across multiple sources.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- PQC: Post‑quantum cryptography is encryption designed to remain secure against attacks from quantum computers.\n- Zero‑trust: Zero‑trust is a security model that assumes no user or device is trusted by default, even inside the network.\n- CRYSTALS‑Kyber: CRYSTALS‑Kyber is a lattice‑based key‑encapsulation algorithm selected for standardization as a quantum‑resistant public‑key scheme.\n- CRYSTALS‑Dilithium: CRYSTALS‑Dilithium is a lattice‑based digital signature algorithm being standardized for quantum‑resistant authentication.\n- RSA‑2048: RSA‑2048 is a widely used public‑key encryption algorithm that could be broken by sufficiently powerful quantum computers.\n- Quantum‑safe: Quantum‑safe describes cryptographic methods that are believed to resist attacks from quantum computers.\n- Quantum‑ready: Quantum‑ready refers to security services prepared to incorporate quantum‑resistant technologies when needed.\n- ID Quantique: ID Quantique is a company that provides quantum‑safe encryption and key‑distribution solutions.\n- KETS Quantum Security: KETS Quantum Security is a vendor offering products that protect data using quantum‑resistant cryptography.\n- Palo Alto Networks: Palo Alto Networks is a cybersecurity firm that is adding post‑quantum cryptography features to its platforms.\n- Cisco: Cisco is a networking company integrating quantum‑safe capabilities into its security offerings.\n- IBM: IBM provides cloud services that include CRYSTALS‑Kyber and CRYSTALS‑Dilithium implementations for enterprises.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_a83912b6_e1",
+      "claim": "North America's cybersecurity market was valued at $47.3 billion in 2025.",
+      "source": "marketsandmarkets.com",
+      "source_url": "https://www.marketsandmarkets.com/Market-Reports/geography/cyber-security-market/North-America",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_a83912b6_e7",
+      "claim": "North America commands the largest share of the global cybersecurity market, valued at $47.3 billion in 2025.",
+      "source": "marketsandmarkets.com",
+      "source_url": "https://www.marketsandmarkets.com/Market-Reports/geography/cyber-security-market/North-America",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_c5c4227a_e20",
+      "claim": "Post quantum cryptography is an emerging operational requirement for enterprises with long-lived data, complex infrastructure, and regulatory obligations.",
+      "source": "pqshield.com",
+      "source_url": "https://pqshield.com/post-quantum-cryptography-companies",
+      "date": "2026-03-18",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_49265d32_e12",
+      "claim": "Enterprises are willing to pay premium pricing for early access to proven quantum-resistant technologies that ensure long-term data protection and regulatory compliance",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_1ac37ead_e25",
+      "claim": "Palo Alto Networks has begun integrating PQC capabilities into its security platforms.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_1ac37ead_e47",
+      "claim": "Cisco is integrating quantum-safe networking features.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_49265d32_e17",
+      "claim": "IBM provides CRYSTALS‑Kyber for key encapsulation and CRYSTALS‑Dilithium for digital signatures in its enterprise cloud platforms.",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_1ac37ead_e3",
+      "claim": "IBM offers PQC integration through its broader quantum-safe transformation services, building on its role in developing the lattice-based algorithms that underpin NIST’s standards.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_1ac37ead_e30",
+      "claim": "QuSecure provides a quantum-safe orchestration platform designed for rapid deployment across enterprise networks.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_1ac37ead_e31",
+      "claim": "Arqit delivers a comprehensive platform spanning cryptographic inventory discovery and quantum-safe protection, with Encryption Intelligence identifying cryptography across the organisation and NetworkSecure providing efficient software-based symmetric key agreement to secure data in transit.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_49265d32_e19",
+      "claim": "TCS offers enterprise‑grade post‑quantum cryptography consulting and implementation services for large‑scale cloud deployments.",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_1ac37ead_e1",
+      "claim": "PQShield has raised over $63 million and provides hardware and software PQC IP that can be embedded in chips, firmware, and applications, and supplies PQC solutions to semiconductor vendors and government agencies.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_1ac37ead_e2",
+      "claim": "SandboxAQ has raised over $1 billion and offers AQtive Guard to help enterprises secure AI across the enterprise and works with government agencies and large enterprises across defense, finance, and telecommunications.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_1ac37ead_e10",
+      "claim": "ID Quantique is listed among the leading quantum cryptography companies in 2026.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_1ac37ead_e13",
+      "claim": "KETS Quantum Security is listed among the leading quantum cryptography companies in 2026.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_49265d32_e11",
+      "claim": "Cloud service providers are developing quantum-ready security offerings and establishing partnerships with post-quantum cryptography specialists",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_49265d32_e4",
+      "claim": "RSA could be broken by quantum computers.",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.724,
+      "status": "accepted"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_49265d32_e8",
+      "claim": "RSA-2048 keys are 256 bytes, while some post-quantum cryptography algorithms require keys exceeding 1MB",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_c5c4227a_e17",
+      "claim": "PQShield focuses exclusively on delivering production-ready post quantum cryptography solutions.",
+      "source": "pqshield.com",
+      "source_url": "https://pqshield.com/post-quantum-cryptography-companies",
+      "date": "2026-03-18",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_49265d32_e9",
+      "claim": "Post-quantum cryptography algorithms typically require substantially more processing power and memory resources compared to traditional cryptographic methods",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_49265d32_e10",
+      "claim": "Digital signature verification with post-quantum cryptography can be orders of magnitude slower than classical alternatives, impacting user authentication systems and API security protocols",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_49265d32_e6",
+      "claim": "NIST is finalizing post-quantum cryptographic standards.",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_49265d32_e7",
+      "claim": "NIST has published initial post-quantum cryptography standards",
+      "source": "eureka.patsnap.com",
+      "source_url": "https://eureka.patsnap.com/report-post-quantum-cryptography-for-enterprise-cloud-compliance-strategies",
+      "date": "2025-04-01",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_e3b61d8c_e1",
+      "claim": "North America's Zero Trust Security Market will nearly double from $12.01B in 2024 to $22.51B in 2029, reflecting a 13.4% CAGR.",
+      "source": "marketsandmarkets.com",
+      "source_url": "https://www.marketsandmarkets.com/Market-Reports/geography/zero-trust-security-market/North-America",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_e3b61d8c_e2",
+      "claim": "North America leads global zero trust adoption due to regulatory pressures, advanced threat landscapes, and enterprise cloud migration.",
+      "source": "marketsandmarkets.com",
+      "source_url": "https://www.marketsandmarkets.com/Market-Reports/geography/zero-trust-security-market/North-America",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_1ac37ead_e18",
+      "claim": "The Global Risk Institute’s 2026 Quantum Threat Timeline, produced with evolutionQ, estimates a CRQC is quite possible within 10 years and likely within 15.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.73,
+      "status": "needs_review"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_1ac37ead_e19",
+      "claim": "evolutionQ co-produced the Global Risk Institute’s Quantum Threat Timeline.",
+      "source": "thequantuminsider.com",
+      "source_url": "https://thequantuminsider.com/2026/03/25/25-companies-building-the-quantum-cryptography-communications-markets",
+      "date": "2026-03-25",
+      "confidence": 0.73,
+      "status": "needs_review"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_a378e1f4_e1",
+      "claim": "NTT DATA and Fortanix announced a global partnership on October 14, 2025.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/ntt-data-fortanix-announce-global-120000046.html",
+      "date": "2025-10-14",
+      "confidence": 0.725,
+      "status": "needs_review"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_849913c0_e1",
+      "claim": "SEALSQ focuses on selling integrated solutions based on semiconductors, PKI and provisioning services, while developing post-quantum technology hardware and software products.",
+      "source": "stocktitan.net",
+      "source_url": "https://www.stocktitan.net/news/LAES/sealsq-to-enhance-traditional-pki-offering-with-post-quantum-vpac936otvwi.html",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_849913c0_e3",
+      "claim": "SEALSQ Corp announced its intention to complete traditional existing PKI technology with advanced post-quantum cryptography (PQC) and post-quantum semiconductors.",
+      "source": "stocktitan.net",
+      "source_url": "https://www.stocktitan.net/news/LAES/sealsq-to-enhance-traditional-pki-offering-with-post-quantum-vpac936otvwi.html",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_a83912b6_e2",
+      "claim": "North America's cybersecurity market is projected to reach $63.3 billion in 2030.",
+      "source": "marketsandmarkets.com",
+      "source_url": "https://www.marketsandmarkets.com/Market-Reports/geography/cyber-security-market/North-America",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_44dde6be_e1",
+      "claim": "Companies that had to comply with GDPR saw their market value drop by 0.6-1.1%, or from $42 to $76 billion in total, in the week it became enforceable.",
+      "source": "eurekalert.org",
+      "source_url": "https://www.eurekalert.org/news-releases/1051661",
+      "date": "2024-07-17",
+      "confidence": 0.696,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_a378e1f4_e5",
+      "claim": "IDC warns that enterprises that fail to prepare for the post-quantum era risk data breaches, operational disruptions, regulatory penalties, competitive disadvantage and erosion of customer trust.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/ntt-data-fortanix-announce-global-120000046.html",
+      "date": "2025-10-14",
+      "confidence": 0.775,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_075204_9b4ddaa1.pdf",
+  "warnings": []
+}

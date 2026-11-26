@@ -1,0 +1,432 @@
+{
+  "job_id": "job_20261125_204635_da5e1393",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "North America dominated the global cybersecurity market in 2025, commanding a share valued at $47.3 billion [E1] and $95.75 billion [E2]. The United States alone accounted for about 82 % of regional revenue [E3][E4], underscoring its central role in enterprise security. Open cybersecurity positions rose to 542,687 in 2025, a 4 % increase that signals sustained demand [E5]. However, a global shortfall of 4.8 million professionals [E6] and a U.S. gap of 225,000 mid‑level workers [E7] threaten to slow adoption of advanced solutions.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The North American cybersecurity market was valued at $47.3 billion in 2025 [E1] and $95.75 billion according to another estimate [E2], making it the largest regional segment. The United States dominated the region with an 82.74 % share in 2025 [E4], while solutions captured 64.78 % of revenue [E8][E9], indicating strong enterprise demand for integrated security suites.\nProjections show the global market will reach $580.18 billion by 2031, expanding at a 14.68 % CAGR [E10], offering innovation opportunities for North American firms. mid‑level workers [E7]—poses a risk that could temper adoption rates despite the growing market.",
+      "citations": [
+        "E1",
+        "E2",
+        "E4",
+        "E8",
+        "E9",
+        "E10",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "Preliminary competitor leads (single-source; not independently corroborated): Juniper Secure Analytics is a SIEM solution that offers real-time monitoring of security information and events with automated threat recognition and enforcement across the network [E11]. Verify these organizations across independent sources before making competitive comparisons.",
+      "citations": [
+        "E11"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Solutions captured 64.78 % of North American cybersecurity revenue in 2025, indicating strong enterprise demand for integrated security suites [E8][E9].\n• The global cybersecurity market is projected to reach $580.18 billion by 2031, growing at a 14.68 % CAGR, offering North American enterprises innovation opportunities [E10].\n• Mexico, part of North America, needs 35,000 cybersecurity specialists by 2025, creating a regional talent development opportunity for firms [E12][E13].\nRisks:\n• A worldwide shortfall of 4.8 million cybersecurity professionals, including a US gap of 225,000 mid‑level workers, creates a talent bottleneck for North American enterprises [E6][E7].\n• The United States holds roughly 82 % of the North American market, concentrating vendor power and raising supply‑chain risk [E3][E14].\n• Despite a 4 % rise in open positions, the persistent talent gap may slow adoption of advanced security solutions [E5].",
+      "citations": [
+        "E8",
+        "E9",
+        "E10",
+        "E12",
+        "E13",
+        "E6",
+        "E7",
+        "E3",
+        "E14",
+        "E5"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: Solutions captured 64.78 % of North American cybersecurity revenue in 2025, indicating strong enterprise demand for integrated security suites [E8][E9].\n• Validate this opportunity with a small pilot before scaling: The global cybersecurity market is projected to reach $580.18 billion by 2031, growing at a 14.68 % CAGR, offering North American enterprises innovation opportunities [E10].\n• Validate this opportunity with a small pilot before scaling: Mexico, part of North America, needs 35,000 cybersecurity specialists by 2025, creating a regional talent development opportunity for firms [E12][E13].",
+      "citations": [
+        "E8",
+        "E9",
+        "E10",
+        "E12",
+        "E13"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• BNLs compel public agencies and private firms to provide timely notification about breaches of personally identifiable information (PII) to affected state residents [E15] (publication date unknown).\n• Public policy responses include revamping state BNLs to provide consistent data collection and presentation standards, or creating a single federal-level BNL to provide uniform standards and more resources to enforce them [E16] (publication date unknown).\n• Large enterprises controlled 73.55% of the North America cybersecurity market size in 2025 [E17] (disagrees with another source).\n• On-premise deployments accounted for 55.63% of the North America cybersecurity market size in 2025 [E18] (disagrees with another source).\n• North America's cybersecurity market will expand from $47.3B in 2025 to $63.3B in 2030 at a 6.0% CAGR [E19] (publication date unknown).\n• Oracle’s framework for zero-trust cloud controls demonstrates identity governance, micro-segmentation, and encryption convergence to tighten attack surfaces [E20] (publication date unknown).\n• The forecasted market size of North America's cybersecurity market is about USD 63,349.6 million in 2030 [E21] (publication date unknown).\n• The SEC levied USD 7 million in penalties on four listed technology companies for deficient SolarWinds-related disclosures [E22] (publication date unknown).",
+      "citations": [
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 42 accepted, 40 need review (the 8 most relevant are listed in the review section) and 11 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nAbout 36% of the accepted facts come from market-research seller pages. These often repeat one another's figures, so two of them agreeing is weaker proof than it looks.\nMarket-size estimates from accepted evidence are cited with their sources and shown side by side rather than averaged.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- Cybersecurity: The practice of protecting computers, networks, and data from unauthorized access or attacks.\n- CAGR: The average yearly growth rate of an investment or market over a period, expressed as a percentage.\n- SIEM: Software that collects and analyzes security event data to detect and respond to threats in real time.\n- Talent gap: A shortage of qualified professionals needed to fill cybersecurity roles.\n- Open cybersecurity positions: Job openings that are currently unfilled in the cybersecurity field.\n- Mid‑level workers: Security professionals with several years of experience who are not entry‑level or senior staff.\n- Juniper Secure Analytics: A specific SIEM product that monitors security events and automates threat detection.\n- North American cybersecurity market: The total spending on cybersecurity products and services within North America.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_a83912b6_e5",
+      "claim": "North America commands the largest share of the global cybersecurity market, valued at $47.3 billion in 2025, reflecting the region's critical role in digital infrastructure and enterprise security investments.",
+      "source": "marketsandmarkets.com",
+      "source_url": "https://www.marketsandmarkets.com/Market-Reports/geography/cyber-security-market/North-America",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_cf98651b_e1",
+      "claim": "The North America Cybersecurity Market size was valued at USD 95.75 billion in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_ffd09881_e3",
+      "claim": "The United States accounts for around 82% of the market share in its region.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/cybersecurity-solutions-market-research-report-150700809.html",
+      "date": "2026-03-11",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_cf98651b_e11",
+      "claim": "The United States dominated the market with an 82.74% share in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_cf98651b_e24",
+      "claim": "North America entered 2025 with 542,687 open cybersecurity positions, a 4% increase even after employer headcount cuts of 2.7% in 2024.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_d1d9fe03_e1",
+      "claim": "The world faces a shortfall of 4.8 million cybersecurity professionals.",
+      "source": "xantrion.com",
+      "source_url": "https://www.xantrion.com/articles/cybersecurity-skills-gap-talent-shortage-2025",
+      "date": "2025-09-02",
+      "confidence": 0.741,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_d1d9fe03_e2",
+      "claim": "In the United States, there is a shortfall of 225,000 mid-level cybersecurity workers.",
+      "source": "xantrion.com",
+      "source_url": "https://www.xantrion.com/articles/cybersecurity-skills-gap-talent-shortage-2025",
+      "date": "2025-09-02",
+      "confidence": 0.741,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_cf98651b_e3",
+      "claim": "Solutions accounted for 64.78% of revenue share in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_5e1ab900_e6",
+      "claim": "Solutions retained a 64.78% share of the North America cybersecurity market in 2025.",
+      "source": "researchandmarkets.com",
+      "source_url": "https://www.researchandmarkets.com/report/north-america-it-security-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_ffd09881_e1",
+      "claim": "The Cybersecurity Solutions Market was valued at USD 255 billion in 2025 and projected to reach USD 580.18 billion by 2031, expanding at a CAGR of 14.68%.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/cybersecurity-solutions-market-research-report-150700809.html",
+      "date": "2026-03-11",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_af2ca5ff_e6",
+      "claim": "Juniper Secure Analytics is a SIEM solution that offers real-time monitoring of security information and events with automated threat recognition and enforcement across the network",
+      "source": "sdxcentral.com",
+      "source_url": "https://www.sdxcentral.com/analysis/comparing-hpe-and-juniper-networks-security-portfolios-who-does-it-better",
+      "date": "2026-11-12",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_5e1ab900_e5",
+      "claim": "Mexico alone needs 35,000 cybersecurity specialists by 2025.",
+      "source": "researchandmarkets.com",
+      "source_url": "https://www.researchandmarkets.com/report/north-america-it-security-market",
+      "date": "",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_cf98651b_e25",
+      "claim": "Mexico needs 35,000 specialists by 2025, and 65% of local organizations cite talent scarcity as top barrier, leading to an 80% increase in advanced-technology spending.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_cf98651b_e33",
+      "claim": "The United States held 82.74% of the North America cybersecurity market in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_209b5379_e1",
+      "claim": "BNLs compel public agencies and private firms to provide timely notification about breaches of personally identifiable information (PII) to affected state residents.",
+      "source": "carlsonschool.umn.edu",
+      "source_url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2023-09/GV_BNL_Forthcoming_RL&E_18Sept2023.pdf",
+      "date": "",
+      "confidence": 0.792,
+      "status": "needs_review"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_209b5379_e2",
+      "claim": "Public policy responses include revamping state BNLs to provide consistent data collection and presentation standards, or creating a single federal-level BNL to provide uniform standards and more resources to enforce them.",
+      "source": "carlsonschool.umn.edu",
+      "source_url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2023-09/GV_BNL_Forthcoming_RL&E_18Sept2023.pdf",
+      "date": "",
+      "confidence": 0.792,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_cf98651b_e7",
+      "claim": "Large enterprises controlled 73.55% of the North America cybersecurity market size in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.693,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_cf98651b_e31",
+      "claim": "On-premise deployments accounted for 55.63% of the North America cybersecurity market size in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.693,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_a83912b6_e1",
+      "claim": "North America's cybersecurity market will expand from $47.3B in 2025 to $63.3B in 2030 at a 6.0% CAGR.",
+      "source": "marketsandmarkets.com",
+      "source_url": "https://www.marketsandmarkets.com/Market-Reports/geography/cyber-security-market/North-America",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_5e1ab900_e9",
+      "claim": "Oracle’s framework for zero-trust cloud controls demonstrates identity governance, micro-segmentation, and encryption convergence to tighten attack surfaces.",
+      "source": "researchandmarkets.com",
+      "source_url": "https://www.researchandmarkets.com/report/north-america-it-security-market",
+      "date": "",
+      "confidence": 0.637,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_a83912b6_e3",
+      "claim": "The forecasted market size of North America's cybersecurity market is about USD 63,349.6 million in 2030.",
+      "source": "marketsandmarkets.com",
+      "source_url": "https://www.marketsandmarkets.com/Market-Reports/geography/cyber-security-market/North-America",
+      "date": "",
+      "confidence": 0.623,
+      "status": "needs_review"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_5e1ab900_e1",
+      "claim": "The SEC levied USD 7 million in penalties on four listed technology companies for deficient SolarWinds-related disclosures.",
+      "source": "researchandmarkets.com",
+      "source_url": "https://www.researchandmarkets.com/report/north-america-it-security-market",
+      "date": "",
+      "confidence": 0.617,
+      "status": "needs_review"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_d1d9fe03_e3",
+      "claim": "The Asia-Pacific region faces the largest overall cybersecurity talent shortage.",
+      "source": "xantrion.com",
+      "source_url": "https://www.xantrion.com/articles/cybersecurity-skills-gap-talent-shortage-2025",
+      "date": "2025-09-02",
+      "confidence": 0.771,
+      "status": "accepted"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_ffd09881_e6",
+      "claim": "APAC is expected to have a high growth rate of 17.45% during the forecast period.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/cybersecurity-solutions-market-research-report-150700809.html",
+      "date": "2026-03-11",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_b45bdff4_e1",
+      "claim": "GDPR requires notification within 72 hours after becoming aware of a personal data breach.",
+      "source": "decryptiondigest.com",
+      "source_url": "https://www.decryptiondigest.com/blog/breach-notification-regulatory-timeline-gdpr-ccpa-hipaa-state-laws",
+      "date": "2026-07-10",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_af2ca5ff_e8",
+      "claim": "HPE does not currently have comparable network security tooling like Juniper's SIEM and advanced threat prevention solutions",
+      "source": "sdxcentral.com",
+      "source_url": "https://www.sdxcentral.com/analysis/comparing-hpe-and-juniper-networks-security-portfolios-who-does-it-better",
+      "date": "2026-11-12",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_5e1ab900_e4",
+      "claim": "North America entered 2025 with 542,687 open cybersecurity positions.",
+      "source": "researchandmarkets.com",
+      "source_url": "https://www.researchandmarkets.com/report/north-america-it-security-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_cf98651b_e35",
+      "claim": "Canada’s domestic cybersecurity market was USD 13.74 billion in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/north-america-cybersecurity-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_511cb228_e1",
+      "claim": "The survey region is North America.",
+      "source": "statista.com",
+      "source_url": "https://www.statista.com/statistics/1557606/north-america-top-tech-priorities-for-companies",
+      "date": "2024-09-24",
+      "confidence": 0.733,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_ffd09881_e2",
+      "claim": "North America dominated the global cybersecurity solutions market share in 2025.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/cybersecurity-solutions-market-research-report-150700809.html",
+      "date": "2026-03-11",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_ffd09881_e7",
+      "claim": "The Mexico Cybersecurity Summit 2025 supported market growth by strengthening collaboration between government, enterprises, and technology providers.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/cybersecurity-solutions-market-research-report-150700809.html",
+      "date": "2026-03-11",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_b45bdff4_e5",
+      "claim": "HIPAA's Breach Notification Rule applies to covered entities and their business associates handling protected health information.",
+      "source": "decryptiondigest.com",
+      "source_url": "https://www.decryptiondigest.com/blog/breach-notification-regulatory-timeline-gdpr-ccpa-hipaa-state-laws",
+      "date": "2026-07-10",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_b45bdff4_e7",
+      "claim": "All 50 US states plus DC, Puerto Rico, and US territories have data breach notification laws.",
+      "source": "decryptiondigest.com",
+      "source_url": "https://www.decryptiondigest.com/blog/breach-notification-regulatory-timeline-gdpr-ccpa-hipaa-state-laws",
+      "date": "2026-07-10",
+      "confidence": 0.78,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261125_204635_da5e1393.pdf",
+  "warnings": []
+}

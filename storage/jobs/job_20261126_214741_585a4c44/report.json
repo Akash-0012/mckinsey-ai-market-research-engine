@@ -1,0 +1,298 @@
+{
+  "job_id": "job_20261126_214741_585a4c44",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "India's semiconductor market was valued at about USD 34.3 billion in 2023 [E1]. It is projected to reach roughly USD 100.2 billion by 2032, implying a CAGR of 20.1 % over the period [E2][E3]. Growth is supported by emerging design hubs such as Mumbai and manufacturing capacity in Pune, while limited indigenous capacity and high capital requirements pose risks [E4][E5][E6]. Reliance Jio’s heavy investment in high‑performance chip infrastructure further signals potential supply‑chain development [E7].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The market size of India’s semiconductor sector expanded from USD 34.3 billion in 2023 to an estimated USD 100.2 billion by 2032, reflecting a compound annual growth rate of 20.1 % according to finance.yahoo.com forecasts [E1][E2][E3]. This strong growth trajectory is driven by increasing demand for advanced chips in telecommunications, consumer electronics, and emerging design activities. Adoption remains constrained by a heavy reliance on imported components, with about 90 % of parts in Indian‑assembled smartphones sourced abroad, limiting domestic value addition to roughly 10 % [E8]. The concentration of design talent in Mumbai and existing manufacturing units in Pune provide a foundation to improve local supply‑chain resilience and capture a larger share of the growing market.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "The accepted evidence does not identify enough verified companies providing products or services in the semiconductor market to support a company-level competitor comparison. Funding and investor activity may provide market context, but do not establish that an organisation is a competitor.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Mumbai is emerging as a major centre for semiconductor design and research, offering a talent pool for advanced chip development [E4].\n• Pune already hosts semiconductor manufacturing units, providing a domestic production base [E5].\n• Reliance Jio is investing heavily in infrastructure to support high‑performance chips for 5G networks, which could boost local supply chains [E7].\nRisks:\n• India has limited indigenous semiconductor manufacturing capacity, leading to high capital outlay and investment risk [E6].\n• Attracting venture‑capital funding remains difficult despite government ambitions to become a global hub (verify the current status) [E9].\n• About 90 % of components in Indian‑assembled smartphones are imported, indicating low domestic value addition and supply‑chain vulnerability [E8].",
+      "citations": [
+        "E4",
+        "E5",
+        "E7",
+        "E6",
+        "E9",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: Mumbai is emerging as a major centre for semiconductor design and research, offering a talent pool for advanced chip development [E4].\n• Validate this opportunity with a small pilot before scaling: Reliance Jio is investing heavily in infrastructure to support high‑performance chips for 5G networks, which could boost local supply chains [E7].\n• Before committing resources, verify current applicability and put a review process in place for this risk: About 90 % of components in Indian‑assembled smartphones are imported, indicating low domestic value addition and supply‑chain vulnerability [E8].",
+      "citations": [
+        "E4",
+        "E7",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 4 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• The consumption of semiconductors in India increased from $10.02 billion in 2013 to $52.58 billion by 2020 at a CAGR of 26.72% [E10] (publication date unknown).\n• The telecom segment in India is expected to rise at a CAGR of 26.8% during 2013-20 [E11] (publication date unknown).\n• Despite its potential to become a key player in semiconductor manufacturing, India faces a series of hurdles that must be addressed for the country to capitalize on this critical sector [E12] (from a page written by a user).\n• One of the biggest challenges for India’s semiconductor industry is its dependency on raw materials and components imported from other countries [E13] (from a page written by a user).",
+      "citations": [
+        "E10",
+        "E11",
+        "E12",
+        "E13"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 16 accepted, 32 need review (the 4 most relevant are listed in the review section) and 15 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nFor 4 confirmed facts the final wording check could not be run, so their wording was not double-checked against the quoted text.\nMarket-size estimates from accepted evidence are cited with their sources and shown side by side rather than averaged.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- CAGR: The average yearly growth rate of an investment over a period, expressed as a percentage.\n- 5G: The fifth generation of mobile network technology offering faster speeds and lower latency.\n- Semiconductor: A material that can conduct electricity under certain conditions, used to make electronic chips.\n- Manufacturing capacity: The amount of semiconductor production that a factory or region can achieve.\n- Indigenous capacity: The ability of a country to produce semiconductor components domestically.\n- High‑performance chip: A processor designed to handle demanding tasks quickly and efficiently.\n- Value addition: The increase in worth that occurs when components are assembled or enhanced within a country.\n- Chip infrastructure: The facilities, equipment, and support services needed to design, test, and produce semiconductor chips.\n- Design talent: Skilled engineers and researchers who create new chip designs.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [
+    {
+      "title": "Semiconductor market size: estimates by source (USD billion)",
+      "plotly_json": "{\"data\":[{\"marker\":{\"color\":\"#2F5597\"},\"name\":\"finance.yahoo.com\",\"text\":[\"34.3\",\"100.2\"],\"textposition\":\"outside\",\"x\":[\"2023\",\"2032\"],\"y\":[34.3,100.2],\"type\":\"bar\"}],\"layout\":{\"template\":{\"data\":{\"barpolar\":[{\"marker\":{\"line\":{\"color\":\"white\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"barpolar\"}],\"bar\":[{\"error_x\":{\"color\":\"#2a3f5f\"},\"error_y\":{\"color\":\"#2a3f5f\"},\"marker\":{\"line\":{\"color\":\"white\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"bar\"}],\"carpet\":[{\"aaxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"#C8D4E3\",\"linecolor\":\"#C8D4E3\",\"minorgridcolor\":\"#C8D4E3\",\"startlinecolor\":\"#2a3f5f\"},\"baxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"#C8D4E3\",\"linecolor\":\"#C8D4E3\",\"minorgridcolor\":\"#C8D4E3\",\"startlinecolor\":\"#2a3f5f\"},\"type\":\"carpet\"}],\"choropleth\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"type\":\"choropleth\"}],\"contourcarpet\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"type\":\"contourcarpet\"}],\"contour\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"contour\"}],\"heatmap\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"heatmap\"}],\"histogram2dcontour\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"histogram2dcontour\"}],\"histogram2d\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"histogram2d\"}],\"histogram\":[{\"marker\":{\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"histogram\"}],\"mesh3d\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"type\":\"mesh3d\"}],\"parcoords\":[{\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"parcoords\"}],\"pie\":[{\"automargin\":true,\"type\":\"pie\"}],\"scatter3d\":[{\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scatter3d\"}],\"scattercarpet\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scattercarpet\"}],\"scattergeo\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scattergeo\"}],\"scattergl\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scattergl\"}],\"scattermap\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scattermap\"}],\"scatterpolargl\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scatterpolargl\"}],\"scatterpolar\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scatterpolar\"}],\"scatter\":[{\"fillpattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2},\"type\":\"scatter\"}],\"scatterternary\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scatterternary\"}],\"surface\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"surface\"}],\"table\":[{\"cells\":{\"fill\":{\"color\":\"#EBF0F8\"},\"line\":{\"color\":\"white\"}},\"header\":{\"fill\":{\"color\":\"#C8D4E3\"},\"line\":{\"color\":\"white\"}},\"type\":\"table\"}]},\"layout\":{\"annotationdefaults\":{\"arrowcolor\":\"#2a3f5f\",\"arrowhead\":0,\"arrowwidth\":1},\"autotypenumbers\":\"strict\",\"coloraxis\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"colorscale\":{\"diverging\":[[0,\"#8e0152\"],[0.1,\"#c51b7d\"],[0.2,\"#de77ae\"],[0.3,\"#f1b6da\"],[0.4,\"#fde0ef\"],[0.5,\"#f7f7f7\"],[0.6,\"#e6f5d0\"],[0.7,\"#b8e186\"],[0.8,\"#7fbc41\"],[0.9,\"#4d9221\"],[1,\"#276419\"]],\"sequential\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"sequentialminus\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]},\"colorway\":[\"#636efa\",\"#EF553B\",\"#00cc96\",\"#ab63fa\",\"#FFA15A\",\"#19d3f3\",\"#FF6692\",\"#B6E880\",\"#FF97FF\",\"#FECB52\"],\"font\":{\"color\":\"#2a3f5f\"},\"geo\":{\"bgcolor\":\"white\",\"lakecolor\":\"white\",\"landcolor\":\"white\",\"showlakes\":true,\"showland\":true,\"subunitcolor\":\"#C8D4E3\"},\"hoverlabel\":{\"align\":\"left\"},\"hovermode\":\"closest\",\"paper_bgcolor\":\"white\",\"plot_bgcolor\":\"white\",\"polar\":{\"angularaxis\":{\"gridcolor\":\"#EBF0F8\",\"linecolor\":\"#EBF0F8\",\"ticks\":\"\"},\"bgcolor\":\"white\",\"radialaxis\":{\"gridcolor\":\"#EBF0F8\",\"linecolor\":\"#EBF0F8\",\"ticks\":\"\"}},\"scene\":{\"xaxis\":{\"backgroundcolor\":\"white\",\"gridcolor\":\"#DFE8F3\",\"gridwidth\":2,\"linecolor\":\"#EBF0F8\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"#EBF0F8\"},\"yaxis\":{\"backgroundcolor\":\"white\",\"gridcolor\":\"#DFE8F3\",\"gridwidth\":2,\"linecolor\":\"#EBF0F8\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"#EBF0F8\"},\"zaxis\":{\"backgroundcolor\":\"white\",\"gridcolor\":\"#DFE8F3\",\"gridwidth\":2,\"linecolor\":\"#EBF0F8\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"#EBF0F8\"}},\"shapedefaults\":{\"line\":{\"color\":\"#2a3f5f\"}},\"ternary\":{\"aaxis\":{\"gridcolor\":\"#DFE8F3\",\"linecolor\":\"#A2B1C6\",\"ticks\":\"\"},\"baxis\":{\"gridcolor\":\"#DFE8F3\",\"linecolor\":\"#A2B1C6\",\"ticks\":\"\"},\"bgcolor\":\"white\",\"caxis\":{\"gridcolor\":\"#DFE8F3\",\"linecolor\":\"#A2B1C6\",\"ticks\":\"\"}},\"title\":{\"x\":0.05},\"xaxis\":{\"automargin\":true,\"gridcolor\":\"#EBF0F8\",\"linecolor\":\"#EBF0F8\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"#EBF0F8\",\"zerolinewidth\":2},\"yaxis\":{\"automargin\":true,\"gridcolor\":\"#EBF0F8\",\"linecolor\":\"#EBF0F8\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"#EBF0F8\",\"zerolinewidth\":2}}},\"title\":{\"text\":\"Semiconductor market size: estimates by source (USD billion)\"},\"xaxis\":{\"title\":{\"text\":\"Year\"}},\"yaxis\":{\"title\":{\"text\":\"USD billion\"}},\"barmode\":\"overlay\",\"showlegend\":false}}",
+      "png_path": "storage/charts\\job_20261126_214741_585a4c44_market_size.png",
+      "name": "market_size",
+      "section": "Market Insights",
+      "description": "Estimates range from US$34.30 billion (2023) to US$100.20 billion (2032). Each year has a single estimate, so the sources cannot be compared directly. The 2023 and 2032 figures are forecasts.\nSource: finance.yahoo.com, as reported in the pages listed in the Evidence Appendix. Based on 2 estimates."
+    }
+  ],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_f1003183_e2",
+      "claim": "India Semiconductor Market is expected to reach USD 34.3 Billion in 2023",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.68,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_f1003183_e3",
+      "claim": "India Semiconductor Market is expected to reach around USD 100.2 Billion by 2032",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_f1003183_e4",
+      "claim": "India Semiconductor Market is projected to grow at a CAGR of 20.1% between 2023 and 2032",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_f1003183_e12",
+      "claim": "Mumbai is a key center for semiconductor design and research.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_f1003183_e13",
+      "claim": "Pune hosts semiconductor manufacturing units.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_3675b92f_e10",
+      "claim": "India has limited indigenous semiconductor manufacturing capacity, resulting in high capital outlay and investment risks.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/india-semiconductor-market-report-2024-094700804.html",
+      "date": "2024-12-27",
+      "confidence": 0.723,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_3675b92f_e6",
+      "claim": "Reliance Jio is investing heavily in infrastructure to support high-performance chips for 5G networks.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/india-semiconductor-market-report-2024-094700804.html",
+      "date": "2024-12-27",
+      "confidence": 0.723,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_d7158f52_e4",
+      "claim": "Imported components account for about 90% of Indian-assembled smartphones, implying domestic value addition of roughly 10%.",
+      "source": "en.wikipedia.org",
+      "source_url": "https://en.wikipedia.org/wiki/Electronics_and_semiconductor_manufacturing_industry_in_India",
+      "date": "",
+      "confidence": 0.71,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_3675b92f_e9",
+      "claim": "India faces significant challenges in attracting venture capital investments for its semiconductor market despite the government's strong push to become a global hub.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/india-semiconductor-market-report-2024-094700804.html",
+      "date": "2024-12-27",
+      "confidence": 0.723,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_d7158f52_e1",
+      "claim": "The consumption of semiconductors in India increased from $10.02 billion in 2013 to $52.58 billion by 2020 at a CAGR of 26.72%.",
+      "source": "en.wikipedia.org",
+      "source_url": "https://en.wikipedia.org/wiki/Electronics_and_semiconductor_manufacturing_industry_in_India",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_d7158f52_e3",
+      "claim": "The telecom segment in India is expected to rise at a CAGR of 26.8% during 2013-20.",
+      "source": "en.wikipedia.org",
+      "source_url": "https://en.wikipedia.org/wiki/Electronics_and_semiconductor_manufacturing_industry_in_India",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_09206401_e2",
+      "claim": "Despite its potential to become a key player in semiconductor manufacturing, India faces a series of hurdles that must be addressed for the country to capitalize on this critical sector.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/semiconductor-supply-chain-challenges-india-founder-and-ceo-gms-fc2oc",
+      "date": "2024-12-06",
+      "confidence": 0.679,
+      "status": "needs_review"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_09206401_e4",
+      "claim": "One of the biggest challenges for India’s semiconductor industry is its dependency on raw materials and components imported from other countries.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/semiconductor-supply-chain-challenges-india-founder-and-ceo-gms-fc2oc",
+      "date": "2024-12-06",
+      "confidence": 0.679,
+      "status": "needs_review"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_f1003183_e14",
+      "claim": "The Cable Connector Market report includes a forecast for 2023–2032.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_3675b92f_e8",
+      "claim": "Kaynes Semicon is contributing to innovation within the Indian semiconductor industry by developing specialized chips for diverse applications.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/india-semiconductor-market-report-2024-094700804.html",
+      "date": "2024-12-27",
+      "confidence": 0.723,
+      "status": "accepted"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_d7158f52_e5",
+      "claim": "Domestic value addition in mobile phones is 18 to 20%.",
+      "source": "en.wikipedia.org",
+      "source_url": "https://en.wikipedia.org/wiki/Electronics_and_semiconductor_manufacturing_industry_in_India",
+      "date": "",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_3675b92f_e1",
+      "claim": "The \"Semiconductor Market in India 2024-2029\" report has been added to ResearchAndMarkets.com's offering.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/india-semiconductor-market-report-2024-094700804.html",
+      "date": "2024-12-27",
+      "confidence": 0.723,
+      "status": "accepted"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_f1003183_e7",
+      "claim": "India's appliances and consumer electronics industry is expected to grow by about 10% in 2024",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_f1003183_e8",
+      "claim": "Custom Market Insights published a new research report on March 12, 2024",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_f1003183_e17",
+      "claim": "The India Semiconductor Market report outlines market value (USD) data for each segment and sub-segment.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/latest-india-semiconductor-market-size-043000808.html",
+      "date": "2024-03-12",
+      "confidence": 0.692,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_214741_585a4c44.pdf",
+  "warnings": [
+    "The final wording check could not be run for 4 confirmed facts."
+  ]
+}

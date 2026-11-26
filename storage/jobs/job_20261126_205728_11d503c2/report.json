@@ -1,0 +1,403 @@
+{
+  "job_id": "job_20261126_205728_11d503c2",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "Europe now has over 1 million public EV chargers operational across the EU [E1]. The average charger power has risen 12 % recently, indicating a shift toward higher‑power fast charging [E2]. The market is forecast to reach USD 20.6 billion by 2030, expanding at a CAGR of 29.49 % [E3]. The EU has earmarked €600 million for charging and hydrogen infrastructure, supporting further rollout (verify the current status) [E4].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The European EV charging infrastructure market has surpassed the pilot phase, with more than 1 million public chargers already deployed and a projected valuation of USD 20.6 billion by 2030, driven by a robust CAGR of 29.49 % [E1] [E3]. This growth aligns with broader EV adoption trends, such as a 40 % increase in electric car sales in 2025, underscoring rising demand for accessible charging points [E5]. Average charger power in Europe increased by 12 %, reflecting a market shift toward higher‑power fast chargers that can meet the needs of faster‑charging EVs [E2]. The EU’s allocation of €600 million to charging and hydrogen infrastructure provides financial backing for expanding high‑power networks, while Morek’s presence in over 10 countries offers a ready supply base for new charger models (verify the current status) [E4] [E6].",
+      "citations": [
+        "E1",
+        "E3",
+        "E5",
+        "E2",
+        "E4",
+        "E6"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "Preliminary competitor leads (single-source; not independently corroborated): Olink is a trusted EV charger manufacturer based in China [E7]. Verify these organizations across independent sources before making competitive comparisons.",
+      "citations": [
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• The EU has allocated €600 million to charging and hydrogen infrastructure, creating funding for network expansion (verify the current status) [E4].\n• The 12 % rise in average charger power signals demand for higher‑power fast chargers [E2].\n• Morek operates in over 10 European countries, offering a ready local supply base for new charger models [E6].\nRisks:\n• Denmark and Slovenia have slipped in charger‑ratio or average power metrics, showing uneven rollout across Europe [E8][E9].\n• VAT on EV chargers ranges from 19 % to 25 %, which can raise purchase costs and slow adoption (verify the current status) [E10].\n• Market growth (CAGR 29.49 %) may outpace supply chains, especially as import duties of up to 3 % apply to chargers (verify the current status) [E3][E10].",
+      "citations": [
+        "E4",
+        "E2",
+        "E6",
+        "E8",
+        "E9",
+        "E10",
+        "E3"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: The EU has allocated €600 million to charging and hydrogen infrastructure, creating funding for network expansion (verify the current status) [E4].\n• Validate this opportunity with a small pilot before scaling: The 12 % rise in average charger power signals demand for higher‑power fast chargers [E2].\n• Before committing resources, verify current applicability and put a review process in place for this risk: VAT on EV chargers ranges from 19 % to 25 %, which can raise purchase costs and slow adoption [E10].",
+      "citations": [
+        "E4",
+        "E2",
+        "E10"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "Limited accepted evidence for: Market size and growth analysis.\nThese 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• The EIB aims to reduce CO2 emissions by 31,000 tons per year through e‑mobility projects [E11] (publication date unknown).\n• Allego has deployed over 26,000 charging ports across 12 European countries [E12] (publication date unknown).\n• HERE is the global leader in mapping and location technology [E13] (a worldwide figure, not specific to the research region).\n• Olink has deployed over 500 charging systems across 30 countries worldwide [E14] (a worldwide figure, not specific to the research region).\n• Olink holds more than 50 globally certified charging technology patents [E15] (a worldwide figure, not specific to the research region).\n• Europe added 245,000 public charge points in 2025, a 27% increase [E16] (the wording goes beyond the quoted text).\n• Wenea is a Spanish CPO planning to deploy 470 charging stations in Spain by 2022 [E17] (the figure may be out of date).\n• Greenway is the largest charging provider [E18] (publication date unknown).",
+      "citations": [
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 23 accepted, 36 need review (the 8 most relevant are listed in the review section) and 14 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nMarket-size estimates from accepted evidence are cited with their sources and shown side by side rather than averaged.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- EV: Abbreviation for electric vehicle, a car that runs on electricity instead of gasoline.\n- EU: Short for European Union, a political and economic union of European countries.\n- CAGR: Stands for Compound Annual Growth Rate, a measure of yearly growth over a period.\n- USD: United States Dollar, the currency used for the market value estimate.\n- VAT: Value‑Added Tax, a consumption tax added to the price of goods such as chargers.\n- Hydrogen infrastructure: Facilities and networks that produce, store, or dispense hydrogen for energy use.\n- Morek: A company operating in multiple European countries that supplies EV charging equipment.\n- Olink: A Chinese manufacturer that produces electric vehicle chargers.\n- Charger power: The amount of electrical power a charger can deliver, influencing charging speed.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_42a8d07b_e2",
+      "claim": "Europe has moved past the pilot phase, with over 1 million public chargers already operational across the EU.",
+      "source": "ev.morek.eu",
+      "source_url": "https://ev.morek.eu/eu-unlocks-e600m-for-charging-h%E2%82%82-what-this-means-for-europes-next-wave-of-ev-charging-infrastructure",
+      "date": "2025-12-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_91f727d2_e5",
+      "claim": "Average charger power increased 12% in Europe.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.771,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_a85ca8bb_e2",
+      "claim": "The European EV charging infrastructure market is expected to reach USD 20.6 billion by 2030, growing at a CAGR of 29.49%.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.762,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_42a8d07b_e1",
+      "claim": "The EU announced €600 million allocated to charging and hydrogen infrastructure.",
+      "source": "ev.morek.eu",
+      "source_url": "https://ev.morek.eu/eu-unlocks-e600m-for-charging-h%E2%82%82-what-this-means-for-europes-next-wave-of-ev-charging-infrastructure",
+      "date": "2025-12-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_42a8d07b_e3",
+      "claim": "In 2025, electric car sales grew by 40%.",
+      "source": "ev.morek.eu",
+      "source_url": "https://ev.morek.eu/eu-unlocks-e600m-for-charging-h%E2%82%82-what-this-means-for-europes-next-wave-of-ev-charging-infrastructure",
+      "date": "2025-12-02",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_42a8d07b_e6",
+      "claim": "Morek has local presence across 10+ European countries.",
+      "source": "ev.morek.eu",
+      "source_url": "https://ev.morek.eu/eu-unlocks-e600m-for-charging-h%E2%82%82-what-this-means-for-europes-next-wave-of-ev-charging-infrastructure",
+      "date": "2025-12-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_a85ca8bb_e14",
+      "claim": "Olink is a trusted EV charger manufacturer based in China.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.762,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_91f727d2_e14",
+      "claim": "Denmark slipped slightly, unable to keep pace on charger ratio or average charge power.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.771,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_91f727d2_e17",
+      "claim": "Slovenia slid in the rankings with reductions in average charge power.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.741,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_a85ca8bb_e7",
+      "claim": "VAT for EV chargers in Europe ranges from 19% to 25%, and import duties are often 0–3%.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.762,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_3eb45ef9_e1",
+      "claim": "The EIB aims to reduce CO2 emissions by 31,000 tons per year through e‑mobility projects.",
+      "source": "acea.auto",
+      "source_url": "https://www.acea.auto/files/Research-Whitepaper-A-European-EV-Charging-Infrastructure-Masterplan.pdf",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_3eb45ef9_e14",
+      "claim": "Allego has deployed over 26,000 charging ports across 12 European countries.",
+      "source": "acea.auto",
+      "source_url": "https://www.acea.auto/files/Research-Whitepaper-A-European-EV-Charging-Infrastructure-Masterplan.pdf",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_91f727d2_e30",
+      "claim": "HERE is the global leader in mapping and location technology.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.721,
+      "status": "needs_review"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_a85ca8bb_e8",
+      "claim": "Olink has deployed over 500 charging systems across 30 countries worldwide.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_a85ca8bb_e9",
+      "claim": "Olink holds more than 50 globally certified charging technology patents.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_91f727d2_e2",
+      "claim": "Europe added 245,000 public charge points in 2025, a 27% increase.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.591,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_3eb45ef9_e13",
+      "claim": "Wenea is a Spanish CPO planning to deploy 470 charging stations in Spain by 2022.",
+      "source": "acea.auto",
+      "source_url": "https://www.acea.auto/files/Research-Whitepaper-A-European-EV-Charging-Infrastructure-Masterplan.pdf",
+      "date": "",
+      "confidence": 0.66,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_3eb45ef9_e11",
+      "claim": "Greenway is the largest charging provider.",
+      "source": "acea.auto",
+      "source_url": "https://www.acea.auto/files/Research-Whitepaper-A-European-EV-Charging-Infrastructure-Masterplan.pdf",
+      "date": "",
+      "confidence": 0.65,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_a566b4ca_e1",
+      "claim": "The use of electric vehicles (EVs) has significantly increased due to growing efforts to achieve green transition goals.",
+      "source": "cordis.europa.eu",
+      "source_url": "https://cordis.europa.eu/project/id/101271110",
+      "date": "2026-11-07",
+      "confidence": 0.843,
+      "status": "accepted"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_91f727d2_e13",
+      "claim": "Norway outpaced Denmark for the top spot in fleet share.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.721,
+      "status": "accepted"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_42a8d07b_e4",
+      "claim": "The 2035 CO₂ standards are holding and driving investment.",
+      "source": "ev.morek.eu",
+      "source_url": "https://ev.morek.eu/eu-unlocks-e600m-for-charging-h%E2%82%82-what-this-means-for-europes-next-wave-of-ev-charging-infrastructure",
+      "date": "2025-12-02",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_a85ca8bb_e10",
+      "claim": "Olink has more than ten years of R&D experience in fast charging technology.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.687,
+      "status": "accepted"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_91f727d2_e23",
+      "claim": "The HERE–SBD EV Index 2025 underscores a pivotal moment for public charging infrastructure.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.771,
+      "status": "accepted"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_91f727d2_e27",
+      "claim": "The EV Index provides a timely snapshot of the evolving landscape of EV adoption and infrastructure.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.771,
+      "status": "accepted"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_42a8d07b_e5",
+      "claim": "Morek’s new CORE-series AC chargers and modular DC portfolio were designed for environments requiring speed, simplicity and compatibility.",
+      "source": "ev.morek.eu",
+      "source_url": "https://ev.morek.eu/eu-unlocks-e600m-for-charging-h%E2%82%82-what-this-means-for-europes-next-wave-of-ev-charging-infrastructure",
+      "date": "2025-12-02",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_91f727d2_e24",
+      "claim": "The rollout of the NEVI program remains in flux in the United States.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.741,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_91f727d2_e25",
+      "claim": "Norway leads in charger density and fleet share.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.741,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_a85ca8bb_e15",
+      "claim": "All Olink chargers are CE, RoHS, and REACH certified.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.732,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_91f727d2_e20",
+      "claim": "Austria showed consistency across metrics.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.721,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_91f727d2_e28",
+      "claim": "The methodology uses data sources between June 2024 and June 2025.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.721,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_91f727d2_e29",
+      "claim": "SBD surveyed over 2,000 drivers online across the United States, France, Germany, Italy, Spain and the UK during July and August 2025.",
+      "source": "here.com",
+      "source_url": "https://www.here.com/about/press-releases/ev-infrastructure-growth-slows-as-consumers-cite-charging-access-as-top",
+      "date": "2025-09-04",
+      "confidence": 0.721,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_205728_11d503c2.pdf",
+  "warnings": []
+}

@@ -1,0 +1,282 @@
+{
+  "job_id": "job_20261125_153031_f612a92c",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "India’s AI market is facing a pronounced talent shortage, with 82% of employers reporting difficulty filling roles and AI skills among the hardest to source [E1][E2]. At the same time, the Indian Generative AI (GenAI) startup ecosystem expanded 3.7‑times to over 890 startups and attracted $990 million in cumulative funding by the first half of 2025, indicating strong entrepreneurial momentum [E3][E4]. Adoption is accelerating, as 47% of organisations have multiple AI deployments and close to 50% have moved GenAI proofs‑of‑concept into production [E5].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The expansion of the GenAI startup landscape, growing 3.7‑times to more than 890 firms and securing $990 million in funding by H1 2025, reflects robust investor confidence and a fertile environment for new AI products and services [E3][E4]. This entrepreneurial surge is complemented by government prioritisation of AI in sectors such as healthcare, agriculture and smart cities, creating a broad base of potential adopters (verify the current status) [E6]. Enterprise adoption is deepening, with 47% of organisations running multiple AI deployments, 10% scaling use cases at an enterprise level, and nearly half moving GenAI pilots into production, signalling a shift from experimentation to operational use [E5]. However, a talent gap persists: 82% of employers struggle to fill roles and an 82.9% GenAI skills gap remains despite a national AI talent pool of 920,000, highlighting a critical need for workforce development [E1][E7].",
+      "citations": [
+        "E3",
+        "E4",
+        "E6",
+        "E5",
+        "E1",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "The accepted evidence does not identify enough verified companies providing products or services in the Artificial Intelligence market to support a company-level competitor comparison. Funding and investor activity may provide market context, but do not establish that an organisation is a competitor.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Risks:\n• A recent analysis of 350,000 AI‑related job postings found an 82.9% GenAI skills gap despite a national AI talent pool of 920,000, indicating a shortage of ready talent (Quess Corp AI Workforce Analysis 2026) [E7].",
+      "citations": [
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Invest in reskilling initiatives targeting AI and GenAI capabilities to bridge the 82% hiring difficulty and the 82.9% skills gap, which could unlock a larger talent pool for enterprises [E1][E7].\n• Partner with or build platforms that leverage the expanding GenAI startup ecosystem, which grew to 890+ startups and $990 million funding, to offer vertical SaaS solutions for high‑demand sectors such as healthcare and smart cities (verify the current status) [E3][E4][E6].\n• Deploy AI infrastructure services in India, following examples like Google’s expanded Gemini model training and SAP’s sovereign cloud, to meet local data residency needs and capture enterprise demand for on‑premise or localized AI workloads [E8][E9][E10][E11].",
+      "citations": [
+        "E1",
+        "E7",
+        "E3",
+        "E4",
+        "E6",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• ChatGPT is designed for massive, global use cases [E12] (a worldwide figure, not specific to the research region).\n• 15 to 20% of India’s workforce is AI skilled today [E13] (from a page written by a user).\n• India’s AI sector is projected to generate over 2.3 million jobs by 2027 [E14] (from a page written by a user).\n• India just dropped the biggest AI-upskilling move of 2025, and 90% of teams are not ready for what comes next [E15] (from a page written by a user).\n• The Government of India launched YUVA – AI for ALL in less than 48 hours, and this initiative will reshape hiring pipelines, team productivity, and competitive landscape [E16] (from a page written by a user).\n• MEITY and IndiaAI Mission backed the official policy-level AI skilling initiative [E17] (from a page written by a user).\n• India currently has zero certified AI Officers [E18] (from a page written by a user).\n• Because investors realised AI can now do what lakhs of Indian engineers do [E19] (from a page written by a user).",
+      "citations": [
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 34 accepted, 63 need review (the 8 most relevant are listed in the review section) and 18 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nNo market-size estimate was confirmed from accepted evidence.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- Generative AI (GenAI): A type of artificial intelligence that creates new content such as text, images, or code based on learned patterns.\n- Proofs‑of‑concept: Early prototype projects that demonstrate the feasibility of a technology before full-scale deployment.\n- Sovereign cloud: A cloud computing service that stores and processes data within a specific country's jurisdiction to meet local regulations.\n- Vertical SaaS: Software-as-a-service applications tailored to the unique needs of a particular industry sector.\n- Gemini model: A large language model developed by Google for advanced generative AI tasks.\n- AI talent pool: The total number of professionals in a region who possess skills relevant to artificial intelligence.\n- Skills gap: The difference between the AI abilities employers need and the capabilities currently available in the workforce.\n- AI deployments: Implementations of artificial intelligence systems within an organization’s operations.\n- Smart cities: Urban areas that use digital technologies and data to improve services and quality of life.\n- AI infrastructure services: Platforms and tools that provide the computing resources required to run AI workloads.\n- AI‑related job postings: Employment advertisements that specifically request skills in artificial intelligence.\n- Reskilling initiatives: Programs that train workers in new competencies, such as AI, to adapt to changing job requirements.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_add103e9_e1",
+      "claim": "According to ManpowerGroup’s 2026 Talent Shortage Survey, 82% of employers in India report difficulty filling roles, compared with a 72% global average, with AI skills emerging as one of the most difficult capabilities to source.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_add103e9_e2",
+      "claim": "The SHRM India Skill Intelligence Report 2026 found that nearly 45% of Indian organisations identify AI, digital, and data skills as their single largest workforce constraint.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_28a24c18_e2",
+      "claim": "India’s GenAI startup landscape has witnessed 3.7X growth in cumulative startups, reaching 890+ by H1 CY2025.",
+      "source": "nasscom.in",
+      "source_url": "https://nasscom.in/knowledge-center/publications/india-generative-ai-startup-landscape-2025-mapping-momentum",
+      "date": "2025-04-08",
+      "confidence": 0.755,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_28a24c18_e3",
+      "claim": "Cumulative funding in Indian GenAI startups grew by 30% Y-o-Y, touching $990 Mn by H1 CY2025.",
+      "source": "nasscom.in",
+      "source_url": "https://nasscom.in/knowledge-center/publications/india-generative-ai-startup-landscape-2025-mapping-momentum",
+      "date": "2025-04-08",
+      "confidence": 0.755,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_5cfa53e8_e1",
+      "claim": "47% of organisations have multiple AI deployments in operation, 10% are scaling use cases at an enterprise level, and close to 50% have moved GenAI proof-of-concepts into production.",
+      "source": "inc42.com",
+      "source_url": "https://inc42.com/features/ai-adoption-in-india-journey-from-hype-to-habit-in-2025",
+      "date": "2025-12-15",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_ef07a1a7_e3",
+      "claim": "The Indian government highlighted five priority sectors for AI: healthcare, agriculture, education, smart mobility, and smart cities",
+      "source": "capsai.co",
+      "source_url": "https://capsai.co/blog/ai-in-digital-india-understanding-government-initiatives-and-the-policy-ecosystem",
+      "date": "2026-06-01",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_add103e9_e4",
+      "claim": "Quess Corp’s India AI Workforce Analysis 2026, based on 350,000 AI-related job postings from the past 90 days, found an 82.9% GenAI skills gap despite India having a 920,000-strong national AI talent pool.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_5cfa53e8_e2",
+      "claim": "Google expanded its AI infrastructure in India to allow organisations to train and deploy advanced Gemini models locally.",
+      "source": "inc42.com",
+      "source_url": "https://inc42.com/features/ai-adoption-in-india-journey-from-hype-to-habit-in-2025",
+      "date": "2025-12-15",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_fd32bab6_e3",
+      "claim": "Google announced significant expansions of its AI infrastructure in India, enabling local training and deployment of advanced models like Gemini to meet data residency and sovereignty needs.",
+      "source": "whalesbook.com",
+      "source_url": "https://www.whalesbook.com/news/English/tech/AI-Revolution-Ignites-Indian-Business-2025-Sees-Move-From-Hype-to-Execution-Transforming-Workflows/694049a5a3d7cdf72fc564ed",
+      "date": "2025-12-15",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_5cfa53e8_e3",
+      "claim": "SAP launched sovereign cloud capabilities in India, enabling enterprises to store and process data locally.",
+      "source": "inc42.com",
+      "source_url": "https://inc42.com/features/ai-adoption-in-india-journey-from-hype-to-habit-in-2025",
+      "date": "2025-12-15",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_fd32bab6_e4",
+      "claim": "SAP launched sovereign cloud capabilities within India, facilitating local data storage and processing for enterprises.",
+      "source": "whalesbook.com",
+      "source_url": "https://www.whalesbook.com/news/English/tech/AI-Revolution-Ignites-Indian-Business-2025-Sees-Move-From-Hype-to-Execution-Transforming-Workflows/694049a5a3d7cdf72fc564ed",
+      "date": "2025-12-15",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_5cfa53e8_e15",
+      "claim": "ChatGPT is designed for massive, global use cases.",
+      "source": "inc42.com",
+      "source_url": "https://inc42.com/features/ai-adoption-in-india-journey-from-hype-to-habit-in-2025",
+      "date": "2025-12-15",
+      "confidence": 0.73,
+      "status": "needs_review"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_2aea3918_e1",
+      "claim": "15 to 20% of India’s workforce is AI skilled today",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/amirnair_only-15-to-20-of-indias-workforce-is-ai-activity-7417533482047877120-UwJj",
+      "date": "2026-01-15",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_2aea3918_e2",
+      "claim": "India’s AI sector is projected to generate over 2.3 million jobs by 2027",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/amirnair_only-15-to-20-of-indias-workforce-is-ai-activity-7417533482047877120-UwJj",
+      "date": "2026-01-15",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_2aea3918_e4",
+      "claim": "India just dropped the biggest AI-upskilling move of 2025, and 90% of teams are not ready for what comes next",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/amirnair_only-15-to-20-of-indias-workforce-is-ai-activity-7417533482047877120-UwJj",
+      "date": "2026-01-15",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_2aea3918_e5",
+      "claim": "The Government of India launched YUVA – AI for ALL in less than 48 hours, and this initiative will reshape hiring pipelines, team productivity, and competitive landscape",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/amirnair_only-15-to-20-of-indias-workforce-is-ai-activity-7417533482047877120-UwJj",
+      "date": "2026-01-15",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_2aea3918_e6",
+      "claim": "MEITY and IndiaAI Mission backed the official policy-level AI skilling initiative",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/amirnair_only-15-to-20-of-indias-workforce-is-ai-activity-7417533482047877120-UwJj",
+      "date": "2026-01-15",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_2aea3918_e11",
+      "claim": "India currently has zero certified AI Officers.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/amirnair_only-15-to-20-of-indias-workforce-is-ai-activity-7417533482047877120-UwJj",
+      "date": "2026-01-15",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_2aea3918_e23",
+      "claim": "Because investors realised AI can now do what lakhs of Indian engineers do.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/amirnair_only-15-to-20-of-indias-workforce-is-ai-activity-7417533482047877120-UwJj",
+      "date": "2026-01-15",
+      "confidence": 0.718,
+      "status": "needs_review"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261125_153031_f612a92c.pdf",
+  "warnings": []
+}

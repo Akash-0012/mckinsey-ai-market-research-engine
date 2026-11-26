@@ -1,0 +1,436 @@
+{
+  "job_id": "job_20261126_204501_4fed840f",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "By end 2025, the Netherlands had 210 000 public charging points, Germany 196 000, and France 185 000, giving the EU an average of 11 EVs per public charging point [E1][E2][E3][E4]. Ultra‑fast charging points rose 30 % from 2024 to 2025, driven by AFIR’s 150 kW every 60 km mandate (verify the current status) [E5]. The Energy Performance Building Directive (EPBD) and AFIR are accelerating infrastructure deployment across Europe (verify the current status) [E6][E5]. These developments position Europe to meet growing EV adoption, which reached a 23 % market share in 2023 [E7].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The EU public charging infrastructure grew to 210 000 points in the Netherlands, 196 000 in Germany, and 185 000 in France by end 2025, reflecting a 30 % rise in ultra‑fast chargers across the region (verify the current status) [E1][E2][E3][E5]. The average of 11 EVs per public charging point indicates a moderate supply‑demand balance, while the 23 % EV market share in 2023 signals increasing demand [E4][E7].\nPolicy frameworks such as the EPBD and AFIR are driving deployment, with AFIR mandating 150 kW chargers every 60 km and EPBD requiring charging infrastructure in apartment buildings (verify the current status) [E6][E5][E8]. Technical standards—Type 2 for AC and CCS2 for DC fast charging—provide a unified infrastructure backbone, and the adoption of ISO 15118 and OCPP 2.0.1 enables smart charging and V2G services, opening new revenue streams for operators [E9][E10][E11][E12].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E5",
+        "E4",
+        "E7",
+        "E6",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "Preliminary competitor leads (single-source; not independently corroborated): Manufacturers must provide detailed documentation, such as test reports and risk assessments, to obtain CE certification for EV charging equipment (verify the current status) [E13]. Brazil introduced a bill to provide tax incentives for public or shared EV chargers (verify the current status) [E14]. Verify these organizations across independent sources before making competitive comparisons.",
+      "citations": [
+        "E13",
+        "E14"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• AFIR’s requirement for at least 150 kW chargers every 60 km and the 30 % rise in ultra‑fast points create a market for high‑power charging providers (verify the current status) [E5].\n• The adoption of ISO 15118 and OCPP 2.0.1 enables smart charging and vehicle‑to‑grid services, opening new revenue streams for operators [E11][E12].\n• EPBD’s mandate for charging infrastructure in apartment buildings offers opportunities for developers and installers to integrate charging into new residential projects (verify the current status) [E6][E8].\nRisks:\n• In Germany, owners without private home or workplace charging pay up to 65 % more to refuel, which could slow EV adoption [E15].\n• The EU average of 11 EVs per public charging point may become insufficient if EV sales grow beyond the 23 % market share recorded in 2023 [E4][E7].\n• Implementation of EPBD and AFIR may face delays, potentially slowing the deployment of charging infrastructure (verify the current status) [E6][E8].",
+      "citations": [
+        "E5",
+        "E11",
+        "E12",
+        "E6",
+        "E8",
+        "E15",
+        "E4",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: AFIR’s requirement for at least 150 kW chargers every 60 km and the 30 % rise in ultra‑fast points create a market for high‑power charging providers (verify the current status) [E5].\n• Validate this opportunity with a small pilot before scaling: The adoption of ISO 15118 and OCPP 2.0.1 enables smart charging and vehicle‑to‑grid services, opening new revenue streams for operators [E11][E12].\n• Validate this opportunity with a small pilot before scaling: EPBD’s mandate for charging infrastructure in apartment buildings offers opportunities for developers and installers to integrate charging into new residential projects (verify the current status) [E6][E8].",
+      "citations": [
+        "E5",
+        "E11",
+        "E12",
+        "E6",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• The number of private1 light-duty vehicle (LDV) charging points globally reached more than 43 million in 2025, supporting an electric LDV stock of around 76 million [E16] (a worldwide figure, not specific to the research region).\n• China holds the largest stock of public charging infrastructure, representing more than 65% of public charging points globally at the end of 2025 [E17] (a worldwide figure, not specific to the research region).\n• Enedis' 2022 survey found that 88% of EV owners in houses mainly charged at home, compared with 49% of apartment‑dwelling EV owners [E18] (the figure may be out of date).\n• The RoHS Directive requires DC EV charging stations to be free of lead, mercury, and cadmium [E19] (the wording goes beyond the quoted text).\n• In 2014, the EU adopted CCS2 as a mandatory requirement for electric vehicle charging networks [E20] (the figure may be out of date).\n• The report was published in November 2026 [E21] (the wording goes beyond the quoted text).\n• EPBD Article 12 mandates that new residential buildings must pre‑cable at least 50% of parking spots for EV charging [E22] (the wording goes beyond the quoted text).\n• China’s public charging infrastructure grew from nearly 3.4 million charge points at the end of 2024 to over 4.7 million at the end of 2025, accounting for over 75% of the global growth [E23] (a worldwide figure, not specific to the research region).",
+      "citations": [
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 56 accepted, 27 need review (the 8 most relevant are listed in the review section) and 14 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nAbout 4% of the accepted facts come from market-research seller pages. These often repeat one another's figures, so two of them agreeing is weaker proof than it looks.\nMarket-size estimates from accepted evidence are cited with their sources and shown side by side rather than averaged.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- EV: A battery‑powered vehicle that runs on electricity instead of gasoline.\n- AFIR: EU regulation that sets requirements for alternative fuel infrastructure, including high‑power chargers every 60 km.\n- EPBD: EU directive that mandates energy‑efficient buildings and requires charging infrastructure in new apartments.\n- Type 2: The standard AC connector used for most public and home EV chargers in Europe.\n- CCS2: The combined charging system for DC fast charging, allowing high‑power charging of compatible EVs.\n- ISO 15118: International standard that defines communication protocols for smart charging and vehicle‑to‑grid services.\n- OCPP 2.0.1: Open protocol that lets charging stations and management systems exchange data securely.\n- CE certification: Mark indicating that a product meets EU safety, health, and environmental requirements.\n- V2G: Technology that lets an electric vehicle feed electricity back into the grid.\n- Ultra‑fast charging: Charging at very high power levels, typically 150 kW or more, to quickly replenish an EV battery.\n- Public charging point: A charging station that is accessible to any driver, not limited to private or workplace use.\n- EU: Political and economic union of European countries that creates common regulations for energy and transport.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_4516f5dc_e30",
+      "claim": "The Netherlands had the most public charging points in Europe at the end of 2025, with 210 000, up from 184 000 at the end of 2024.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_4516f5dc_e31",
+      "claim": "Germany had 196 000 public charging points at the end of 2025.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_4516f5dc_e32",
+      "claim": "France had 185 000 public charging points at the end of 2025.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_4516f5dc_e33",
+      "claim": "The European Union has an average of 11 EVs per public charging point, close to the global average.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_4516f5dc_e35",
+      "claim": "The Alternative Fuelling Infrastructure Regulation (AFIR) mandates the installation of charging stations of at least 150 kW every 60 km along major EU highways, and ultra‑fast charging points increased 30% from 2024 to 2025.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_e35f8da9_e1",
+      "claim": "The European Union Parliament approved the Energy Performance Building Directive (EPBD) on March 12.",
+      "source": "theicct.org",
+      "source_url": "https://theicct.org/new-eu-rules-on-private-charging-and-how-member-states-can-legislate-more-ambition-mar24",
+      "date": "2024-03-12",
+      "confidence": 0.712,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_e35f8da9_e2",
+      "claim": "EV sales in Europe reached a 23% market share in 2023.",
+      "source": "theicct.org",
+      "source_url": "https://theicct.org/new-eu-rules-on-private-charging-and-how-member-states-can-legislate-more-ambition-mar24",
+      "date": "2024-03-12",
+      "confidence": 0.7,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_e35f8da9_e11",
+      "claim": "The blog explores the implementation of the European Union’s Energy Performance Building Directive (EPBD) for electric vehicle charging in apartment buildings.",
+      "source": "theicct.org",
+      "source_url": "https://theicct.org/new-eu-rules-on-private-charging-and-how-member-states-can-legislate-more-ambition-mar24",
+      "date": "2024-03-12",
+      "confidence": 0.712,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_38a33f7e_e1",
+      "claim": "Type 2 connector is the mainstream standard for AC charging stations in Europe.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_38a33f7e_e2",
+      "claim": "Combined Charging System (CCS2) is the European standard for DC fast charging, delivering up to 350 kilowatts of power.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_38a33f7e_e5",
+      "claim": "ISO 15118 is the official language for future EV charging technology, unifying digital communication for AC and DC charging and adding security, smart charging, and V2G capabilities.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_38a33f7e_e9",
+      "claim": "The latest OCPP 2.0.1 version brings significant improvements for EV charging stations, including enhancements related to protocol security, ISO 15118 integration, and smart charging capabilities.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_38a33f7e_e18",
+      "claim": "Manufacturers must provide detailed documentation, such as test reports and risk assessments, to obtain CE certification for EV charging equipment.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_4516f5dc_e49",
+      "claim": "Brazil introduced a bill to provide tax incentives for public or shared EV chargers.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_e35f8da9_e10",
+      "claim": "In Germany, a battery electric vehicle owner without private home or workplace charging pays up to 65% more to refuel than owners with private charging.",
+      "source": "theicct.org",
+      "source_url": "https://theicct.org/new-eu-rules-on-private-charging-and-how-member-states-can-legislate-more-ambition-mar24",
+      "date": "2024-03-12",
+      "confidence": 0.712,
+      "status": "accepted"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_4516f5dc_e1",
+      "claim": "The number of private1 light-duty vehicle (LDV) charging points globally reached more than 43 million in 2025, supporting an electric LDV stock of around 76 million.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.843,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_4516f5dc_e16",
+      "claim": "China holds the largest stock of public charging infrastructure, representing more than 65% of public charging points globally at the end of 2025.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.843,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_e35f8da9_e3",
+      "claim": "Enedis' 2022 survey found that 88% of EV owners in houses mainly charged at home, compared with 49% of apartment‑dwelling EV owners.",
+      "source": "theicct.org",
+      "source_url": "https://theicct.org/new-eu-rules-on-private-charging-and-how-member-states-can-legislate-more-ambition-mar24",
+      "date": "2024-03-12",
+      "confidence": 0.63,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_38a33f7e_e15",
+      "claim": "The RoHS Directive requires DC EV charging stations to be free of lead, mercury, and cadmium.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.6,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_38a33f7e_e20",
+      "claim": "In 2014, the EU adopted CCS2 as a mandatory requirement for electric vehicle charging networks.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.6,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_f26c89f0_e2",
+      "claim": "The report was published in November 2026.",
+      "source": "gminsights.com",
+      "source_url": "https://www.gminsights.com/industry-analysis/europe-electric-vehicle-charging-station-market",
+      "date": "2026-11-01",
+      "confidence": 0.537,
+      "status": "needs_review"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_e35f8da9_e4",
+      "claim": "EPBD Article 12 mandates that new residential buildings must pre‑cable at least 50% of parking spots for EV charging.",
+      "source": "theicct.org",
+      "source_url": "https://theicct.org/new-eu-rules-on-private-charging-and-how-member-states-can-legislate-more-ambition-mar24",
+      "date": "2024-03-12",
+      "confidence": 0.532,
+      "status": "needs_review"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_4516f5dc_e17",
+      "claim": "China’s public charging infrastructure grew from nearly 3.4 million charge points at the end of 2024 to over 4.7 million at the end of 2025, accounting for over 75% of the global growth.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.843,
+      "status": "needs_review"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_f26c89f0_e1",
+      "claim": "The Europe Electric Vehicle Charging Station Market Size & Share report covers the period 2026-2035.",
+      "source": "gminsights.com",
+      "source_url": "https://www.gminsights.com/industry-analysis/europe-electric-vehicle-charging-station-market",
+      "date": "2026-11-01",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_4516f5dc_e36",
+      "claim": "The United States added a record number of public charging points in 2025, 20% more than in the previous year.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_38a33f7e_e12",
+      "claim": "The CE mark is required for legal sales of EV charging equipment within the European Economic Area.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_4516f5dc_e2",
+      "claim": "About one-third of the private charging points worldwide are in the People’s Republic of China, one-third in Europe, and one in six in the United States.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_4516f5dc_e4",
+      "claim": "A 2025 survey found that only around 50% of EV owners in China have home chargers, while another third have access to shared residential chargers.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_4516f5dc_e8",
+      "claim": "A 2026 São Paolo law guarantees condominium owners the right to install charging infrastructure in their private parking spaces.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_4516f5dc_e10",
+      "claim": "Since 2020, refuelling electric cars has generally resulted in annual running cost savings of between USD 550 and USD 1 000 across major BEV markets.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_4516f5dc_e13",
+      "claim": "In 2025, battery electric cars in the United States offered about USD 860 per year in running cost savings compared to gasoline ICE cars.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_4516f5dc_e18",
+      "claim": "As of the end of 2025, there were ten electric LDVs per public charging point in China.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_4516f5dc_e38",
+      "claim": "Fast and ultra‑fast charging points in the United States grew 30% to nearly 70 000 in 2025.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_204501_4fed840f.pdf",
+  "warnings": []
+}

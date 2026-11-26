@@ -1,0 +1,335 @@
+{
+  "job_id": "job_20261126_184401_3a71ca6f",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "Financial institutions face high cyber risk, with over 70% of firms exposed to insider threats, and each incident averaging $16.2 million in costs [E1][E2]. Data breaches remain costly, with the 2024 average breach costing $4.88 million [E3]. Implementing zero‑trust architectures aligns with PCI DSS, NIST 800‑207 and other regulatory frameworks, helping banks meet compliance and mitigate these risks (verify the current status) [E4][E5][E6]. Specialized vendors such as UberEther and Ping already offer tailored zero‑trust design services for the sector, indicating a growing market opportunity [E7][E8].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The financial sector’s exposure to cyber incidents is underscored by the prevalence of insider‑threat risk (over 70% of firms) and the high average cost per incident ($16.2 million), as well as the 2024 average data‑breach cost of $4.88 million, highlighting strong demand for robust security solutions [E1][E2][E3]. Adoption of zero‑trust is accelerating because it satisfies key compliance frameworks—PCI DSS, NIST 800‑207 and FFIEC—providing a clear regulatory incentive for banks to invest in granular access controls, MFA, and encryption, which are identified as essential zero‑trust requirements (verify the current status) [E4][E5][E6][E9][E10].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E9",
+        "E10"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "Preliminary competitor leads (single-source; not independently corroborated): Zero-trust architecture operates on the assumption that no user or device should be automatically trusted, whether inside or outside the network [E11]. Ping offers a Zero Trust approach for financial services [E8]. Verify these organizations across independent sources before making competitive comparisons.",
+      "citations": [
+        "E11",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Zero‑trust architecture aligns with standards such as PCI DSS and NIST SP 800‑207, helping banks meet compliance requirements (verify the current status) [E4][E5][E6][E12].\n• Adopting zero‑trust controls—granular access, multi‑factor authentication, and strong encryption—can reduce exposure to insider threats and data breaches [E9][E1].\n• Specialised vendors like UberEther and Ping provide tailored zero‑trust design and implementation services for financial institutions [E7][E8].\nRisks:\n• If banks do not adopt zero‑trust, the high insider‑threat risk (over 70%) may lead to costly incidents [E1].\n• Non‑alignment with regulatory frameworks (PCI DSS, NIST 800‑207, FFIEC) can result in compliance penalties and loss of customer trust (verify the current status) [E6][E10][E12].\n• Implementing zero‑trust requires complex controls (granular access, MFA, encryption) that may strain resources and delay deployment [E9].",
+      "citations": [
+        "E4",
+        "E5",
+        "E6",
+        "E12",
+        "E9",
+        "E1",
+        "E7",
+        "E8",
+        "E10"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: Zero‑trust architecture aligns with standards such as PCI DSS and NIST SP 800‑207, helping banks meet compliance requirements (verify the current status) [E4][E5].\n• Validate this opportunity with a small pilot before scaling: Adopting zero‑trust controls—granular access, multi‑factor authentication, and strong encryption—can reduce exposure to insider threats and data breaches [E9][E1].\n• Validate this opportunity with a small pilot before scaling: Specialised vendors like UberEther and Ping provide tailored zero‑trust design and implementation services for financial institutions [E7][E8].",
+      "citations": [
+        "E4",
+        "E5",
+        "E9",
+        "E1",
+        "E7",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• Zero Trust Networks: Building Secure Systems In Untrusted Networks was published in 2017 [E13] (the figure may be out of date).\n• Australia's Prudential Standard CPS 234 mandates strict cybersecurity measures for financial institutions, requiring resilience of information assets and robust security controls [E14] (excerpt says 'encourages' robust controls, not mandates).\n• Malaysia's Risk Management in Technology (RMiT) guidelines are regulatory guidance for financial services institutions in the ASEAN region [E15] (excerpt does not state it is regulatory guidance for financial services institutions in ASEAN).\n• Thailand's Cybersecurity Act is a regulation affecting financial services institutions in the ASEAN region [E16] (excerpt does not state it is a regulation affecting financial services institutions in ASEAN).\n• Bahrain's Data Protection Law is a regulatory framework for financial services institutions in the Middle East [E17] (excerpt does not state it is a regulatory framework for financial services institutions in the Middle East).\n• Network and Information Security Directive 2 (NIS2) strengthens cybersecurity requirements across the broader financial sector [E18] (the wording goes beyond the quoted text).\n• Payment Services Regulation 1 (PSR1) is expected to enhance security in open banking, promoting stricter identity verification, multi-factor authentication (MFA), and encryption [E19] (the wording goes beyond the quoted text).\n• Payment Services Directive 3 (PSD3) is expected to enhance security in open banking, promoting stricter identity verification, multi-factor authentication (MFA), and encryption [E20] (the wording goes beyond the quoted text).",
+      "citations": [
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 15 accepted, 10 need review (the 8 most relevant are listed in the review section) and 2 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nNo market-size estimate was confirmed from accepted evidence.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- Cyber risk: The possibility that a cyber attack or security failure causes financial loss or operational disruption.\n- Zero‑trust architecture: A security model that assumes no user or device is trusted by default, requiring verification for every access request.\n- PCI DSS: A set of security standards for protecting payment card information.\n- NIST SP 800‑207: A National Institute of Standards and Technology publication that provides guidelines for zero‑trust design.\n- FFIEC: The Federal Financial Institutions Examination Council, which issues guidance for bank cybersecurity.\n- Encryption: The process of converting data into a coded form that can only be read with a decryption key.\n- UberEther: A vendor that offers specialized zero‑trust design services for financial institutions.\n- Ping: A company providing zero‑trust solutions tailored to the financial services sector.\n- Compliance: Adhering to regulatory requirements and industry standards to avoid penalties and maintain trust.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_3d9c3992_e1",
+      "claim": "Over 70% of financial services firms are at risk of insider threats.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.722,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_3d9c3992_e2",
+      "claim": "The average insider threat now costs $16.2 million per incident.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_3d9c3992_e3",
+      "claim": "The average data breach in 2024 costs organizations $4.88 million.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.692,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_d692dc8c_e3",
+      "claim": "Implementing zero-trust security is crucial for protecting financial systems, maintaining compliance with security standards like the Payment Card Industry Data Security Standard (PCI DSS), and safeguarding customer assets.",
+      "source": "uberether.com",
+      "source_url": "https://uberether.com/zero-trust-financial-services",
+      "date": "2025-10-20",
+      "confidence": 0.776,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_d692dc8c_e4",
+      "claim": "Zero-trust efforts should be aligned with broader compliance frameworks like NIST 800-207.",
+      "source": "uberether.com",
+      "source_url": "https://uberether.com/zero-trust-financial-services",
+      "date": "2025-10-20",
+      "confidence": 0.776,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_d692dc8c_e5",
+      "claim": "Zero trust enhances compliance by aligning with industry standards like PCI DSS and FFIEC guidelines.",
+      "source": "uberether.com",
+      "source_url": "https://uberether.com/zero-trust-financial-services",
+      "date": "2025-10-20",
+      "confidence": 0.776,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_d692dc8c_e6",
+      "claim": "UberEther helps financial institutions design and implement zero-trust architectures tailored to their unique needs.",
+      "source": "uberether.com",
+      "source_url": "https://uberether.com/zero-trust-financial-services",
+      "date": "2025-10-20",
+      "confidence": 0.776,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_3d9c3992_e21",
+      "claim": "Ping offers a Zero Trust approach for financial services.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.722,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_3d9c3992_e5",
+      "claim": "Key requirements for Zero Trust include granular access controls, multi-factor authentication (MFA), and strong encryption protocols to protect sensitive data and applications.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.722,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_3d9c3992_e4",
+      "claim": "In the United States, regulations provide a detailed framework for implementing Zero Trust, emphasizing continuous monitoring, dynamic risk assessment, and real-time threat detection.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.722,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_d692dc8c_e1",
+      "claim": "Zero-trust architecture operates on the assumption that no user or device should be automatically trusted, whether inside or outside the network.",
+      "source": "uberether.com",
+      "source_url": "https://uberether.com/zero-trust-financial-services",
+      "date": "2025-10-20",
+      "confidence": 0.776,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_3d9c3992_e6",
+      "claim": "NIST Special Publication 800-207 is a regulation related to Zero Trust implementation.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.722,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_3d9c3992_e20",
+      "claim": "Zero Trust Networks: Building Secure Systems In Untrusted Networks was published in 2017.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.6,
+      "status": "needs_review"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_3d9c3992_e12",
+      "claim": "Australia's Prudential Standard CPS 234 mandates strict cybersecurity measures for financial institutions, requiring resilience of information assets and robust security controls.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.59,
+      "status": "needs_review"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_3d9c3992_e15",
+      "claim": "Malaysia's Risk Management in Technology (RMiT) guidelines are regulatory guidance for financial services institutions in the ASEAN region.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.59,
+      "status": "needs_review"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_3d9c3992_e16",
+      "claim": "Thailand's Cybersecurity Act is a regulation affecting financial services institutions in the ASEAN region.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.59,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_3d9c3992_e17",
+      "claim": "Bahrain's Data Protection Law is a regulatory framework for financial services institutions in the Middle East.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.59,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_3d9c3992_e9",
+      "claim": "Network and Information Security Directive 2 (NIS2) strengthens cybersecurity requirements across the broader financial sector.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.542,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_3d9c3992_e10",
+      "claim": "Payment Services Regulation 1 (PSR1) is expected to enhance security in open banking, promoting stricter identity verification, multi-factor authentication (MFA), and encryption.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.542,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_3d9c3992_e11",
+      "claim": "Payment Services Directive 3 (PSD3) is expected to enhance security in open banking, promoting stricter identity verification, multi-factor authentication (MFA), and encryption.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.542,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_3d9c3992_e7",
+      "claim": "In the European Union, Zero Trust security for financial services institutions is shaped by a range of regulations.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.722,
+      "status": "accepted"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_d692dc8c_e2",
+      "claim": "Financial institutions are prime targets for cyberattacks due to the vast amounts of sensitive financial data they handle.",
+      "source": "uberether.com",
+      "source_url": "https://uberether.com/zero-trust-financial-services",
+      "date": "2025-10-20",
+      "confidence": 0.776,
+      "status": "accepted"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_3d9c3992_e13",
+      "claim": "New Zealand's Privacy Act emphasizes protecting personal data, reinforcing strong identity verification and secure data management.",
+      "source": "pingidentity.com",
+      "source_url": "https://www.pingidentity.com/en-us/docs/blogs/zero-trust-financial-services",
+      "date": "2024-06-16",
+      "confidence": 0.722,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_184401_3a71ca6f.pdf",
+  "warnings": []
+}

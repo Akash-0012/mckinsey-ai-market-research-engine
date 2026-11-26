@@ -1,0 +1,426 @@
+{
+  "job_id": "job_20261126_084857_eed741ba",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "The European warehouse automation market in 2025 was dominated by hardware, which accounted for 69.60% of the market share [E1]. Automated mobile robot (AMR) systems represented a portion of the market, capturing 36.20% of the share in 2025 [E2]. Germany was the leading national market, contributing 29.35% of the total revenue [E3]. The e-commerce and groceries sector led in demand, holding a 32.45% revenue share of the market [E4].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "In 2025, the European warehouse automation market was characterized by a strong preference for hardware solutions, which retained 69.60% of the market share [E1]. Within the technology segment, automated mobile robot (AMR) systems were a major component, capturing 36.20% of the market share [E2]. The e-commerce and groceries industry was the primary driver of demand, leading with a 32.45% revenue share [E4].\nGeographically, Germany was the dominant market, representing 29.35% of the total revenue in 2025 [E3]. The scale of facilities also influenced market size, with facilities above 40,000 m² contributing 51.05% to the market size in 2025 [E5]. These figures indicate that large-scale operations in major European economies are the primary focus for automation adoption.",
+      "citations": [
+        "E1",
+        "E2",
+        "E4",
+        "E3",
+        "E5"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "The accepted evidence does not identify enough verified companies providing products or services in the Industrial Automation market to support a company-level competitor comparison. Funding and investor activity may provide market context, but do not establish that an organisation is a competitor.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• A new R&D center in Antwerp launched by Colruyt Group and KION focuses on next‑generation supply‑chain robotics, including self‑driving pallet trucks [E6].\n• The EU AI Act, effective from 2 February 2025, imposes AI literacy duties on deployers, encouraging investment in AI‑enabled warehouse automation (verify the current status) [E7].\nRisks:\n• The Machinery Regulation 2023/1230 will replace the 2006/42/EC directive in January 2027, requiring new compliance efforts for market access (verify the current status) [E8][E9][E10][E11].\n• ISO 10218‑2:2025, which will be the single authoritative safety reference in 2025, incorporates ISO/TS 15066 and may raise design and testing costs (verify the current status) [E12][E13][E14].\n• Divergence between IECEx and ATEX certifications—IECEx is recognized in over 50 countries but is not automatically mutually recognized—can complicate entry into explosive‑atmosphere markets (verify the current status) [E15][E16].",
+      "citations": [
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Prioritize compliance with the Machinery Regulation (EU) 2023/1230, which replaces the 2006/42/EC directive and becomes fully applicable on January 20, 2027, to ensure continued market access (verify the current status) [E8][E10].\n• Update safety testing protocols to align with ISO 10218-2:2025, which incorporates ISO/TS 15066 and serves as the single authoritative reference for robot system safety in 2025 (verify the current status) [E12][E13].\n• Invest in AI-enabled automation solutions to meet the AI literacy duties imposed on deployers by the EU AI Act, which has been effective since February 2, 2025 (verify the current status) [E7].",
+      "citations": [
+        "E8",
+        "E10",
+        "E12",
+        "E13",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• Autonomous mobile robots (AMR) held 36.20% of the European warehouse automation market size in 2025 [E17] (disagrees with another source).\n• Facilities above 40,000 m² accounted for 51.05% of the European warehouse automation market size in 2025 [E18] (disagrees with another source).\n• The global industrial robot installed base exceeded 4.28 million units in 2023, with over 500,000 new units shipped annually [E19] (a worldwide figure, not specific to the research region).\n• The primary legislative instrument for industrial robots is the Machinery Directive 2006/42/EC, transitioning to Machinery Regulation 2023/1230 by January 20, 2027 [E20] (the figure may be out of date).\n• The Europe warehouse automation market size is expected to grow from USD 5.76 billion in 2025 to USD 6.79 billion in 2026 and reach USD 15.43 billion by 2031 [E21] (publication date unknown).\n• The Europe warehouse automation market is forecast to grow at 17.86% CAGR over 2026-2031 [E22] (publication date unknown).\n• Cyber-security and data-sovereignty concerns are expected to have a -1.2% impact on the CAGR forecast of the Europe Warehouse Automation Market across the EU-wide region over the medium term [E23] (publication date unknown).\n• Software in the European warehouse automation market is recorded to have the fastest 18.6% CAGR [E24] (publication date unknown).",
+      "citations": [
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 33 accepted, 49 need review (the 8 most relevant are listed in the review section) and 7 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nAbout 33% of the accepted facts come from market-research seller pages. These often repeat one another's figures, so two of them agreeing is weaker proof than it looks.\nNo market-size estimate was confirmed from accepted evidence.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- AMR: Automated Mobile Robot, a robot that moves around a warehouse without a fixed path.\n- EU AI Act: European Union law that sets rules for using artificial intelligence in products and services.\n- Machinery Regulation 2023/1230: EU regulation that replaces an older directive and sets safety rules for machines.\n- ISO 10218-2:2025: International standard that specifies safety requirements for industrial robots.\n- ISO/TS 15066: International technical specification that gives guidelines for collaborative robot work.\n- IECEx: International certification for equipment used in explosive atmospheres.\n- ATEX: European directive that certifies equipment safe for use in explosive environments.\n- 2006/42/EC directive: Old EU rule that set safety standards for machinery before being replaced.\n- AI literacy duties: Responsibilities that companies must have knowledge about AI when deploying it.\n- Next‑generation supply‑chain robotics: New robotic technologies designed to improve supply chain operations.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_ca92a5bd_e3",
+      "claim": "Hardware retained 69.60% of the European warehouse automation market share in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_ca92a5bd_e29",
+      "claim": "AMR systems captured 36.20% of the European warehouse automation market share in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_ca92a5bd_e11",
+      "claim": "Germany represented 29.35% of the 2025 revenue of the European warehouse automation market.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_ca92a5bd_e5",
+      "claim": "E-commerce and groceries led with a 32.45% revenue share of the European warehouse automation market in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_ca92a5bd_e33",
+      "claim": "Facilities above 40,000 m² contributed 51.05% to the European warehouse automation market size in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_ca92a5bd_e51",
+      "claim": "Colruyt Group and KION launched an R&D center in Antwerp to advance next-generation supply chain robotics, including self-driving pallet truck technology",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_ca92a5bd_e48",
+      "claim": "EU AI Act (Regulation (EU) 2024/1689) imposes AI literacy duties on deployers from 2 February 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.718,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_b2530ecc_e3",
+      "claim": "CE marking ties compliance to European market access under Machinery Directive 2006/42/EC, which Machinery Regulation 2023/1230 will replace by January 2027.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_b2530ecc_e27",
+      "claim": "Certificates issued under the 2006/42/EC directive remain valid until January 20, 2027",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_b2530ecc_e23",
+      "claim": "Machinery Regulation (EU) 2023/1230 was published on June 29 2023 and becomes fully applicable on January 20 2027.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.7,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_b2530ecc_e24",
+      "claim": "Machinery Regulation (EU) 2023/1230 replaces Machinery Directive 2006/42/EC.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.7,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_b2530ecc_e2",
+      "claim": "ISO 10218-2:2025 covers integration and now incorporates the collaborative safety requirements previously held in ISO/TS 15066.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_b2530ecc_e9",
+      "claim": "ISO 10218-2 will be the single authoritative reference for conventional and collaborative industrial robot system safety in 2025.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_b2530ecc_e7",
+      "claim": "The most consequential change in ISO 10218-2:2025 is the formal absorption of ISO/TS 15066.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_b2530ecc_e29",
+      "claim": "IECEx is the international equivalent of ATEX and is recognized in over 50 countries",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_b2530ecc_e31",
+      "claim": "IECEx and ATEX certifications are not automatically mutually recognized; IECEx certification typically requires only documentary verification to obtain ATEX marking",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_ca92a5bd_e7",
+      "claim": "Autonomous mobile robots (AMR) held 36.20% of the European warehouse automation market size in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.693,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_ca92a5bd_e9",
+      "claim": "Facilities above 40,000 m² accounted for 51.05% of the European warehouse automation market size in 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.693,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_b2530ecc_e6",
+      "claim": "The global industrial robot installed base exceeded 4.28 million units in 2023, with over 500,000 new units shipped annually.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.65,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_b2530ecc_e18",
+      "claim": "The primary legislative instrument for industrial robots is the Machinery Directive 2006/42/EC, transitioning to Machinery Regulation 2023/1230 by January 20, 2027.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.6,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_ca92a5bd_e1",
+      "claim": "The Europe warehouse automation market size is expected to grow from USD 5.76 billion in 2025 to USD 6.79 billion in 2026 and reach USD 15.43 billion by 2031.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_ca92a5bd_e2",
+      "claim": "The Europe warehouse automation market is forecast to grow at 17.86% CAGR over 2026-2031.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_ca92a5bd_e18",
+      "claim": "Cyber-security and data-sovereignty concerns are expected to have a -1.2% impact on the CAGR forecast of the Europe Warehouse Automation Market across the EU-wide region over the medium term",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_ca92a5bd_e26",
+      "claim": "Software in the European warehouse automation market is recorded to have the fastest 18.6% CAGR",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_ca92a5bd_e36",
+      "claim": "Germany delivered 29.35% of the total 2025 revenue",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/europe-warehouse-automation-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_b2530ecc_e17",
+      "claim": "CE marking signals that a product complies with all applicable EU directives or regulations and may be placed on the European market.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_b2530ecc_e19",
+      "claim": "Conforming to EN ISO 10218-1 creates a presumption of conformity with the Essential Health and Safety Requirements of the Machinery Directive.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_b2530ecc_e20",
+      "claim": "Conforming to EN ISO 10218-2 creates a presumption of conformity with the Essential Health and Safety Requirements of the Machinery Directive.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_b2530ecc_e22",
+      "claim": "Manufacturers exporting to multiple EU countries typically prepare multilingual DoC templates.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_b2530ecc_e25",
+      "claim": "EN ISO 10218-1 is expected to be a new harmonized standard in 2025",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_b2530ecc_e26",
+      "claim": "EN ISO 10218-2 is expected to be a new harmonized standard in 2025",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_b2530ecc_e30",
+      "claim": "IEC 60079 series is the underlying technical standard for explosive atmosphere certification",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_b2530ecc_e1",
+      "claim": "ISO 10218-1:2011 is currently under revision, with a 2025 update pending final publication.",
+      "source": "evsint.com",
+      "source_url": "https://www.evsint.com/industrial-robot-safety-standards-iso-10218-ce-marking-2026",
+      "date": "2026-04-21",
+      "confidence": 0.73,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_084857_eed741ba.pdf",
+  "warnings": []
+}

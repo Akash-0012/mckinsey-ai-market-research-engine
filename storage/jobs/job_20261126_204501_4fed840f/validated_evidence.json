@@ -1,0 +1,2932 @@
+[
+  {
+    "claim": "Type 2 connector is the mainstream standard for AC charging stations in Europe.",
+    "entity": "Type 2 connector",
+    "topic": "technology",
+    "excerpt": "In Europe, the Type 2 connector has become the mainstream standard for AC charging stations.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Combined Charging System (CCS2) is the European standard for DC fast charging, delivering up to 350 kilowatts of power.",
+    "entity": "Combined Charging System (CCS2)",
+    "topic": "technology",
+    "excerpt": "For DC fast charging infrastructure, the Combined Charging System (CCS2) is the European standard, capable of delivering up to 350 kilowatts of power.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IEC 61851-1 is the foundational safety and control standard for electric vehicle charging systems.",
+    "entity": "IEC 61851-1",
+    "topic": "technology",
+    "excerpt": "IEC 61851-1 serves as the foundational safety and control standard for electric vehicle charging systems, defining basic requirements, classifications, safety measures, and communication protocols for EV charging stations.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IEC 62196 defines the mechanical design of charging connectors and outlets for EV charging equipment.",
+    "entity": "IEC 62196",
+    "topic": "technology",
+    "excerpt": "IEC 62196 defines the mechanical design of charging connectors and outlets, including pin configurations and electrical interfaces for EV charging equipment.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ISO 15118 is the official language for future EV charging technology, unifying digital communication for AC and DC charging and adding security, smart charging, and V2G capabilities.",
+    "entity": "ISO 15118",
+    "topic": "technology",
+    "excerpt": "ISO 15118 represents the \"official language for the future\" of EV charging technology, unifying digital communication for both AC and DC charging scenarios while introducing extended capabilities for security, smart charging, and Vehicle-to-Grid (V2G) functionality.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Plug & Charge uses the vehicle's embedded certificates to automatically authenticate, authorize billing, and start charging after plugging in.",
+    "entity": "Plug & Charge",
+    "topic": "technology",
+    "excerpt": "Plug & Charge uses the vehicle's embedded certificates (stored in secure elements) to automatically authenticate, authorize billing, and initiate charging after plugging in, achieving a true \"plug and forget\" user experience.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ISO 15118 supports Vehicle-to-Grid (V2G) technology, enabling bidirectional communication, intelligent scheduling, and allowing EVs to feed energy back to the grid or home.",
+    "entity": "ISO 15118",
+    "topic": "technology",
+    "excerpt": "Additionally, ISO 15118 supports Vehicle-to-Grid (V2G) technology for electric vehicle charging infrastructure, including bidirectional communication, intelligent scheduling, and V2G protocols, enabling electric vehicles to feed energy back to the grid or home, achieving peak shaving and renewable energy balancing.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Open Charge Point Protocol (OCPP) is an application protocol for communication between charging stations and central management systems, serving as an international, open-source, vendor-neutral standard for EV charging infrastructure.",
+    "entity": "Open Charge Point Protocol (OCPP)",
+    "topic": "technology",
+    "excerpt": "The Open Charge Point Protocol (OCPP) is an application protocol for communication between charging stations and central management systems, serving as an international, open-source, vendor-neutral standard for EV charging infrastructure. Developed by the Open Charge Alliance for the electric vehicle infrastructure market, this protocol is recognized as the de facto standard for charging infrastructure interoperability.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The latest OCPP 2.0.1 version brings significant improvements for EV charging stations, including enhancements related to protocol security, ISO 15118 integration, and smart charging capabilities.",
+    "entity": "OCPP 2.0.1",
+    "topic": "technology",
+    "excerpt": "The latest OCPP 2.0.1 version brings significant improvements for EV charging stations, including enhancements related to protocol security, ISO 15118 integration, and smart charging capabilities.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OCPI manages communication between charge point operators (CPOs) and e-mobility service providers (eMSPs), enabling roaming automation for electric vehicle drivers.",
+    "entity": "OCPI",
+    "topic": "technology",
+    "excerpt": "OCPI manages communication between charge point operators (CPOs) and e-mobility service providers (eMSPs), serving as an EV charging standard that enables roaming automation for electric vehicle drivers.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OpenADR is a fundamental smart charging standard that manages and balances system energy during peak demand periods in EV charging networks.",
+    "entity": "OpenADR",
+    "topic": "technology",
+    "excerpt": "OpenADR is a fundamental smart charging standard responsible for managing and balancing system energy during peak demand periods in EV charging networks.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The CE mark is required for legal sales of EV charging equipment within the European Economic Area.",
+    "entity": "CE mark",
+    "topic": "policy",
+    "excerpt": "The CE mark is necessary for legal sales of EV charging equipment within the European Economic Area.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Low Voltage Directive applies to electrical equipment operating at 50V to 1000V AC or 75V to 1500V DC.",
+    "entity": "Low Voltage Directive",
+    "topic": "policy",
+    "excerpt": "The Low Voltage Directive applies to electrical equipment operating at voltages between 50V to 1000V AC or 75V to 1500V DC, ensuring the electrical design of charging stations is safe, preventing risks such as electric shock and fire.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The EMC Directive requires charging stations to avoid excessive electromagnetic interference during normal operation and to function properly in certain electromagnetic environments.",
+    "entity": "EMC Directive",
+    "topic": "policy",
+    "excerpt": "The EMC Directive requires charging stations to not generate excessive electromagnetic interference during normal operation and to function properly in certain electromagnetic environments.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The RoHS Directive requires DC EV charging stations to be free of lead, mercury, and cadmium.",
+    "entity": "RoHS Directive",
+    "topic": "policy",
+    "excerpt": "The Restriction of Hazardous Substances (RoHS) Directive aims to reduce the environmental impact of electrical and electronic equipment. Suppliers must ensure their DC EV charging stations do not contain restricted hazardous substances such as lead, mercury, and cadmium.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "TÜV certification for EV chargers includes battery safety, electrical safety, electromagnetic compatibility compliance, environmental impact, and functional safety.",
+    "entity": "TÜV",
+    "topic": "policy",
+    "excerpt": "TÜV is a German organization providing safety certification for a wide range of products, including electric vehicle charging stations. TÜV certification for EV chargers covers battery safety, electrical safety, electromagnetic compatibility compliance, environmental impact, and functional safety.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e16",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "EN 61851 is the European standard defining safety, interoperability, and performance requirements for electric vehicle charging stations.",
+    "entity": "EN 61851",
+    "topic": "policy",
+    "excerpt": "EN 61851 is the European standard for electric vehicle charging stations, covering safety, interoperability, and performance requirements for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e17",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Manufacturers must provide detailed documentation, such as test reports and risk assessments, to obtain CE certification for EV charging equipment.",
+    "entity": "CE certification",
+    "topic": "policy",
+    "excerpt": "To obtain CE certification and legally sell EV charging equipment in the European market, manufacturers must provide detailed documentation, including test reports and risk assessments, proving compliance with EU directives.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e18",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Alternative Fuels Infrastructure Regulation (AFIR) mandates that all new public charging stations in Europe be digitally connected and have smart charging capabilities.",
+    "entity": "AFIR",
+    "topic": "policy",
+    "excerpt": "The EU's Alternative Fuels Infrastructure Regulation (AFIR) requires all new public charging stations in Europe to be digitally connected and equipped with smart charging capabilities.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e19",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2014, the EU adopted CCS2 as a mandatory requirement for electric vehicle charging networks.",
+    "entity": "CCS2",
+    "topic": "policy",
+    "excerpt": "In 2014, the EU adopted CCS2 as a requirement for electric vehicle charging networks.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e20",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2014,
+    "status": "needs_review",
+    "reason": "Figure is about 12 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The United Kingdom's Smart Charge Point Regulations require all EV chargers for home or commercial use to support smart functionality such as off-peak charging, connectivity, phased charging times, privacy, and security features.",
+    "entity": "Smart Charge Point Regulations",
+    "topic": "policy",
+    "excerpt": "In the United Kingdom, Smart Charge Point Regulations require all electric vehicle chargers for home or commercial use to support minimum levels of smart functionality, including off-peak charging, connectivity, phased charging times, privacy, and security features.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e21",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ISO 15118 converts European charging infrastructure into intelligent energy nodes, enabling secure digital energy transactions for electric vehicles.",
+    "entity": "ISO 15118",
+    "topic": "technology",
+    "excerpt": "ISO 15118 transforms European charging infrastructure from \"dumb sockets\" to \"intelligent energy nodes,\" converting the charging process into secure digital energy transactions for electric vehicles.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e22",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IEC 61851 is one of three core standards in Europe's electric vehicle charging standards framework.",
+    "entity": "IEC 61851",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e23",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IEC 62196 is one of three core standards in Europe's electric vehicle charging standards framework.",
+    "entity": "IEC 62196",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e24",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ISO 15118 is one of three core standards in Europe's electric vehicle charging standards framework.",
+    "entity": "ISO 15118",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e25",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OCPP is an interoperability protocol included in Europe's electric vehicle charging standards framework.",
+    "entity": "OCPP",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e26",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OCPI is an interoperability protocol included in Europe's electric vehicle charging standards framework.",
+    "entity": "OCPI",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 1518—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": false,
+    "evidence_id": "s_38a33f7e_e27",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_38a33f7e_e26",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_38a33f7e_e26",
+    "conflict_with": []
+  },
+  {
+    "claim": "CE certification is a mandatory requirement for EV chargers to launch in the European market.",
+    "entity": "CE certification",
+    "topic": "policy",
+    "excerpt": "To successfully launch charging products in the European market, manufacturers must ensure their EV chargers comply with mandatory requirements such as CE certification and RoHS directives, while adhering to relevant technical standards and performance specifications for charging stations.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e28",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RoHS directives are a mandatory requirement for EV chargers to launch in the European market.",
+    "entity": "RoHS directives",
+    "topic": "policy",
+    "excerpt": "To successfully launch charging products in the European market, manufacturers must ensure their EV chargers comply with mandatory requirements such as CE certification and RoHS directives, while adhering to relevant technical standards and performance specifications for charging stations.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e29",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_38a33f7e_e28",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_38a33f7e_e28",
+    "conflict_with": []
+  },
+  {
+    "claim": "The number of private1 light-duty vehicle (LDV) charging points globally reached more than 43 million in 2025, supporting an electric LDV stock of around 76 million.",
+    "entity": "private1 light-duty vehicle (LDV) charging points",
+    "topic": "market size",
+    "excerpt": "Globally, the number of private1 light-duty vehicle (LDV) charging points is estimated to have reached more than 43 million in 2025, supporting an electric LDV stock of around 76 million.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is Europe",
+    "confidence": 0.843,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "About one-third of the private charging points worldwide are in the People’s Republic of China, one-third in Europe, and one in six in the United States.",
+    "entity": "private charging points",
+    "topic": "market share",
+    "excerpt": "About one-third of the private charging points worldwide are in the People’s Republic of China (hereafter, “China”), one-third in Europe, and one in six in the United States.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Around 90% of EV owners in Norway can charge at home.",
+    "entity": "Norway",
+    "topic": "other",
+    "excerpt": "In Norway, where a large share (64%) of the population lives in detached or semi‑detached houses, around 90% of EV owners can charge at home.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.863,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A 2025 survey found that only around 50% of EV owners in China have home chargers, while another third have access to shared residential chargers.",
+    "entity": "China",
+    "topic": "other",
+    "excerpt": "In China, on the other hand, only 7% of residents live in single-family houses, with the majority living in apartments. According to a 2025 survey, only around 50% of EV owners in China have home chargers, though another third have access to shared residential chargers (such as those in an apartment complex parking lots).",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2024 the European Union revised the Energy Performance of Buildings Directive to require new or renovated buildings to include pre‑cabling for EV charging.",
+    "entity": "European Union",
+    "topic": "policy",
+    "excerpt": "For example, in 2024 the European Union revised the Energy Performance of Buildings Directive to require new or renovated buildings to include pre‑cabling for EV charging.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": false,
+    "evidence_id": "s_4516f5dc_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.552,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Kenya’s 2024 National Building Code mandates that 5% of parking spaces in all new buildings be equipped for EV charging.",
+    "entity": "Kenya",
+    "topic": "policy",
+    "excerpt": "Kenya’s 2024 National Building Code mandates 5% of parking spaces in all new buildings be equipped for EV charging.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.853,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India’s Model Building Bye‑Laws were amended in 2019 to require charging infrastructure to cover 20% of parking capacity for all vehicles.",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "India’s Model Building Bye‑Laws (MBBL) were amended in 2019 to include dedicated provisions for EV charging: charging infrastructure should be planned to cover 20% of parking capacity for all vehicles (including 2Ws).",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e7",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2019,
+    "status": "needs_review",
+    "reason": "Figure is about 7 years old",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A 2026 São Paolo law guarantees condominium owners the right to install charging infrastructure in their private parking spaces.",
+    "entity": "São Paolo",
+    "topic": "policy",
+    "excerpt": "Actions are also being taken at the city level: a 2026 São Paolo law guarantees that owners of condominiums have the right to install charging infrastructure in their private parking spaces.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e8",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The United States tax credit covering 30% of the cost of EV charging equipment up to USD 1 000 expires on 30 June 2026.",
+    "entity": "United States",
+    "topic": "policy",
+    "excerpt": "However, the US tax credit, covering 30% of the cost of purchase and installation of EV charging equipment up to USD 1 000 for low‑income or non‑urban communities, is set to expire on 30 June 2026.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": false,
+    "evidence_id": "s_4516f5dc_e9",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.593,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Since 2020, refuelling electric cars has generally resulted in annual running cost savings of between USD 550 and USD 1 000 across major BEV markets.",
+    "entity": "electric cars",
+    "topic": "other",
+    "excerpt": "ever since 2020, when compared to a gasoline car, refuelling electric cars has generally resulted in annual running cost savings of between USD 550 and USD 1 000 across major BEV markets, although the United States did see even higher savings from 2022-24.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e10",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Annual ICE car operating costs in the United States increased from around USD 1,000 in 2020 to USD 1,400 in 2025.",
+    "entity": "United States",
+    "topic": "growth",
+    "excerpt": "In the United States, annual ICE car operating costs have increased from around USD 1 000 in 2020 to USD 1 400 in 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e11",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.682,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The cost of running a BEV increased from just below USD 450 in 2020 to nearly USD 600 in 2025.",
+    "entity": "BEV",
+    "topic": "growth",
+    "excerpt": "At the same time, the cost of running a BEV has also increased from just below USD 450 in 2020 to nearly USD 600 in 2025, as average residential electricity prices increased by more than 50%.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e12",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.843,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2025, battery electric cars in the United States offered about USD 860 per year in running cost savings compared to gasoline ICE cars.",
+    "entity": "United States",
+    "topic": "other",
+    "excerpt": "As a result, in 2025, battery electric cars in the United States offered about USD 860 per year in running cost savings compared to gasoline ICE cars.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e13",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In the United States, running cost savings for battery electric cars increased from around USD 900 per year to USD 1,300 per year.",
+    "entity": "United States",
+    "topic": "growth",
+    "excerpt": "For example, in the United States, running cost savings increased from around USD 900 per year to USD 1 300 per year.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e14",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A driver traveling 30,000 km per year in the European Union could save USD 1,900 per year with April 2026 prices, which is USD 700 more than in 2025.",
+    "entity": "European Union",
+    "topic": "other",
+    "excerpt": "A driver travelling 30 000 km per year in the European Union could save USD 1 900 per year with April 2026 prices – or USD 700 more than in 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e15",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "China holds the largest stock of public charging infrastructure, representing more than 65% of public charging points globally at the end of 2025.",
+    "entity": "China",
+    "topic": "market share",
+    "excerpt": "China continues to hold the largest stock of public charging infrastructure, representing more than 65% of public charging points globally at the end of 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e16",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is Europe",
+    "confidence": 0.843,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "China’s public charging infrastructure grew from nearly 3.4 million charge points at the end of 2024 to over 4.7 million at the end of 2025, accounting for over 75% of the global growth.",
+    "entity": "China",
+    "topic": "growth",
+    "excerpt": "China’s public charging infrastructure grew from nearly 3.4 million charge points at the end of 2024 to over 4.7 million at the end of 2025, accounting for over 75% of the global growth.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e17",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is Europe",
+    "confidence": 0.843,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "As of the end of 2025, there were ten electric LDVs per public charging point in China.",
+    "entity": "China",
+    "topic": "infrastructure",
+    "excerpt": "As of the end of 2025, there were ten electric LDVs per public charging point in China.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e18",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The number of fast and ultra-fast chargers in China grew 40% from 1.5 million in 2024 to 2.2 million in 2025.",
+    "entity": "China",
+    "topic": "growth",
+    "excerpt": "The number of fast and ultra-fast chargers grew 40% from 1.5 million in 2024 to 2.2 million in 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e19",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.682,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The estimated average charging speed of public charging points in China was over 55 kW, higher than the global average of 50 kW.",
+    "entity": "China",
+    "topic": "technology",
+    "excerpt": "As a result, the estimated average charging speed of public charging points was over 55 kW, higher than the global average of 50 kW, and resulting in nearly 6 kW of public charging capacity per electric LDV.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e20",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); global figure, but the research scope is Europe",
+    "confidence": 0.662,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "China announced a plan to expand its national charging network by more than 60% compared to 2025 by the end of 2027.",
+    "entity": "China",
+    "topic": "policy",
+    "excerpt": "China has also announced a plan to further expand the national charging network by more than 60% compared to 2025 by the end of 2027.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e21",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2027,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.863,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Public charging points in Europe increased by about 20% in 2025.",
+    "entity": "Europe",
+    "topic": "growth",
+    "excerpt": "In Europe, the number of public charging points increased by about 20% in 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e22",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Conflicts with s_4516f5dc_e45",
+    "confidence": 0.818,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": [
+      "s_4516f5dc_e45"
+    ]
+  },
+  {
+    "claim": "Denmark’s charging network grew by more than 50% in 2025.",
+    "entity": "Denmark",
+    "topic": "growth",
+    "excerpt": "Within the European Union, five countries saw their charging networks grow by more than 50%: Denmark, Estonia, Latvia, Lithuania, and Romania.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e23",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.682,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Estonia’s charging network grew by more than 50% in 2025.",
+    "entity": "Estonia",
+    "topic": "growth",
+    "excerpt": "Within the European Union, five countries saw their charging networks grow by more than 50%: Denmark, Estonia, Latvia, Lithuania, and Romania.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e24",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_4516f5dc_e23",
+    "confidence": 0.682,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_4516f5dc_e23",
+    "conflict_with": []
+  },
+  {
+    "claim": "Latvia’s charging network grew by more than 50% in 2025.",
+    "entity": "Latvia",
+    "topic": "growth",
+    "excerpt": "Within the European Union, five countries saw their charging networks grow by more than 50%: Denmark, Estonia, Latvia, Lithuania, and Romania.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e25",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_4516f5dc_e23",
+    "confidence": 0.682,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_4516f5dc_e23",
+    "conflict_with": []
+  },
+  {
+    "claim": "Lithuania’s charging network grew by more than 50% in 2025.",
+    "entity": "Lithuania",
+    "topic": "growth",
+    "excerpt": "Within the European Union, five countries saw their charging networks grow by more than 50%: Denmark, Estonia, Latvia, Lithuania, and Romania.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e26",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_4516f5dc_e23",
+    "confidence": 0.682,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_4516f5dc_e23",
+    "conflict_with": []
+  },
+  {
+    "claim": "Romania’s charging network grew by more than 50% in 2025.",
+    "entity": "Romania",
+    "topic": "growth",
+    "excerpt": "Within the European Union, five countries saw their charging networks grow by more than 50%: Denmark, Estonia, Latvia, Lithuania, and Romania.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e27",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_4516f5dc_e23",
+    "confidence": 0.682,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_4516f5dc_e23",
+    "conflict_with": []
+  },
+  {
+    "claim": "The EXPAND‑E project provided over EUR 70 million (USD 75 million) for LDV charging projects across 23 EU member states.",
+    "entity": "EXPAND‑E project",
+    "topic": "policy",
+    "excerpt": "This was driven in part by projects such as the EXPAND-E project, which provided over EUR 70 million (USD 75 million) in funding for LDV charging projects across 23 EU member states.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e28",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.682,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The United Kingdom’s public charging points increased by more than 30% to about 116 000 in 2025.",
+    "entity": "United Kingdom",
+    "topic": "growth",
+    "excerpt": "Meanwhile, in the United Kingdom, the number of public charging points increased more than 30% to about 116 000.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e29",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Netherlands had the most public charging points in Europe at the end of 2025, with 210 000, up from 184 000 at the end of 2024.",
+    "entity": "Netherlands",
+    "topic": "market size",
+    "excerpt": "The Netherlands had the most public charging points in Europe at the end of 2025, with 210 000, up from 184 000 at the end of 2024.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e30",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Germany had 196 000 public charging points at the end of 2025.",
+    "entity": "Germany",
+    "topic": "market size",
+    "excerpt": "Germany and France followed closely, with 196 000 and 185 000 charging points, respectively, at the end of 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e31",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "France had 185 000 public charging points at the end of 2025.",
+    "entity": "France",
+    "topic": "market size",
+    "excerpt": "Germany and France followed closely, with 196 000 and 185 000 charging points, respectively, at the end of 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e32",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union has an average of 11 EVs per public charging point, close to the global average.",
+    "entity": "European Union",
+    "topic": "infrastructure",
+    "excerpt": "On average, the European Union has 11 EVs per public charging point, close to the global average.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e33",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The estimated public charging capacity in the European Union was around 3 kW per electric LDV at the end of 2025.",
+    "entity": "European Union",
+    "topic": "infrastructure",
+    "excerpt": "The estimated public charging capacity was around 3 kW per electric LDV at the end of 2025, lower than the global average.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e34",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Alternative Fuelling Infrastructure Regulation (AFIR) mandates the installation of charging stations of at least 150 kW every 60 km along major EU highways, and ultra‑fast charging points increased 30% from 2024 to 2025.",
+    "entity": "Alternative Fuelling Infrastructure Regulation (AFIR)",
+    "topic": "policy",
+    "excerpt": "Nonetheless, the rollout of ultra-fast chargers has been supported by large-scale infrastructure policies, such as the Alternative Fuelling Infrastructure Regulation (AFIR), which mandates the installation of charging stations for cars and vans of at least 150 kW every 60 km along major highways in the European Union, where the number of ultra-fast charging points has increased 30% from 2024 to 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e35",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The United States added a record number of public charging points in 2025, 20% more than in the previous year.",
+    "entity": "United States",
+    "topic": "growth",
+    "excerpt": "The United States saw a record number of public charging points added in 2025, with 20% more added than in the previous year.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e36",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Public charging stock in the United States represented 3% of global public charging points, compared to 10% of global electric LDV stock.",
+    "entity": "United States",
+    "topic": "market share",
+    "excerpt": "However, the public charging stock remains only a small share of the global total: 3% of global public charging points compared to 10% of global electric LDV stock.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e37",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); global figure, but the research scope is Europe",
+    "confidence": 0.662,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fast and ultra‑fast charging points in the United States grew 30% to nearly 70 000 in 2025.",
+    "entity": "United States",
+    "topic": "growth",
+    "excerpt": "The total number of fast and ultra-fast charging points in the United States grew 30% to nearly 70 000 in 2025, while the number of slow charging points increased to reach over 160 000 in 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e38",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Slow charging points in the United States increased to over 160 000 in 2025.",
+    "entity": "United States",
+    "topic": "growth",
+    "excerpt": "The total number of fast and ultra-fast charging points in the United States grew 30% to nearly 70 000 in 2025, while the number of slow charging points increased to reach over 160 000 in 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e39",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Obligations under the National EV Infrastructure (NEVI) Funding Program were paused from February 2025 to January 2026.",
+    "entity": "National EV Infrastructure (NEVI) Funding Program",
+    "topic": "policy",
+    "excerpt": "This growth was in spite of a pause in the National EV Infrastructure (NEVI) Funding Program, one of the major government funding programmes for public fast charging points deployment along highway corridors, for which obligations were paused from February 2025 to January 2026.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e40",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In August 2025, the US Federal Highway Administration (FHWA) released new interim guidance for implementing state NEVI programmes.",
+    "entity": "US Federal Highway Administration (FHWA)",
+    "topic": "policy",
+    "excerpt": "In August 2025, the US Federal Highway Administration (FHWA) released new interim guidance for implementing state NEVI programmes, allowing states to start submitting their 2026 plans.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e41",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.843,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "As of April 2026, around 550 NEVI‑funded fast charging points were operational across 19 US states.",
+    "entity": "NEVI‑funded",
+    "topic": "infrastructure",
+    "excerpt": "As of April 2026, around 550 NEVI-funded fast charging points were operational across 19 states, representing only a small share of public charging points.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e42",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "By the end of 2025, the United States had 33 electric LDVs per public charging point.",
+    "entity": "United States",
+    "topic": "infrastructure",
+    "excerpt": "By the end of 2025, the United States had 33 electric LDVs per public charging point, a value that has continued growing steadily this decade, from less than 20 electric LDVs per charging point in 2020.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e43",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The United States’ charging capacity per EV was just over 1.5 kW per electric LDV at the end of 2025.",
+    "entity": "United States",
+    "topic": "infrastructure",
+    "excerpt": "The capacity per EV is also lower than the other major EV markets at just over 1.5 kW per electric LDV, though the United States does have greater access to home charging.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e44",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Brazil’s public charging points increased by close to 35% in 2025.",
+    "entity": "Brazil",
+    "topic": "growth",
+    "excerpt": "In Brazil, public charging points increased by close to 35% in 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e45",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Conflicts with s_4516f5dc_e22",
+    "confidence": 0.818,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": [
+      "s_4516f5dc_e22"
+    ]
+  },
+  {
+    "claim": "Brazil’s electric LDV stock rose by over 80% in 2025, increasing the number of electric LDVs per charging point from 17 to 24.",
+    "entity": "Brazil",
+    "topic": "market share",
+    "excerpt": "This growth, however, was lower than the increase in electric LDV stock, which rose by over 80%, increasing the number of electric LDVs per charging point from 17 to 24.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e46",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fast chargers in Brazil represented more than 20% of the public charging stock in 2025.",
+    "entity": "Brazil",
+    "topic": "infrastructure",
+    "excerpt": "Most of the public charging point stock in Brazil is slow, but the share of fast chargers increased significantly in 2025, to reach more than 20% of the stock.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e47",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Brazil had about 1 kW of public charging capacity per electric LDV in 2025.",
+    "entity": "Brazil",
+    "topic": "infrastructure",
+    "excerpt": "Still, the country has about 1 kW of public charging available per electric LDV, though Brazil also has a significantly higher share of plug-in hybrid electric vehicles (PHEVs) in the electric LDV stock (55%) than the global average.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e48",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Brazil introduced a bill to provide tax incentives for public or shared EV chargers.",
+    "entity": "Brazil",
+    "topic": "policy",
+    "excerpt": "Brazil also recently introduced a bill that would provide tax incentives for public or shared EV chargers.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e49",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Argentina plans simplified registration procedures to aid EV charging rollout.",
+    "entity": "Argentina",
+    "topic": "policy",
+    "excerpt": "In Argentina, simplified registration procedures are expected to further aid EV charging rollout, and the city of Buenos Aires is planning to install 400 additional charging stations by 2027.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e50",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Buenos Aires plans to install 400 additional charging stations by 2027.",
+    "entity": "Buenos Aires",
+    "topic": "infrastructure",
+    "excerpt": "the city of Buenos Aires is planning to install 400 additional charging stations by 2027.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e51",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2027,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Chile’s public charging points grew by 20% to just over 2 000 in 2025.",
+    "entity": "Chile",
+    "topic": "growth",
+    "excerpt": "Chile’s public charging grew by 20% to just over 2 000 charging points, although most of these are in Santiago.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e52",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Mexico’s electric LDV stock more than doubled in 2025, while public charging points increased by less than 25% to 4 000.",
+    "entity": "Mexico",
+    "topic": "growth",
+    "excerpt": "Mexico has also introduced new provisions for charging infrastructure... The country saw a rapid uptake of EVs in 2025, most of which were PHEVs, with the electric LDV stock more than doubling in a year. This pace was not matched by public charging deployment, which increased by less than 25% to reach 4 000 charging points in 2025.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": false,
+    "evidence_id": "s_4516f5dc_e53",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.593,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The number of electric LDVs per public charging point in Mexico more than doubled in 2025.",
+    "entity": "Mexico",
+    "topic": "infrastructure",
+    "excerpt": "As a result, the number of electric LDVs per public charging point in Mexico more than doubled.",
+    "source_id": "s_4516f5dc",
+    "date": "2026-11-13",
+    "excerpt_found": true,
+    "evidence_id": "s_4516f5dc_e54",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union Parliament approved the Energy Performance Building Directive (EPBD) on March 12.",
+    "entity": "European Union Parliament",
+    "topic": "policy",
+    "excerpt": "Yesterday, March 12, the European Union Parliament voted to approve the Energy Performance Building Directive (EPBD), a key legislation that includes requirements for the installation of private home charging for electric vehicles (EVs) in apartment buildings and destination charging at places like commercial centers and offices.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_e35f8da9_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.712,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "EV sales in Europe reached a 23% market share in 2023.",
+    "entity": "Europe",
+    "topic": "market share",
+    "excerpt": "While EV sales are ramping up in Europe and reached a 23% share for 2023, gaps in charging accessibility, especially in apartment buildings, could hinder widespread EV adoption.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_e35f8da9_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2023,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.7,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.6,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Enedis' 2022 survey found that 88% of EV owners in houses mainly charged at home, compared with 49% of apartment‑dwelling EV owners.",
+    "entity": "Enedis",
+    "topic": "market share",
+    "excerpt": "For example, a 2022 survey conducted by the electricity utility Enedis in France showed that while 88% of EV owners living in houses recharged their EV mainly at home, only 49% of EV owners living in an apartment did so.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_e35f8da9_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Figure is about 4 years old",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.4,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "EPBD Article 12 mandates that new residential buildings must pre‑cable at least 50% of parking spots for EV charging.",
+    "entity": "Energy Performance Building Directive",
+    "topic": "policy",
+    "excerpt": "EPBD Article 12 concerns charging infrastructure for buildings, and it is the principal EU law dealing with private charging. The legislation includes mandates for new residential buildings and those undergoing major renovations, in both cases if those buildings have more than three parking spaces for cars. It requires pre-cabling at least 50% of parking spots—with enough power available to support the simultaneous use of all recharging points—and ducting for the remaining ones; mandates the installation of at least one recharging point for new buildings; and requires all recharging points to be interoperable, capable of smart charging, and “where appropriate,” bidirectional charging.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_e35f8da9_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.532,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The average renovation rate of residential buildings in the European Union is about 1.5% per year.",
+    "entity": "European Union",
+    "topic": "other",
+    "excerpt": "But as data from major markets in the European Union shows the average renovation rate of residential buildings is about 1.5% per year, it could take more than 66 years before all parking spaces in those buildings are EV‑ready.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": false,
+    "evidence_id": "s_e35f8da9_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.412,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "According to the European Commission’s impact assessment, only 2% of residential buildings are expected to meet EPBD charging requirements by 2030.",
+    "entity": "European Commission",
+    "topic": "market share",
+    "excerpt": "Based on the European Commission’s impact assessment report, this results in only 2% of residential buildings and 4% of multi‑unit dwellings (apartment buildings) subject to EPBD residential charging deployment requirements in 2030, and that goes up to 18% of residential buildings and 36% of apartment buildings in 2050.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": false,
+    "evidence_id": "s_e35f8da9_e6",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.412,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "According to the European Commission’s impact assessment, only 4% of multi‑unit dwellings are expected to meet EPBD charging requirements by 2030.",
+    "entity": "European Commission",
+    "topic": "market share",
+    "excerpt": "Based on the European Commission’s impact assessment report, this results in only 2% of residential buildings and 4% of multi‑unit dwellings (apartment buildings) subject to EPBD residential charging deployment requirements in 2030, and that goes up to 18% of residential buildings and 36% of apartment buildings in 2050.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": false,
+    "evidence_id": "s_e35f8da9_e7",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.412,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "According to the European Commission’s impact assessment, 18% of residential buildings are expected to meet EPBD charging requirements by 2050.",
+    "entity": "European Commission",
+    "topic": "market share",
+    "excerpt": "Based on the European Commission’s impact assessment report, this results in only 2% of residential buildings and 4% of multi‑unit dwellings (apartment buildings) subject to EPBD residential charging deployment requirements in 2030, and that goes up to 18% of residential buildings and 36% of apartment buildings in 2050.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": false,
+    "evidence_id": "s_e35f8da9_e8",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2050,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.412,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "According to the European Commission’s impact assessment, 36% of apartment buildings are expected to meet EPBD charging requirements by 2050.",
+    "entity": "European Commission",
+    "topic": "market share",
+    "excerpt": "Based on the European Commission’s impact assessment report, this results in only 2% of residential buildings and 4% of multi‑unit dwellings (apartment buildings) subject to EPBD residential charging deployment requirements in 2030, and that goes up to 18% of residential buildings and 36% of apartment buildings in 2050.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": false,
+    "evidence_id": "s_e35f8da9_e9",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2050,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.412,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In Germany, a battery electric vehicle owner without private home or workplace charging pays up to 65% more to refuel than owners with private charging.",
+    "entity": "Germany",
+    "topic": "other",
+    "excerpt": "A recently published report showed that in Germany, a battery electric vehicle owner without access to private home or workplace charging pays up to 65% more to refuel their vehicle than those with private charging in a house.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_e35f8da9_e10",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.712,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The blog explores the implementation of the European Union’s Energy Performance Building Directive (EPBD) for electric vehicle charging in apartment buildings.",
+    "entity": "European Union’s Energy Performance Building Directive (EPBD)",
+    "topic": "policy",
+    "excerpt": "The second in a two-part blog series explores the implementation of the European Union’s Energy Performance Building Directive (EPBD) for electric vehicle (EV) charging in apartment buildings.",
+    "source_id": "s_e35f8da9",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_e35f8da9_e11",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.712,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.658,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Europe Electric Vehicle Charging Station Market Size & Share report covers the period 2026-2035.",
+    "entity": "Europe Electric Vehicle Charging Station Market",
+    "topic": "market size",
+    "excerpt": "Europe Electric Vehicle Charging Station Market Size & Share 2026-2035",
+    "source_id": "s_f26c89f0",
+    "date": "2026-11-01",
+    "excerpt_found": true,
+    "evidence_id": "s_f26c89f0_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.768,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The report was published in November 2026.",
+    "entity": "Report",
+    "topic": "other",
+    "excerpt": "Published Date: November 2026",
+    "source_id": "s_f26c89f0",
+    "date": "2026-11-01",
+    "excerpt_found": true,
+    "evidence_id": "s_f26c89f0_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.537,
+    "scores": {
+      "credibility": 0.45,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The report is available in PDF, Excel, Dashboard, and Platform formats.",
+    "entity": "Report",
+    "topic": "other",
+    "excerpt": "Report Format: PDF/Excel/Dashboard/Platform",
+    "source_id": "s_f26c89f0",
+    "date": "2026-11-01",
+    "excerpt_found": true,
+    "evidence_id": "s_f26c89f0_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

@@ -1,0 +1,327 @@
+{
+  "job_id": "job_20261126_211501_d84ad910",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "The Reserve Bank of India has identified Zero Trust Architecture as a foundational pillar of cyber resilience for regulated entities in its June 2025 Financial Stability Report (verify the current status) [E1]. This regulatory emphasis coincides with a surge in threats, as India lost over ₹23,000 crore to financial cyber fraud in 2025 and cyberattacks on the banking, financial services, and insurance sector increased by 25% year-on-year [E2][E3]. While the RBI does not explicitly use the term 'zero trust' in its guidelines, the mandated principles of network segmentation and continuous monitoring align directly with zero trust architecture (verify the current status) [E4][E5]. Consequently, financial institutions are increasingly adopting these frameworks to meet regulatory requirements and mitigate insider risks (verify the current status) [E6][E7].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The demand for enterprise cybersecurity in the Indian banking sector is driven by financial losses and regulatory mandates. In 2025, India lost over ₹23,000 crore to financial cyber fraud, while cyberattacks on the banking, financial services, and insurance sector surged 25% year-on-year [E2][E3]. This threat landscape has prompted the Reserve Bank of India to identify Zero Trust Architecture as a foundational pillar of cyber resilience in its June 2025 Financial Stability Report (verify the current status) [E1]. Additionally, the Securities and Exchange Board of India requires network segmentation and access controls that go beyond traditional perimeter-based security, further driving adoption (verify the current status) [E8]. Adoption of zero trust architecture is viewed as a strategic investment with a measurable return. Financial institutions can typically realize the return on investment from zero trust implementation within 18 months [E9]. The framework is particularly effective in reducing insider risk by verifying every access request and enforcing the principle of least privilege [E6]. However, the market is characterized by a complex, phased implementation process that typically spans 12 to 24 months, requiring time for identity management and network microsegmentation [E10][E11].",
+      "citations": [
+        "E2",
+        "E3",
+        "E1",
+        "E8",
+        "E9",
+        "E6",
+        "E10",
+        "E11"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "The accepted evidence does not identify enough verified companies providing products or services in the cybersecurity market to support a company-level competitor comparison. Funding and investor activity may provide market context, but do not establish that an organisation is a competitor.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Adopting zero trust architecture can significantly reduce insider risk by verifying every access request and enforcing the principle of least privilege [E6].\n• Financial institutions can typically realize the return on investment from zero trust implementation within 18 months [E9].\n• Banks can meet regulatory requirements from the Reserve Bank of India and the Securities and Exchange Board of India by implementing network segmentation and access controls that go beyond traditional perimeter-based security (verify the current status) [E7][E8].\nRisks:\n• Implementing zero trust is a complex, phased process that typically spans 12 to 24 months, requiring time for identity management and network microsegmentation [E10][E11][E12].\n• Zero trust systems generate substantially more data than traditional perimeter security, which may increase operational complexity for monitoring and analysis [E13].\n• Zero trust is not a single product that can be purchased, meaning organizations must manage a continuous verification framework rather than a one-time software deployment [E14][E15].",
+      "citations": [
+        "E6",
+        "E9",
+        "E7",
+        "E8",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: Adopting zero trust architecture can significantly reduce insider risk by verifying every access request and enforcing the principle of least privilege [E6].\n• Before committing resources, verify current applicability and put a review process in place for this risk: Implementing zero trust is a complex, phased process that typically spans 12 to 24 months, requiring time for identity management and network microsegmentation [E10][E11].\n• Use this finding as a hypothesis to validate with primary sources before acting: The Reserve Bank of India identified Zero Trust Architecture as a foundational pillar of cyber resilience for regulated entities in its June 2025 Financial Stability Report (verify the current status) [E1].",
+      "citations": [
+        "E6",
+        "E10",
+        "E11",
+        "E1"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 5 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• Large Indian Banks have an average maturity score of approximately 60% [E16] (publication date unknown).\n• Small Banks have an average maturity score of approximately 45% [E17] (publication date unknown).\n• Identity‑first access with MFA and biometrics was mandated under 2025 Payment Directions [E18] (the wording goes beyond the quoted text).\n• The RBI issued 353 penalties in fiscal year 2024–25 for non‑compliance with Zero Trust expectations [E19] (The excerpt states the penalties demonstrate the cost of falling short of expectations but does not explicitly categorize them as penalties 'for non-compliance with Zero Trust expectations' specifically, nor does it confirm the exclusivity of the cause).\n• Continuous monitoring exercises called CART require real‑time threat hunting capability [E20] (the wording goes beyond the quoted text).",
+      "citations": [
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 18 accepted, 5 need review and 18 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nNo market-size estimate was confirmed from accepted evidence.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- Zero Trust Architecture: A security model that assumes no user or device is automatically trusted and requires continuous verification for every access request.\n- Reserve Bank of India: The central banking institution of India that regulates the financial system and issues cybersecurity guidelines for banks.\n- Network Segmentation: The practice of dividing a computer network into smaller sections to limit the spread of threats and control data flow.\n- Principle of Least Privilege: A security concept that grants users and systems only the minimum level of access necessary to perform their specific tasks.\n- Identity Management: The process of managing digital identities and controlling who can access specific resources within an organization.\n- Network Microsegmentation: A detailed form of network segmentation that isolates individual workloads or servers to contain breaches at a granular level.\n- Perimeter-Based Security: A traditional security approach that focuses on protecting the outer boundary of a network while assuming internal traffic is safe.\n- Insider Risk: The potential for harm caused by employees, contractors, or partners who have authorized access to an organization's systems.\n- Return on Investment: A financial metric used to evaluate the efficiency of an investment by comparing the gain from an investment to its cost.\n- Securities and Exchange Board of India: The regulatory body for the securities market in India that enforces rules for market participants including access controls.\n- Continuous Monitoring: The ongoing process of observing network activity and system performance to detect and respond to security threats in real time.\n- Cyber Resilience: An organization's ability to prepare for, respond to, and recover from cyberattacks while maintaining essential operations.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_bbd2282f_e3",
+      "claim": "The Reserve Bank of India identified Zero Trust Architecture as a foundational pillar of cyber resilience for regulated entities in its June 2025 Financial Stability Report.",
+      "source": "netnxt.com",
+      "source_url": "https://netnxt.com/blog/zero-trust-security-banking-implementation-guide-india",
+      "date": "2026-05-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_bbd2282f_e1",
+      "claim": "India lost over ₹23,000 crore to financial cyber fraud in 2025.",
+      "source": "netnxt.com",
+      "source_url": "https://netnxt.com/blog/zero-trust-security-banking-implementation-guide-india",
+      "date": "2026-05-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_bbd2282f_e2",
+      "claim": "BFSI cyberattacks surged 25% year-on-year.",
+      "source": "netnxt.com",
+      "source_url": "https://netnxt.com/blog/zero-trust-security-banking-implementation-guide-india",
+      "date": "2026-05-26",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_d6342be6_e11",
+      "claim": "RBI does not use the term ‘zero trust’ in its guidelines, but the principles it mandates – network segmentation, strong access controls, continuous monitoring, and defense-in-depth – align directly with zero trust architecture.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_d6342be6_e1",
+      "claim": "RBI’s cybersecurity guidelines emphasize defense-in-depth, microsegmentation, and continuous monitoring.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_e5827e71_e12",
+      "claim": "Zero Trust significantly reduces insider risk by verifying every request and enforcing the principle of least privilege.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_e5827e71_e2",
+      "claim": "Financial institutions in India operate under regulation from the Reserve Bank of India (RBI) and CERT-IN.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_d6342be6_e2",
+      "claim": "SEBI’s CSCRF requires network segmentation and access controls that go beyond perimeter-based thinking.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_e5827e71_e5",
+      "claim": "Zero Trust ROI is typically realized within 18 months.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_d6342be6_e8",
+      "claim": "A phased implementation typically spans 12-24 months.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.825,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_d6342be6_e4",
+      "claim": "Phase one focuses on identity and access management – 3-6 months.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_d6342be6_e6",
+      "claim": "Phase three tackles network microsegmentation – 6-12 months.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_d6342be6_e12",
+      "claim": "Zero trust generates substantially more data than traditional perimeter security.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_d6342be6_e7",
+      "claim": "Zero trust is not a product you purchase.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_e5827e71_e7",
+      "claim": "Zero Trust Architecture is a security framework that assumes no user or device is trusted by default, requiring continuous verification of every access request to protect financial data and systems.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_3e28ddd4_e1",
+      "claim": "Large Indian Banks have an average maturity score of approximately 60%.",
+      "source": "firecompass.com",
+      "source_url": "https://www.firecompass.com/wp-content/uploads/2017/08/Report-Cyber-Security-Maturity-of-Indian-Industry-2017-2.pdf",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_3e28ddd4_e3",
+      "claim": "Small Banks have an average maturity score of approximately 45%.",
+      "source": "firecompass.com",
+      "source_url": "https://www.firecompass.com/wp-content/uploads/2017/08/Report-Cyber-Security-Maturity-of-Indian-Industry-2017-2.pdf",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_bbd2282f_e5",
+      "claim": "Identity‑first access with MFA and biometrics was mandated under 2025 Payment Directions.",
+      "source": "netnxt.com",
+      "source_url": "https://netnxt.com/blog/zero-trust-security-banking-implementation-guide-india",
+      "date": "2026-05-26",
+      "confidence": 0.6,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_bbd2282f_e10",
+      "claim": "The RBI issued 353 penalties in fiscal year 2024–25 for non‑compliance with Zero Trust expectations.",
+      "source": "netnxt.com",
+      "source_url": "https://netnxt.com/blog/zero-trust-security-banking-implementation-guide-india",
+      "date": "2026-05-26",
+      "confidence": 0.59,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_bbd2282f_e6",
+      "claim": "Continuous monitoring exercises called CART require real‑time threat hunting capability.",
+      "source": "netnxt.com",
+      "source_url": "https://netnxt.com/blog/zero-trust-security-banking-implementation-guide-india",
+      "date": "2026-05-26",
+      "confidence": 0.57,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_d6342be6_e3",
+      "claim": "PCI DSS 4.0.1 requires internal network segmentation and multi-factor authentication for all CDE access.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_bbd2282f_e7",
+      "claim": "NetNXT has over 11 years of experience and more than 500 enterprise clients.",
+      "source": "netnxt.com",
+      "source_url": "https://netnxt.com/blog/zero-trust-security-banking-implementation-guide-india",
+      "date": "2026-05-26",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_d6342be6_e5",
+      "claim": "Phase two addresses device trust – 2-4 months.",
+      "source": "qrcsolutionz.com",
+      "source_url": "https://www.qrcsolutionz.com/blog/zero-trust-architecture-for-banks-and-financial-services",
+      "date": "2026-05-13",
+      "confidence": 0.75,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_211501_d84ad910.pdf",
+  "warnings": []
+}

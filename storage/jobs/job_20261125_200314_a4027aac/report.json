@@ -1,0 +1,430 @@
+{
+  "job_id": "job_20261125_200314_a4027aac",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "The European electric vehicle charging infrastructure market is expanding, with the continent adding approximately 2.5 million new fully electric vehicles in 2025 [E1]. Public charging capacity reached 202,709 DC chargers by mid-2025, while regulatory targets aim for 3 to 3.5 million public chargers by 2030 [E2][E3]. Germany is driving this growth with a €6.3 billion investment plan to reach 1 million publicly accessible chargers by 2030 (verify the current status) [E4]. The market is further shaped by strict interoperability standards and emerging Vehicle-to-Grid (V2G) capabilities that could offset a portion of grid upgrade costs (verify the current status) [E5][E6].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "Demand for charging infrastructure is driven by a surge in electric vehicle adoption, with over 18% of all cars sold in Europe being electric in 2025 [E1]. The current infrastructure base includes 202,709 publicly accessible DC chargers as of mid-2025, which is a fraction of the 3 to 3.5 million public chargers targeted for 2030 [E2][E3]. This gap indicates a growth trajectory required to meet regulatory and consumer demand over the next five years [E3].\nFinancial commitments are accelerating deployment, exemplified by Germany's Charging Infrastructure Masterplan II, which earmarks €6.3 billion to reach 1 million publicly accessible chargers by 2030 (verify the current status) [E4]. Additionally, the AFIF's most recent funding round allocates €600 million across 70 charging projects, signaling strong institutional support for network expansion [E7]. These investments are critical to supporting the projected 22 to 28 gigawatts of charging power required by the EU truck fleet by 2030 [E8].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E7",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "Preliminary competitor leads (single-source; not independently corroborated): Mercedes-Benz and Renault are partnering with The Mobility House to offer V2G services in Europe, starting with the electric CLA [E9]. Verify these organizations across independent sources before making competitive comparisons.",
+      "citations": [
+        "E9"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Vehicle-to-Grid (V2G) technology, which allows electric vehicles to feed energy back to the grid, could offset about 25% of the €584 billion in estimated grid upgrade needs in the EU [E5][E10].\n• Major manufacturers are expanding high-power charging networks, such as BYD aiming to install 200-300 ultra-fast chargers in Europe by mid-2026 and Electra targeting 2,200 DC fast charging stations by 2030 [E11][E12].\n• New regulatory standards like the EU's Alternative Fuels Infrastructure Regulation (AFIR) mandate that all new public charging stations be digitally connected and equipped with smart charging capabilities (verify the current status) [E6].\nRisks:\n• The EU truck fleet will require 22 to 28 gigawatts of charging power by 2030, presenting a demand challenge for the grid [E8].\n• Manufacturers face strict compliance requirements, as all newly installed or refurbished public DC chargers must comply with EN ISO 15118-2:2016 after 2026 (verify the current status) [E13].\n• Operators must navigate complex interoperability standards, including the Open Charge Point Protocol (OCPP) for station management and Open Charge Point Interface (OCPI) for roaming automation between service providers [E14][E15].",
+      "citations": [
+        "E5",
+        "E10",
+        "E11",
+        "E12",
+        "E6",
+        "E8",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: Vehicle-to-Grid (V2G) technology, which allows electric vehicles to feed energy back to the grid, could offset about 25% of the €584 billion in estimated grid upgrade needs in the EU [E5][E10].\n• Validate this opportunity with a small pilot before scaling: New regulatory standards like the EU's Alternative Fuels Infrastructure Regulation (AFIR) mandate that all new public charging stations be digitally connected and equipped with smart charging capabilities (verify the current status) [E6].\n• Before committing resources, verify current applicability and put a review process in place for this risk: Manufacturers face strict compliance requirements, as all newly installed or refurbished public DC chargers must comply with EN ISO 15118-2:2016 after 2026 [E13].",
+      "citations": [
+        "E5",
+        "E10",
+        "E6",
+        "E13"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "Limited accepted evidence for: Market Size and Growth Forecast, Demand and Adoption Drivers, Competitive Landscape and Risks.\nThese 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• Europe’s EV charging network expanded exponentially between 2020 and 2024, even as sales of major European countries decreased from 2023 to 2024 as the impact of government policies and incentive programs demonstrating a strategic commitment to electric transportation [E16] (publication date unknown).\n• The EV-to-charging-point (EV/CP) ratio provides a more precise assessment, with lower values indicating improved accessibility and less network strain [E17] (publication date unknown).\n• The Netherlands enacted subsidies of €4,000 for private purchase of BEVs up to a price of ~€45,000 [E18] (publication date unknown).\n• Germany requires €2,800 per EV to be invested in EVCI between 2021 and 2030 [E19] (publication date unknown).\n• CE certification is a legal requirement for EV charging stations in Europe [E20] (from a page written by a user).\n• The Low Voltage Directive 2014/35/EU ensures EV charging stations are safe for use with Europe's low‑voltage grid [E21] (from a page written by a user).\n• Mode 2 AC charging points must comply with EN IEC 61851-1:2019 [E22] (publication date unknown).\n• Mode 3 AC chargers and Mode 4 DC chargers must comply with EN ISO 15118-20:2022 [E23] (publication date unknown).",
+      "citations": [
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 37 accepted, 53 need review (the 8 most relevant are listed in the review section) and 9 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nMarket-size estimates from accepted evidence are cited with their sources and shown side by side rather than averaged.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- DC chargers: Direct current charging stations that deliver high-speed power directly to an electric vehicle's battery.\n- Vehicle-to-Grid (V2G): A technology that allows electric vehicles to send stored electricity back to the power grid when needed.\n- Interoperability standards: Technical rules that ensure different charging stations and vehicles from various manufacturers can work together seamlessly.\n- AFIR: The EU's Alternative Fuels Infrastructure Regulation, which sets rules for the deployment and operation of charging infrastructure.\n- Smart charging: A method of managing charging sessions to optimize energy use and reduce strain on the electrical grid.\n- EN ISO 15118-2:2016: A communication standard that enables electric vehicles and charging stations to exchange data for secure and efficient charging.\n- Open Charge Point Protocol (OCPP): A communication protocol used to manage and monitor charging stations from a central backend system.\n- Open Charge Point Interface (OCPI): A standard that allows different charging service providers to share data so users can roam across networks easily.\n- Ultra-fast chargers: High-power charging stations designed to replenish an electric vehicle's battery in a very short amount of time.\n- Grid upgrade costs: The financial expenses required to strengthen and expand the electrical grid to handle increased energy demand.\n- Publicly accessible chargers: Charging stations available for use by the general public rather than being restricted to private owners or specific fleets.\n- Charging power: The total electrical capacity required to charge a fleet of vehicles, typically measured in gigawatts.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_833739c3_e1",
+      "claim": "The year 2025 added around 2.5 million new fully electric vehicles to European roads, with over 18% of all cars sold being electric.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_833739c3_e3",
+      "claim": "Europe reached 202,709 publicly accessible DC chargers by mid-2025.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_833739c3_e8",
+      "claim": "Europe is targeting roughly 3 to 3.5 million public chargers by 2030.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_833739c3_e9",
+      "claim": "Germany's 'Charging Infrastructure Masterplan II' earmarks €6.3 billion in investment to reach 1 million publicly accessible chargers by 2030.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_833739c3_e22",
+      "claim": "The EU estimates that V2G rollout could offset about 25% of the €584B in grid upgrade needs.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_38a33f7e_e13",
+      "claim": "The EU's Alternative Fuels Infrastructure Regulation (AFIR) requires all new public charging stations in Europe to be digitally connected and equipped with smart charging capabilities.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_833739c3_e27",
+      "claim": "AFIF's most recent funding round sends out €600M across 70 charging projects.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_833739c3_e31",
+      "claim": "The EU truck fleet will require 22 to 28 GW of charging power by 2030.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_833739c3_e21",
+      "claim": "Mercedes-Benz and Renault are partnering with The Mobility House to offer V2G services in Europe, starting with the electric CLA.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_38a33f7e_e8",
+      "claim": "Vehicle-to-Grid (V2G) technology enabled by ISO 15118 allows electric vehicles to feed energy back to the grid or home, achieving peak shaving and renewable energy balancing.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_833739c3_e32",
+      "claim": "BYD aims to install 200-300 ultra-fast chargers in Europe by mid-2026.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_833739c3_e26",
+      "claim": "Electra has around 500 DC fast charging stations live and targets 2,200 by 2030.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_f1a534c4_e3",
+      "claim": "After 2026, all newly installed or refurbished public DC chargers must comply with EN ISO 15118-2:2016.",
+      "source": "bessun.com",
+      "source_url": "https://bessun.com/iso-15118-standards-a-mandatory-requirement-for-ev-chargers-entering-the-eu-marketiso-15118-and-the-future-of-ev-charger-compliance",
+      "date": "",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_38a33f7e_e9",
+      "claim": "The Open Charge Point Protocol (OCPP) is an application protocol that enables communication between charging stations and central management systems as an international, open-source, vendor-neutral standard.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_38a33f7e_e11",
+      "claim": "OCPI manages communication between charge point operators and e-mobility service providers, enabling roaming automation for electric vehicle drivers.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_2808fae9_e1",
+      "claim": "Europe’s EV charging network expanded exponentially between 2020 and 2024, even as sales of major European countries decreased from 2023 to 2024 as the impact of government policies and incentive programs demonstrating a strategic commitment to electric transportation.",
+      "source": "mdpi.com",
+      "source_url": "https://www.mdpi.com/2313-0105/11/6/229",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_2808fae9_e2",
+      "claim": "The EV-to-charging-point (EV/CP) ratio provides a more precise assessment, with lower values indicating improved accessibility and less network strain.",
+      "source": "mdpi.com",
+      "source_url": "https://www.mdpi.com/2313-0105/11/6/229",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_3eb45ef9_e5",
+      "claim": "The Netherlands enacted subsidies of €4,000 for private purchase of BEVs up to a price of ~€45,000.",
+      "source": "acea.auto",
+      "source_url": "https://www.acea.auto/files/Research-Whitepaper-A-European-EV-Charging-Infrastructure-Masterplan.pdf",
+      "date": "",
+      "confidence": 0.65,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_3eb45ef9_e8",
+      "claim": "Germany requires €2,800 per EV to be invested in EVCI between 2021 and 2030.",
+      "source": "acea.auto",
+      "source_url": "https://www.acea.auto/files/Research-Whitepaper-A-European-EV-Charging-Infrastructure-Masterplan.pdf",
+      "date": "",
+      "confidence": 0.65,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_0227b017_e2",
+      "claim": "CE certification is a legal requirement for EV charging stations in Europe.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/eu-ev-charging-station-compliance-ce-t%C3%BCv-standards-a-sxmcc",
+      "date": "2026-04-17",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_0227b017_e3",
+      "claim": "The Low Voltage Directive 2014/35/EU ensures EV charging stations are safe for use with Europe's low‑voltage grid.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/eu-ev-charging-station-compliance-ce-t%C3%BCv-standards-a-sxmcc",
+      "date": "2026-04-17",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_f1a534c4_e1",
+      "claim": "Mode 2 AC charging points must comply with EN IEC 61851-1:2019.",
+      "source": "bessun.com",
+      "source_url": "https://bessun.com/iso-15118-standards-a-mandatory-requirement-for-ev-chargers-entering-the-eu-marketiso-15118-and-the-future-of-ev-charger-compliance",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_f1a534c4_e2",
+      "claim": "Mode 3 AC chargers and Mode 4 DC chargers must comply with EN ISO 15118-20:2022.",
+      "source": "bessun.com",
+      "source_url": "https://bessun.com/iso-15118-standards-a-mandatory-requirement-for-ev-chargers-entering-the-eu-marketiso-15118-and-the-future-of-ev-charger-compliance",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_f1a534c4_e5",
+      "claim": "All publicly accessible charging stations that are newly installed or refurbished—both AC and DC—must comply at least with EN ISO 15118-2:2016.",
+      "source": "bessun.com",
+      "source_url": "https://bessun.com/iso-15118-standards-a-mandatory-requirement-for-ev-chargers-entering-the-eu-marketiso-15118-and-the-future-of-ev-charger-compliance",
+      "date": "",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_38a33f7e_e1",
+      "claim": "IEC 61851-1 serves as the foundational safety and control standard for electric vehicle charging systems.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_833739c3_e14",
+      "claim": "Tesla’s Oasis Supercharger in California has 168 Superchargers and is mostly running fully off-grid thanks to an 11 MW solar array.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_3eb45ef9_e2",
+      "claim": "France increased its environmental bonus to €7,000 until 2025 for BEVs with a price of <€45,000.",
+      "source": "acea.auto",
+      "source_url": "https://www.acea.auto/files/Research-Whitepaper-A-European-EV-Charging-Infrastructure-Masterplan.pdf",
+      "date": "",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_38a33f7e_e2",
+      "claim": "EN 61851-1 specifies general requirements for members of the EV conductive charging system and ensures electrical, mechanical, and thermal safety for EV charger installations.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_38a33f7e_e3",
+      "claim": "IEC 62196 defines the mechanical design of charging connectors and outlets, including pin configurations and electrical interfaces for EV charging equipment.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_38a33f7e_e4",
+      "claim": "The Type 2 connector has become the mainstream standard for AC charging stations in Europe.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_38a33f7e_e5",
+      "claim": "Combined Charging System (CCS2) is the European standard for DC fast charging and can deliver up to 350 kilowatts of power.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_38a33f7e_e6",
+      "claim": "ISO 15118 is the official language for the future of EV charging technology, unifying digital communication for AC and DC scenarios and adding security, smart charging, and V2G capabilities.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_38a33f7e_e7",
+      "claim": "Plug & Charge capability for EV charging stations automatically authenticates, authorizes billing, and initiates charging after plugging in, creating a 'plug and forget' experience.",
+      "source": "feyree.com",
+      "source_url": "https://www.feyree.com/blogs/news/european-ev-charging-standards-guide",
+      "date": "2026-01-26",
+      "confidence": 0.78,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": null,
+  "warnings": [
+    "PDF generation did not return a file path. The report data is available as JSON."
+  ]
+}

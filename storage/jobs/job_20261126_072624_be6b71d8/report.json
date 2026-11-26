@@ -1,0 +1,437 @@
+{
+  "job_id": "job_20261126_072624_be6b71d8",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "Europe reached over 1 million public charging points in 2025, including about 202,709 DC fast chargers, but the charger‑to‑vehicle ratio slipped to 1 charger per 13 electric cars, a decline of more than 10 % since 2023 [E1][E2][E3]. More than 70 % of the EU population lives within 1 km of a charger, yet only 15 % of urban public chargers are rated above 22 kW, limiting high‑power capacity in cities [E4][E5]. Expansion is supported by Germany’s €6.3 billion masterplan targeting 1 million publicly accessible chargers by 2030 and IONITY’s €600 million financing to double its network of over 5,000 points (verify the current status) [E6][E7]. However, the need for 60,000–80,000 public chargers for heavy‑duty trucks and the fact that roughly 50 % of EV owners lack home charging underscore demand pressure and infrastructure risk [E8][E9].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "By mid‑2025 Europe had quietly crossed the 1 million public charging point threshold, with 202,709 DC fast chargers deployed, while the EV fleet expanded by roughly 2.5 million vehicles in 2025, pushing the charger‑to‑vehicle ratio to 1:13, a drop of over 10 % since 2023 [E1][E2][E10][E3]. The sector is bolstered by Germany’s €6.3 billion masterplan for 1 million chargers by 2030 and IONITY’s €600 million financing to double its >5,000‑point network, while the EU truck fleet will require 22–28 GW of power and 60,000–80,000 public chargers by 2030 (verify the current status) [E4][E5][E6][E7][E8].",
+      "citations": [
+        "E1",
+        "E2",
+        "E10",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "Preliminary competitor leads (single-source; not independently corroborated): Olink is a trusted EV charger manufacturer based in China [E11]. Beijing aims to build 1 000 ultra-fast charging stations by the end of 2025, and Chongqing to deploy 4 000 additional ultra-fast chargers by the end of 2025 (verify the current status) [E12]. BYD plans to deploy 4 000 megawatt chargers supported by battery storage in China [E13]. VW Group launched the Elli Charger 2 in 2024, which is capable of cutting charging costs up to 40% using solar energy and off-peak pricing with dynamic load management [E14]. Ireland offers an apartment charging grant that covers 60–90% of costs (verify the current status) [E15]. Mobilize partnered with Zeplug in France to provide free infrastructure installation in residential buildings, offering individual resident subscriptions at one‑third the cost of public charging [E16]. Germany’s \"Charging Infrastructure Masterplan II\" earmarks €6.3 billion to deploy chargers, aiming to reach 1 million publicly accessible chargers by 2030 (verify the current status) [E6]. The ICCT has mapped the spatial and temporal distribution of projected charging demand in Europe to provide energy regulators, grid system operators, and charge point operators with evidence they can use to plan, invest, and regulate in a way that supports grid reliability while enabling transport electrification [E17]. Verify these organizations across independent sources before making competitive comparisons.",
+      "citations": [
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E6",
+        "E17"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Germany’s \"Charging Infrastructure Masterplan II\" earmarks €6.3 billion to deploy chargers, aiming for 1 million publicly accessible points by 2030, which could catalyse broader network expansion (verify the current status) [E6].\n• IONITY has secured up to €600 million in financing to double its network of over 5,000 charging points, accelerating the rollout of ultra‑fast chargers across Europe [E7].\n• The EU truck fleet will need 22–28 GW of charging power by 2030, requiring 60,000–80,000 public chargers, creating a sizable market for heavy‑duty charging infrastructure [E8].\nRisks:\n• The charger‑to‑vehicle ratio has worsened to 1 charger per 13 electric cars, a decline of more than 10 % since 2023, potentially leading to congestion at public stations [E3].\n• Only 15 % of urban public chargers exceed 22 kW, limiting the ability to support fast‑charging demand in densely populated areas [E5].\n• Approximately 50 % of EV owners lack homes that can easily accommodate charging points, increasing reliance on a public network that may already be strained [E9].",
+      "citations": [
+        "E6",
+        "E7",
+        "E8",
+        "E3",
+        "E5",
+        "E9"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Accelerate deployment of high‑power urban chargers (>22 kW) to close the 15 % shortfall and support fast‑charging demand in dense areas, leveraging funding such as Germany’s €6.3 billion masterplan (verify the current status) [E5][E6].\n• Prioritize investment in heavy‑duty truck charging infrastructure to meet the projected requirement of 60,000–80,000 public chargers and 22–28 GW of power for the EU truck fleet by 2030, addressing a clear market opportunity [E8].",
+      "citations": [
+        "E5",
+        "E6",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• About two-thirds of the growth in public chargers since 2020 has occurred in China, which now has about 65% of the charging and 60% of the electric light-duty vehicle stock globally [E18] (a worldwide figure, not specific to the research region).\n• In 2024, the global stock of fast chargers reached 2 million [E19] (a worldwide figure, not specific to the research region).\n• The Ev Charging Infrastructure Market was valued at USD 39.9 Billion in 2025 [E20] (from a page written by a user).\n• The Ev Charging Infrastructure Market is projected to reach USD 691.02 Billion by 2035 [E21] (from a page written by a user).\n• The EU’s AFIR (Alternative Fuels Infrastructure Regulation) mandates fast-charger density along TEN-T corridors, reinforcing this shift [E22] (from a page written by a user).\n• Europe is leading global pilots in bidirectional charging and V2G technology, where EVs become flexible storage for the grid [E23] (from a page written by a user).\n• Norway leads globally with 94% BEV share in October 2024 new-car registrations [E24] (a worldwide figure, not specific to the research region).\n• Olink holds over 50 globally certified charging technology patents [E25] (a worldwide figure, not specific to the research region).",
+      "citations": [
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 130 accepted, 68 need review (the 8 most relevant are listed in the review section) and 25 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nAbout 2% of the accepted facts come from market-research seller pages. These often repeat one another's figures, so two of them agreeing is weaker proof than it looks.\nMarket-size estimates from accepted evidence are cited with their sources and shown side by side rather than averaged.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- charger‑to‑vehicle ratio: The number of charging points available per electric car in a region.\n- kW: Kilowatt, a unit measuring electrical power, used to describe charger output.\n- GW: Gigawatt, a unit of power equal to one billion watts, used for large‑scale charging capacity.\n- IONITY: A European network operator that builds and runs high‑speed charging stations.\n- EU: European Union, the political and economic union of European member states.\n- EV: Electric vehicle, a car powered by electric motors and batteries.\n- Charging Infrastructure Masterplan II: Germany’s government plan to invest billions in public charging stations.\n- heavy‑duty truck: Large commercial vehicles that require more power and charging time than passenger cars.\n- dynamic load management: Techniques that adjust charging rates to balance grid demand and reduce costs.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_833739c3_e4",
+      "claim": "Europe quietly crossed 1 million public charging points.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_833739c3_e5",
+      "claim": "Fast-charger capacity reached 202,709 publicly accessible DC chargers by mid-2025.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_ba0aee36_e19",
+      "claim": "The European Union has 1 charger for every 13 electric cars, a decrease of more than 10% compared to 2023.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_ba0aee36_e52",
+      "claim": "Over 70% of the population in the European Union lives within 1 kilometre of a charging point",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_ba0aee36_e54",
+      "claim": "Only 15% of the urban public chargers in Europe are rated over 22 kW",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_833739c3_e11",
+      "claim": "Germany’s \"Charging Infrastructure Masterplan II\" earmarks €6.3 billion to deploy chargers, aiming to reach 1 million publicly accessible chargers by 2030.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_833739c3_e20",
+      "claim": "IONITY secured financing of up to €600 million, including a €450 million green loan and an option for an additional €150 million, to double its network of over 5,000 charging points.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_833739c3_e26",
+      "claim": "The EU truck fleet will require 22 to 28 GW of charging power by 2030, split across about 150k‑175k private chargers and 60k‑80k public chargers",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_a8a3eaaa_e10",
+      "claim": "ACEA estimates that approximately 50% of EV owners do not live in homes that can easily be equipped with charging points",
+      "source": "marqstats.com",
+      "source_url": "https://marqstats.com/reports/europe-residential-ev-charger",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_833739c3_e1",
+      "claim": "The year 2025 alone added around 2.5 million new fully electric vehicles to European roads.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_a85ca8bb_e17",
+      "claim": "Olink is a trusted EV charger manufacturer based in China.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.762,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_ba0aee36_e38",
+      "claim": "Beijing aims to build 1 000 ultra-fast charging stations by the end of 2025, and Chongqing to deploy 4 000 additional ultra-fast chargers by the end of 2025.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_ba0aee36_e49",
+      "claim": "BYD plans to deploy 4 000 megawatt chargers supported by battery storage in China",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "date": "2026-11-13",
+      "confidence": 0.863,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_a8a3eaaa_e18",
+      "claim": "VW Group launched the Elli Charger 2 in 2024, which is capable of cutting charging costs up to 40% using solar energy and off-peak pricing with dynamic load management",
+      "source": "marqstats.com",
+      "source_url": "https://marqstats.com/reports/europe-residential-ev-charger",
+      "date": "2026-04-09",
+      "confidence": 0.74,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_a8a3eaaa_e52",
+      "claim": "Ireland offers an apartment charging grant that covers 60–90% of costs.",
+      "source": "marqstats.com",
+      "source_url": "https://marqstats.com/reports/europe-residential-ev-charger",
+      "date": "2026-04-09",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_a8a3eaaa_e53",
+      "claim": "Mobilize partnered with Zeplug in France to provide free infrastructure installation in residential buildings, offering individual resident subscriptions at one‑third the cost of public charging.",
+      "source": "marqstats.com",
+      "source_url": "https://marqstats.com/reports/europe-residential-ev-charger",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_5b5d3e8f_e1",
+      "claim": "The ICCT has mapped the spatial and temporal distribution of projected charging demand in Europe to provide energy regulators, grid system operators, and charge point operators with evidence they can use to plan, invest, and regulate in a way that supports grid reliability while enabling transport electrification.",
+      "source": "theicct.org",
+      "source_url": "https://theicct.org/ev-charging-demand-europe",
+      "date": "2026-11-12",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_ba0aee36_e1",
+      "claim": "About two-thirds of the growth in public chargers since 2020 has occurred in China, which now has about 65% of the charging and 60% of the electric light-duty vehicle stock globally.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "date": "2026-11-13",
+      "confidence": 0.843,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_ba0aee36_e20",
+      "claim": "In 2024, the global stock of fast chargers reached 2 million.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "date": "2026-11-13",
+      "confidence": 0.802,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_4d5db768_e1",
+      "claim": "The Ev Charging Infrastructure Market was valued at USD 39.9 Billion in 2025.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/europe-ev-charging-infrastructure-market-3talf",
+      "date": "2026-09-21",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_4d5db768_e2",
+      "claim": "The Ev Charging Infrastructure Market is projected to reach USD 691.02 Billion by 2035.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/europe-ev-charging-infrastructure-market-3talf",
+      "date": "2026-09-21",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_094b0227_e1",
+      "claim": "The EU’s AFIR (Alternative Fuels Infrastructure Regulation) mandates fast-charger density along TEN-T corridors, reinforcing this shift.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/upcoming-trends-challenges-european-ev-charging-2025-nancy-7yrge",
+      "date": "2025-07-07",
+      "confidence": 0.702,
+      "status": "needs_review"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_094b0227_e2",
+      "claim": "Europe is leading global pilots in bidirectional charging and V2G technology, where EVs become flexible storage for the grid.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/upcoming-trends-challenges-european-ev-charging-2025-nancy-7yrge",
+      "date": "2025-07-07",
+      "confidence": 0.702,
+      "status": "needs_review"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_a8a3eaaa_e20",
+      "claim": "Norway leads globally with 94% BEV share in October 2024 new-car registrations.",
+      "source": "marqstats.com",
+      "source_url": "https://marqstats.com/reports/europe-residential-ev-charger",
+      "date": "2026-04-09",
+      "confidence": 0.69,
+      "status": "needs_review"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_a85ca8bb_e23",
+      "claim": "Olink holds over 50 globally certified charging technology patents.",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_ba0aee36_e24",
+      "claim": "Public charging capacity per electric LDV in China is over 3 kW.",
+      "source": "iea.org",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "date": "2026-11-13",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_a8a3eaaa_e3",
+      "claim": "The Europe residential EV charger market is expanding at a CAGR of 26.30% during the forecast period",
+      "source": "marqstats.com",
+      "source_url": "https://marqstats.com/reports/europe-residential-ev-charger",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_685fcf4b_e1",
+      "claim": "All publicly accessible charging points must meet the requirements of the EN ISO 15118-1 to -5 series of standards from January 8, 2026.",
+      "source": "vde.com",
+      "source_url": "https://www.vde.com/tic-en/news/2025/04-new-eu-requirements-for-charging-stations",
+      "date": "2025-07-17",
+      "confidence": 0.766,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_5b5d3e8f_e2",
+      "claim": "The ICCT is involved in a joint research project with Fraunhofer ISI that provides a detailed picture of where and when charging demand for battery electric trucks is likely to arise across Europe.",
+      "source": "theicct.org",
+      "source_url": "https://theicct.org/ev-charging-demand-europe",
+      "date": "2026-11-12",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_833739c3_e6",
+      "claim": "Denmark's DC charger deployments increased by 79% year-over-year.",
+      "source": "eleport.com",
+      "source_url": "https://eleport.com/ev-charging-trends-2025",
+      "date": "2026-01-02",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_f26c89f0_e1",
+      "claim": "The report was published in November 2026.",
+      "source": "gminsights.com",
+      "source_url": "https://www.gminsights.com/industry-analysis/europe-electric-vehicle-charging-station-market",
+      "date": "2026-11-01",
+      "confidence": 0.718,
+      "status": "accepted"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_a85ca8bb_e2",
+      "claim": "The European EV charging infrastructure market is expected to reach USD 20.6 billion by 2030, growing at a CAGR of 29.49%",
+      "source": "olinkevse.com",
+      "source_url": "https://olinkevse.com/top-10-ev-charger-manufacturers-in-europe",
+      "date": "2025-06-14",
+      "confidence": 0.762,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_2d1a2c04_e2",
+      "claim": "The total number of dedicated charging points in Europe is forecasted to grow at a CAGR of 28% from 7.8 million in 2023 to 26.3 million by the end of 2028.",
+      "source": "finance.yahoo.com",
+      "source_url": "https://finance.yahoo.com/news/europe-north-america-ev-charging-144700379.html",
+      "date": "2024-07-19",
+      "confidence": 0.726,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_072624_be6b71d8.pdf",
+  "warnings": []
+}

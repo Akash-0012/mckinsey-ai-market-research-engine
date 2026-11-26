@@ -1,0 +1,3301 @@
+[
+  {
+    "claim": "Europe surpassed one million public charging points in 2024",
+    "entity": "Europe",
+    "topic": "infrastructure",
+    "excerpt": "According to the Global EV Outlook 2025, Europe surpassed one million public charging points in 2024, making it one of the world's most developed charging markets.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AFIR introduces legally binding deployment targets requiring fast-charging stations every 60 kilometres along the TEN-T core transport network",
+    "entity": "AFIR",
+    "topic": "policy",
+    "excerpt": "Unlike previous policy frameworks, AFIR introduces legally binding deployment targets across all EU Member States. The regulation requires fast-charging stations for passenger vehicles to be installed every 60 kilometres along the TEN-T core transport network, while dedicated charging infrastructure for heavy-duty vehicles must also be expanded significantly.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union will require approximately 8.8 million public charging points by 2030",
+    "entity": "European Union",
+    "topic": "market size",
+    "excerpt": "According to the ACEA charging infrastructure outlook, the European Union will require approximately 8.8 million public charging points by 2030 to support electrification targets.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe would need to install roughly 1.2 million chargers every year for the remainder of the decade",
+    "entity": "Europe",
+    "topic": "growth",
+    "excerpt": "To achieve this goal, Europe would need to install roughly 1.2 million chargers every year for the remainder of the decade—more than eight times the current annual deployment rate.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "High-power charging infrastructure continues to represent one of the fastest-growing segments of the European charging market",
+    "entity": "EAFO",
+    "topic": "growth",
+    "excerpt": "According to data published by the European Alternative Fuels Observatory (EAFO), high-power charging infrastructure continues to represent one of the fastest-growing segments of the European charging market.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Plug & Charge technology adoption is increasing in Europe",
+    "entity": "Plug & Charge",
+    "topic": "technology",
+    "excerpt": "Europe is also witnessing increased adoption of ISO 15118-based Plug & Charge technology.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AFIR encourages greater interoperability, leading to Plug & Charge becoming a standard feature across public charging networks during the second half of the decade",
+    "entity": "AFIR",
+    "topic": "policy",
+    "excerpt": "As more vehicle manufacturers support ISO 15118 functionality and AFIR encourages greater interoperability, Plug & Charge is expected to become a standard feature across public charging networks during the second half of the decade.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe's charging infrastructure market is entering a more sophisticated stage of development",
+    "entity": "Europe",
+    "topic": "infrastructure",
+    "excerpt": "Europe's charging infrastructure market is entering a more sophisticated stage of development.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe surpassed one million public charging points in 2024.",
+    "entity": "Europe",
+    "topic": "infrastructure",
+    "excerpt": "According to the Global EV Outlook 2025, Europe surpassed one million public charging points in 2024, making it one of the world's most developed charging markets.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Duplicate of s_f5a76404_e1",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_f5a76404_e1",
+    "conflict_with": []
+  },
+  {
+    "claim": "AFIR requires fast-charging stations for passenger vehicles to be installed every 60 kilometres along the TEN-T core transport network.",
+    "entity": "AFIR",
+    "topic": "policy",
+    "excerpt": "Unlike previous policy frameworks, AFIR introduces legally binding deployment targets across all EU Member States. The regulation requires fast-charging stations for passenger vehicles to be installed every 60 kilometres along the TEN-T core transport network, while dedicated charging infrastructure for heavy-duty vehicles must also be expanded significantly.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_f5a76404_e2",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_f5a76404_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union will require approximately 8.8 million public charging points by 2030 to support electrification targets.",
+    "entity": "European Union",
+    "topic": "market size",
+    "excerpt": "According to the ACEA charging infrastructure outlook, the European Union will require approximately 8.8 million public charging points by 2030 to support electrification targets.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2030,
+    "status": "rejected",
+    "reason": "Duplicate of s_f5a76404_e3",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_f5a76404_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe would need to install roughly 1.2 million chargers every year for the remainder of the decade.",
+    "entity": "Europe",
+    "topic": "growth",
+    "excerpt": "To achieve this goal, Europe would need to install roughly 1.2 million chargers every year for the remainder of the decade—more than eight times the current annual deployment rate.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_f5a76404_e4",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_f5a76404_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "New investments are increasingly focused on 150 kW DC fast charging, 350 kW ultra-fast charging, and Megawatt Charging Systems (MCS) for electric trucks.",
+    "entity": "New investments",
+    "topic": "technology",
+    "excerpt": "New investments are increasingly focused on:\n- 150 kW DC fast charging\n- 350 kW ultra-fast charging\n- Megawatt Charging Systems (MCS) for electric trucks",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "High-power charging infrastructure continues to represent one of the fastest-growing segments of the European charging market according to data published by the European Alternative Fuels Observatory (EAFO).",
+    "entity": "European Alternative Fuels Observatory (EAFO)",
+    "topic": "growth",
+    "excerpt": "According to data published by the European Alternative Fuels Observatory (EAFO), high-power charging infrastructure continues to represent one of the fastest-growing segments of the European charging market.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Organizations such as Hubject continue to promote interoperability standards that simplify the charging experience for drivers while improving network efficiency.",
+    "entity": "Hubject",
+    "topic": "other",
+    "excerpt": "- Europe is also witnessing increased adoption of ISO 15118-based Plug & Charge technology.\n- Organizations such as Hubject and CharIN continue to promote interoperability standards that simplify the charging experience for drivers while improving network efficiency.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Organizations such as CharIN continue to promote interoperability standards that simplify the charging experience for drivers while improving network efficiency.",
+    "entity": "CharIN",
+    "topic": "other",
+    "excerpt": "- Europe is also witnessing increased adoption of ISO 15118-based Plug & Charge technology.\n- Organizations such as Hubject and CharIN continue to promote interoperability standards that simplify the charging experience for drivers while improving network efficiency.",
+    "source_id": "s_f5a76404",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f5a76404_e16",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_f5a76404_e15",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_f5a76404_e15",
+    "conflict_with": []
+  },
+  {
+    "claim": "The vast majority of EV public charging infrastructure will consist of AC 4-22 kW charging points, mainly due to the nonpublic chargers segment",
+    "entity": "AC 4-22 kW charging points",
+    "topic": "market share",
+    "excerpt": "The vast majority of EV public charging infrastructure will consist of AC 4-22 kW charging points, mainly due to the nonpublic chargers segment",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "An estimated 40k fast charging points are required in public (incl. highways) for trucks and buses",
+    "entity": "fast charging points",
+    "topic": "market size",
+    "excerpt": "An estimated 40k fast charging points are required in public (incl. highways) for trucks and buses",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "An estimated 40k fast charging points are required along highways for trucks and buses",
+    "entity": "fast charging points",
+    "topic": "market size",
+    "excerpt": "An estimated 40k fast charging points are required along highways for trucks and buses",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_3eb45ef9_e2",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_3eb45ef9_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "~12,000-40,000 fast public charging points for trucks and buses in 2030",
+    "entity": "fast public charging points",
+    "topic": "market size",
+    "excerpt": "~12,000-40,000 fast public charging points for trucks and buses in 2030",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "~10,000 public overnight chargers for trucks",
+    "entity": "public overnight chargers for trucks",
+    "topic": "market size",
+    "excerpt": "~10,000 public overnight chargers for trucks",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "80%+ of chargers to be in fleet depots for trucks and buses 2025",
+    "entity": "chargers",
+    "topic": "infrastructure",
+    "excerpt": "80%+ of chargers to be in fleet depots for trucks and buses 2025",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Consolidation is happening in pockets, including Norway, but not yet at a European level.",
+    "entity": "Norway",
+    "topic": "market share",
+    "excerpt": "Consolidation is happening in pockets, including Norway, but not yet at a European level.",
+    "source_id": "s_e6e891a2",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e6e891a2_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.713,
+    "scores": {
+      "credibility": 0.75,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "European charging demand is projected to hit roughly 200 TWh by 2035.",
+    "entity": "European charging demand",
+    "topic": "market size",
+    "excerpt": "European charging demand is projected to hit roughly 200 TWh by 2035, driven by a steep rise in the number of BEVs on the road.",
+    "source_id": "s_e6e891a2",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e6e891a2_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2035,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.743,
+    "scores": {
+      "credibility": 0.75,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "By 2035, Europe is expected to have 50–60 million private charge points and 3–4 million public charge points.",
+    "entity": "Europe",
+    "topic": "market size",
+    "excerpt": "By 2035, Europe is expected to have:\n\n 50–60 million private charge points\n\n 3–4 million public charge points",
+    "source_id": "s_e6e891a2",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e6e891a2_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2035,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.743,
+    "scores": {
+      "credibility": 0.75,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Public charging will account for a larger slice of total energy consumption — moving from around 30% in 2021 to 40–45% by 2035.",
+    "entity": "Public charging",
+    "topic": "market size",
+    "excerpt": "Public charging will account for a larger slice of total energy consumption — moving from around 30% in 2021 to 40–45% by 2035.",
+    "source_id": "s_e6e891a2",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e6e891a2_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2035,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.743,
+    "scores": {
+      "credibility": 0.75,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Utilisation profiles vary considerably across Europe, with some markets lacking sufficient chargers while others have too much capacity in low-demand locations.",
+    "entity": "Europe",
+    "topic": "infrastructure",
+    "excerpt": "Across Europe, utilisation profiles vary considerably. Some markets lack sufficient chargers, while others have too much capacity in low-demand locations given the current EV driver demand.",
+    "source_id": "s_e6e891a2",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_e6e891a2_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.743,
+    "scores": {
+      "credibility": 0.75,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "E.ON Drive Infrastructure (EDRI) is a leading pan-European charge point operator (CPO).",
+    "entity": "E.ON Drive Infrastructure",
+    "topic": "infrastructure",
+    "excerpt": "E.ON Drive Infrastructure (EDRI) is a leading pan-European charge point operator (CPO).",
+    "source_id": "s_ee3faa08",
+    "date": "2026-10-08",
+    "excerpt_found": true,
+    "evidence_id": "s_ee3faa08_e1",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "As of 2026, we operate more than 10,000 public EV charging points across 11 European countries.",
+    "entity": "E.ON Drive Infrastructure",
+    "topic": "infrastructure",
+    "excerpt": "As of 2026, we operate more than 10,000 public EV charging points across 11 European countries.",
+    "source_id": "s_ee3faa08",
+    "date": "2026-10-08",
+    "excerpt_found": true,
+    "evidence_id": "s_ee3faa08_e2",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "E.ON Drive Infrastructure is taking over BP's former fast-charging network and will partner with Essent to operate it. This expands Essent's energy services to include fast charging. The deal covers a total of 79 fast-charging sites with 370 charge points, instantly making Essent one of the largest providers of public fast charging in the Netherlands.",
+    "entity": "E.ON Drive Infrastructure",
+    "topic": "infrastructure",
+    "excerpt": "E.ON Drive Infrastructure is taking over BP's former fast-charging network and will partner with Essent to operate it. This expands Essent's energy services to include fast charging. The deal covers a total of 79 fast-charging sites with 370 charge points, instantly making Essent one of the largest providers of public fast charging in the Netherlands.",
+    "source_id": "s_ee3faa08",
+    "date": "2026-10-08",
+    "excerpt_found": true,
+    "evidence_id": "s_ee3faa08_e3",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The deal covers a total of 79 fast-charging sites with 370 charge points, instantly making Essent one of the largest providers of public fast charging in the Netherlands.",
+    "entity": "Essent",
+    "topic": "market share",
+    "excerpt": "The deal covers a total of 79 fast-charging sites with 370 charge points, instantly making Essent one of the largest providers of public fast charging in the Netherlands.",
+    "source_id": "s_ee3faa08",
+    "date": "2026-10-08",
+    "excerpt_found": true,
+    "evidence_id": "s_ee3faa08_e4",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_ee3faa08_e3",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_ee3faa08_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "SAS and E.ON Drive Infrastructure today announce a new partnership enabling EuroBonus members in Sweden and Denmark to earn points every time they charge their electric vehicle at E.ON Drive's public charging network.",
+    "entity": "SAS",
+    "topic": "other",
+    "excerpt": "SAS and E.ON Drive Infrastructure today announce a new partnership enabling EuroBonus members in Sweden and Denmark to earn points every time they charge their electric vehicle at E.ON Drive's public charging network.",
+    "source_id": "s_ee3faa08",
+    "date": "2026-10-08",
+    "excerpt_found": true,
+    "evidence_id": "s_ee3faa08_e5",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "E.ON, in partnership with Voltix and GreenWay, has been selected for a substantial EU funding for the HDV-E project.",
+    "entity": "E.ON",
+    "topic": "policy",
+    "excerpt": "E.ON, in partnership with Voltix and GreenWay, has been selected for a substantial EU funding for the HDV-E project.",
+    "source_id": "s_ee3faa08",
+    "date": "2026-10-08",
+    "excerpt_found": true,
+    "evidence_id": "s_ee3faa08_e6",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A consortium led by E.ON receives €45 million in EU funding to expand charging infrastructure for electric cars and commercial vehicles in Europe.",
+    "entity": "E.ON",
+    "topic": "policy",
+    "excerpt": "A consortium led by E.ON receives €45 million in EU funding to expand charging infrastructure for electric cars and commercial vehicles in Europe.",
+    "source_id": "s_ee3faa08",
+    "date": "2026-10-08",
+    "excerpt_found": true,
+    "evidence_id": "s_ee3faa08_e7",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "There are over 1 million public charging points operational across Europe in 2026.",
+    "entity": "Europe",
+    "topic": "infrastructure",
+    "excerpt": "As the electric vehicle (EV) market in Europe continues to accelerate in 2026, driven by stringent emissions regulations, government incentives, and growing consumer demand, the EV charging infrastructure has become a critical pillar of the transition to sustainable mobility. With over 1 million public charging points operational across the continent and a projected market growth of 29% CAGR through 2030, leading companies are innovating to deliver fast, reliable, and accessible charging solutions.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European EV charging market is projected to grow at a CAGR of 29% through 2030.",
+    "entity": "Europe",
+    "topic": "growth",
+    "excerpt": "As the electric vehicle (EV) market in Europe continues to accelerate in 2026, driven by stringent emissions regulations, government incentives, and growing consumer demand, the EV charging infrastructure has become a critical pillar of the transition to sustainable mobility. With over 1 million public charging points operational across the continent and a projected market growth of 29% CAGR through 2030, leading companies are innovating to deliver fast, reliable, and accessible charging solutions.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union has a climate plan called “Fit for 55”.",
+    "entity": "European Union",
+    "topic": "policy",
+    "excerpt": "Against the backdrop of the European Union’s “Fit for 55” climate plan and the 2035 ban on new internal combustion engine vehicles, Europe has emerged as one of the most dynamic and regulated EV charging markets worldwide.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "There is a 2035 ban on new internal combustion engine vehicles in Europe.",
+    "entity": "Europe",
+    "topic": "policy",
+    "excerpt": "Against the backdrop of the European Union’s “Fit for 55” climate plan and the 2035 ban on new internal combustion engine vehicles, Europe has emerged as one of the most dynamic and regulated EV charging markets worldwide.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2035,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Anari Energy has deployed its EV charging products in Georgia, Italy, the United Kingdom, Serbia, Romania, Azerbaijan, Armenia, Cyprus, and Turkey.",
+    "entity": "Anari Energy",
+    "topic": "other",
+    "excerpt": "As a leading Chinese EV charging station manufacturer, Anari Energy has completed the deployment of its products in countries including Georgia, Italy, the United Kingdom, Serbia, Romania, Azerbaijan, Armenia, Cyprus, and Turkey in the European market, and all the deployed units are operating normally.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt lists the countries as part of deployment 'in the European market,' whereas the claim lists them without this geographic restriction.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY is a joint venture established by the BMW Group, Ford Motor Company, Hyundai Motor Group, Mercedes-Benz Group, and Volkswagen Group.",
+    "entity": "IONITY",
+    "topic": "other",
+    "excerpt": "IONITY is a premier pan-European high-power charging (HPC) joint venture established by the BMW Group, Ford Motor Company, Hyundai Motor Group, Mercedes-Benz Group, and Volkswagen Group (including Audi and Porsche).",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY is headquartered in Munich, Germany.",
+    "entity": "IONITY",
+    "topic": "other",
+    "excerpt": "Headquartered in Munich, the network is strategically engineered to eliminate range anxiety by deploying standardized, ultra-fast charging stations at approximately 120km intervals across 24+ European countries.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY deploys charging stations at approximately 120km intervals across 24 or more European countries.",
+    "entity": "IONITY",
+    "topic": "infrastructure",
+    "excerpt": "Headquartered in Munich, the network is strategically engineered to eliminate range anxiety by deploying standardized, ultra-fast charging stations at approximately 120km intervals across 24+ European countries.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY utilizes 350 kW CCS technology and the ISO 15118 “Plug & Charge” standard as of 2026.",
+    "entity": "IONITY",
+    "topic": "technology",
+    "excerpt": "As of 2026, IONITY sets the industrial benchmark for long-distance e-mobility, utilizing 350 kW CCS technology and the ISO 15118 “Plug & Charge” standard to deliver seamless, carbon-neutral travel powered by 100% certified renewable energy.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY services are powered by 100% certified renewable energy as of 2026.",
+    "entity": "IONITY",
+    "topic": "technology",
+    "excerpt": "As of 2026, IONITY sets the industrial benchmark for long-distance e-mobility, utilizing 350 kW CCS technology and the ISO 15118 “Plug & Charge” standard to deliver seamless, carbon-neutral travel powered by 100% certified renewable energy.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY received additional investment from BlackRock Alternatives.",
+    "entity": "IONITY",
+    "topic": "other",
+    "excerpt": "Supported by additional investment from BlackRock Alternatives, the company is rapidly expanding its “IONITY 2.0” strategy to include high-capacity charging hubs with integrated amenities, catering to both passenger vehicles and the emerging electric heavy-duty logistics sector.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY was established in 2017.",
+    "entity": "IONITY",
+    "topic": "other",
+    "excerpt": "Established: 2017",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2017,
+    "status": "rejected",
+    "reason": "Confidence too low (0.37): claim is not fully backed by its excerpt (a number or the source name is missing); figure is about 9 years old",
+    "confidence": 0.37,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY offers high-power DC fast charging stations up to 360 kW.",
+    "entity": "IONITY",
+    "topic": "technology",
+    "excerpt": "Main Products:\n- High-power DC fast charging stations up to 360 kW",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Shell Recharge Solutions is the specialized e-mobility division of Shell.",
+    "entity": "Shell Recharge Solutions",
+    "topic": "other",
+    "excerpt": "Shell Recharge Solutions, the specialized e-mobility division of Shell (formerly Royal Dutch Shell), operates as a global leader in end-to-end electric vehicle charging infrastructure, integrating hardware, software, and energy services into a unified ecosystem.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Shell Recharge Solutions made strategic acquisitions of NewMotion and Greenlots.",
+    "entity": "Shell Recharge Solutions",
+    "topic": "other",
+    "excerpt": "Following the strategic acquisitions of NewMotion and Greenlots, the company has scaled its “Shell Recharge” network to encompass over 500,000 public charging points across Europe, North America, and Asia as of 2026.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Shell Recharge network encompasses over 500,000 public charging points as of 2026.",
+    "entity": "Shell Recharge Solutions",
+    "topic": "infrastructure",
+    "excerpt": "Following the strategic acquisitions of NewMotion and Greenlots, the company has scaled its “Shell Recharge” network to encompass over 500,000 public charging points across Europe, North America, and Asia as of 2026.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e16",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Shell Recharge Solutions offers ultra-fast public charging hubs up to 350kW.",
+    "entity": "Shell Recharge Solutions",
+    "topic": "technology",
+    "excerpt": "Their portfolio spans high-performance residential smart chargers, scalable workplace installations, and ultra-fast public charging hubs (up to 350kW) powered increasingly by Shell’s vast renewable energy portfolio.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e17",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Shell Recharge Solutions aims to become a net-zero emissions energy business by 2050.",
+    "entity": "Shell Recharge Solutions",
+    "topic": "policy",
+    "excerpt": "By leveraging SKY, its advanced cloud-based charging management platform, Shell Recharge Solutions enables dynamic load balancing and fleet optimization, positioning itself as a critical driver in Shell’s broader Powering Progress strategy to become a net-zero emissions energy business by 2050.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e18",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2050,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: claim adds aim not explicitly stated",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Shell acquired the company that became Shell Recharge Solutions in 2017.",
+    "entity": "Shell Recharge Solutions",
+    "topic": "other",
+    "excerpt": "Established: 2009 (acquired by Shell in 2017)",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e19",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2017,
+    "status": "rejected",
+    "reason": "Confidence too low (0.39): claim is not fully backed by its excerpt (a number or the source name is missing); figure is about 9 years old",
+    "confidence": 0.39,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "BP Pulse is one of the UK’s largest EV charging networks.",
+    "entity": "BP Pulse",
+    "topic": "market size",
+    "excerpt": "BP Pulse is one of the UK’s largest EV charging networks. Backed by BP’s global energy resources, it provides rapid public chargers, home chargers, and fleet solutions to support net-zero goals.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e20",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "BP Pulse was acquired by BP in 2018.",
+    "entity": "BP Pulse",
+    "topic": "other",
+    "excerpt": "Established: 2008 (acquired by BP in 2018)",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e21",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2018,
+    "status": "rejected",
+    "reason": "Confidence too low (0.37): claim is not fully backed by its excerpt (a number or the source name is missing); figure is about 8 years old",
+    "confidence": 0.37,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Allego has deployed a robust infrastructure of over 40,000 charging points across 16 countries as of 2026.",
+    "entity": "Allego",
+    "topic": "infrastructure",
+    "excerpt": "Gemini said Allego is a leading pan-European public electric vehicle charging network that distinguishes itself through a technology-agnostic approach, ensuring 100% compatibility with all EV types and charging standards. Founded in the Netherlands and listed on the NYSE, the company has deployed a robust infrastructure of over 40,000 charging points across 16 countries as of 2026, ranging from AC local charging to ultra-fast 320kW+ HPC (High-Power Charging) hubs. Allego’s proprietary Allamo™ software utilizes real-time data and predictive analytics to optimize station placement and high uptime, making it a preferred partner for the Charging-as-a-Service (CaaS) model. By forging strategic long‑term partnerships with major retailers (such as Carrefour and REWE) and metropolitan municipalities, Allego integrates seamless, renewable‑energy‑powered charging into the daily lives of urban and long‑distance drivers alike.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e22",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "EVBox has a global footprint of over 550,000 charging ports as of 2026.",
+    "entity": "EVBox",
+    "topic": "infrastructure",
+    "excerpt": "EVBox, a prominent subsidiary of the global energy giant ENGIE, is a pioneering force in the electric vehicle (EV) charging industry with a global footprint of over 550,000 charging ports as of 2026. Since its inception in 2010, the company has evolved into a full‑scale ecosystem provider, delivering modular hardware—ranging from the Liviqo smart home charger to the high‑power Troniq High Power (up to 400kW) for public corridors. Central to its market leadership is EVBox Everon, a sophisticated cloud‑based management platform that enables commercial and residential users to optimize energy distribution, monitor peak loads, and integrate with renewable energy systems. By leveraging its “built‑to‑last” design philosophy and ISO 15118 compatibility, EVBox remains a preferred partner for global enterprises and municipalities seeking scalable, future‑proofed e‑mobility solutions that align with net‑zero carbon objectives.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e23",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.43,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "EVBox Everon is a cloud‑based management platform that enables commercial and residential users to optimize energy distribution, monitor peak loads, and integrate with renewable energy systems.",
+    "entity": "EVBox Everon",
+    "topic": "technology",
+    "excerpt": "EVBox, a prominent subsidiary of the global energy giant ENGIE, is a pioneering force in the electric vehicle (EV) charging industry with a global footprint of over 550,000 charging ports as of 2026. Since its inception in 2010, the company has evolved into a full‑scale ecosystem provider, delivering modular hardware—ranging from the Liviqo smart home charger to the high‑power Troniq High Power (up to 400kW) for public corridors. Central to its market leadership is EVBox Everon, a sophisticated cloud‑based management platform that enables commercial and residential users to optimize energy distribution, monitor peak loads, and integrate with renewable energy systems. By leveraging its “built‑to‑last” design philosophy and ISO 15118 compatibility, EVBox remains a preferred partner for global enterprises and municipalities seeking scalable, future‑proofed e‑mobility solutions that align with net‑zero carbon objectives.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e24",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.45,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Enel X Way specializes in intelligent grid‑integrated EV charging ecosystems, cutting‑edge Vehicle‑to‑Grid (V2G) bidirectional energy interactive technology, and low‑carbon charging infrastructure powered entirely by renewable resources.",
+    "entity": "Enel X Way",
+    "topic": "technology",
+    "excerpt": "Enel X Way is the dedicated global electric mobility division belonging to the renowned Enel Group, one of Europe’s largest and most established energy utility enterprises with decades of expertise in power grid operation, renewable energy deployment, and smart energy innovation. Specializing in intelligent grid‑integrated EV charging ecosystems, cutting‑edge Vehicle‑to‑Grid (V2G) bidirectional energy interactive technology, and low‑carbon charging infrastructure powered entirely by renewable resources, the brand stands as a leading benchmark across the European e‑mobility landscape. With deep roots in energy grid stability optimization, Enel X Way seamlessly connects distributed EV charging assets with municipal power networks, effectively balancing peak and off‑peak electricity loads while alleviating grid pressure during high‑demand periods. Its flagship hardware portfolio includes the widely recognized JuiceBox residential smart AC chargers for private household users and robust JuicePump high‑power DC fast charging stations tailored for public parking lots, highway service areas, and commercial districts. Beyond hardware manufacturing, the company delivers comprehensive cloud‑based smart management platforms, end‑to‑end operational maintenance services, and customized sustainable mobility solutions aligned with EU climate goals such as the Fit for 55 initiative.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e25",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ChargePoint was founded in 2007 and entered Europe in 2017.",
+    "entity": "ChargePoint",
+    "topic": "growth",
+    "excerpt": "ChargePoint stands as a global pioneer and industry leader in end‑to‑end electric vehicle (EV) charging solutions, renowned for designing, building, and operating one of the world’s largest and most open EV charging networks. Headquartered in Campbell, California, USA, the company was founded in 2007 and has since established a dominant presence across North America before strategically expanding into Europe in 2017—solidifying its footprint as a truly international charging infrastructure provider. In Europe, ChargePoint operates from its regional headquarters in Amsterdam, Netherlands, delivering a comprehensive suite of advanced hardware and intelligent software solutions tailored for fleets, workplaces, commercial properties, and public charging locations across key markets including Germany, the UK, France, the Netherlands, and Scandinavia. Its European expansion was accelerated through strategic acquisitions of leading European charging technology firms has·to·be and ViriCiti, enabling rapid integration of local market expertise and scalable network capabilities.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e26",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2007,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.27,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ChargePoint operates from its regional headquarters in Amsterdam, Netherlands, delivering a comprehensive suite of advanced hardware and intelligent software solutions tailored for fleets, workplaces, commercial properties, and public charging locations across key markets including Germany, the UK, France, the Netherlands, and Scandinavia.",
+    "entity": "ChargePoint",
+    "topic": "other",
+    "excerpt": "ChargePoint stands as a global pioneer and industry leader in end‑to‑end electric vehicle (EV) charging solutions, renowned for designing, building, and operating one of the world’s largest and most open EV charging networks. Headquartered in Campbell, California, USA, the company was founded in 2007 and has since established a dominant presence across North America before strategically expanding into Europe in 2017—solidifying its footprint as a truly international charging infrastructure provider. In Europe, ChargePoint operates from its regional headquarters in Amsterdam, Netherlands, delivering a comprehensive suite of advanced hardware and intelligent software solutions tailored for fleets, workplaces, commercial properties, and public charging locations across key markets including Germany, the UK, France, the Netherlands, and Scandinavia. Its European expansion was accelerated through strategic acquisitions of leading European charging technology firms has·to·be and ViriCiti, enabling rapid integration of local market expertise and scalable network capabilities.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e27",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fastned was founded in 2012.",
+    "entity": "Fastned",
+    "topic": "other",
+    "excerpt": "Fastned is a pioneering European electric vehicle (EV) charging infrastructure provider headquartered in Amsterdam, Netherlands, founded in 2012 with a singular mission: to enable fully sustainable long-distance EV travel across Europe.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e28",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2012,
+    "status": "needs_review",
+    "reason": "Figure is about 14 years old",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fastned is headquartered in Amsterdam, Netherlands.",
+    "entity": "Fastned",
+    "topic": "other",
+    "excerpt": "Fastned is a pioneering European electric vehicle (EV) charging infrastructure provider headquartered in Amsterdam, Netherlands, founded in 2012 with a singular mission: to enable fully sustainable long-distance EV travel across Europe.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e29",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fastned delivers charging speeds of up to 300 kW.",
+    "entity": "Fastned",
+    "topic": "technology",
+    "excerpt": "Fastned is a pioneering European electric vehicle (EV) charging infrastructure provider headquartered in Amsterdam, Netherlands, founded in 2012 with a singular mission: to enable fully sustainable long-distance EV travel across Europe.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e30",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fastned’s charging points are powered exclusively by wind and solar energy, making its entire network carbon‑neutral at the point of use.",
+    "entity": "Fastned",
+    "topic": "technology",
+    "excerpt": "What truly sets Fastned apart is its unwavering commitment to 100% renewable energy—every charging point is powered exclusively by wind and solar energy, making its entire network carbon‑neutral at the point of use.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e31",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fastned integrates on‑site solar panels at many stations to harvest clean energy and sources additional renewable electricity from certified wind farms across Europe.",
+    "entity": "Fastned",
+    "topic": "technology",
+    "excerpt": "The company integrates on‑site solar panels at many stations, directly harvesting clean energy to power EVs, while also sourcing additional renewable electricity from certified wind farms across Europe.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e32",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fastned’s closed‑loop sustainable model eliminates indirect emissions associated with conventional grid power.",
+    "entity": "Fastned",
+    "topic": "technology",
+    "excerpt": "This closed‑loop sustainable model eliminates the indirect emissions associated with conventional grid power, truly enabling zero‑emission mobility.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e33",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Tesla’s Supercharger Network was launched in 2012.",
+    "entity": "Tesla",
+    "topic": "infrastructure",
+    "excerpt": "Launched in 2012, shortly after Tesla’s founding, the network was initially designed to provide seamless, high‑speed charging exclusively for Tesla vehicles, enabling long‑distance travel and eliminating range anxiety for Tesla owners.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e34",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2012,
+    "status": "needs_review",
+    "reason": "Figure is about 14 years old",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Tesla’s Supercharger Network delivers charging speeds of up to 250 kW.",
+    "entity": "Tesla",
+    "topic": "technology",
+    "excerpt": "The network features cutting‑edge Supercharger V2 and V3 technology, delivering charging speeds of up to 250 kW—capable of adding hundreds of kilometers of range to a Tesla vehicle in just 15–20 minutes.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e35",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Tesla’s Supercharger Network has thousands of stations across Europe.",
+    "entity": "Tesla",
+    "topic": "infrastructure",
+    "excerpt": "In Europe, the Supercharger Network has been strategically deployed across all major markets, with thousands of stations located along key highways, in urban centers, and near popular travel destinations.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e36",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Tesla began opening select Supercharger stations to non‑Tesla electric vehicles in 2021.",
+    "entity": "Tesla",
+    "topic": "policy",
+    "excerpt": "A landmark development for the European market came in 2021, when Tesla began opening select Supercharger stations to non‑Tesla electric vehicles, marking a significant shift toward greater interoperability and accessibility in the European charging ecosystem.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e37",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2021,
+    "status": "needs_review",
+    "reason": "Figure is about 5 years old",
+    "confidence": 0.62,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.2,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Drivers of compatible EVs supporting the CCS charging standard can use Tesla’s Supercharger stations.",
+    "entity": "Tesla",
+    "topic": "technology",
+    "excerpt": "This initiative, which has since expanded across numerous European countries, allows drivers of all compatible EVs (supporting the CCS charging standard) to utilize Tesla’s high‑performance infrastructure.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e38",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "GreenWay was founded in 2011.",
+    "entity": "GreenWay",
+    "topic": "other",
+    "excerpt": "Founded in 2011 and headquartered in Bratislava, the company operates as both a Charging Point Operator (CPO) and an Electric Mobility Provider (EMP), managing a robust network of over 5,000 charging connectors as of 2026.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e39",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2011,
+    "status": "rejected",
+    "reason": "Confidence too low (0.37): claim is not fully backed by its excerpt (a number or the source name is missing); figure is about 15 years old",
+    "confidence": 0.37,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "GreenWay is headquartered in Bratislava, Slovakia.",
+    "entity": "GreenWay",
+    "topic": "other",
+    "excerpt": "Founded in 2011 and headquartered in Bratislava, the company operates as both a Charging Point Operator (CPO) and an Electric Mobility Provider (EMP), managing a robust network of over 5,000 charging connectors as of 2026.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e40",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "GreenWay operates a network of over 5,000 charging connectors as of 2026.",
+    "entity": "GreenWay",
+    "topic": "infrastructure",
+    "excerpt": "Founded in 2011 and headquartered in Bratislava, the company operates as both a Charging Point Operator (CPO) and an Electric Mobility Provider (EMP), managing a robust network of over 5,000 charging connectors as of 2026.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": true,
+    "evidence_id": "s_5b211146_e41",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "GreenWay deployed ultra‑fast charging hubs with capacities up to 400 kW following a Series C funding round and investment from Mirova in 2025.",
+    "entity": "GreenWay",
+    "topic": "technology",
+    "excerpt": "Following a strategic Series C funding round and significant investment from Mirova in 2025, GreenWay has accelerated its “Expand-E” and “Cross-E” initiatives, deploying ultra‑fast charging hubs with capacities up to 400kW to support both passenger vehicles and zero‑emission heavy‑duty logistics.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e42",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "GreenWay provides Battery Assisted GridBoosters and cloud‑based management software.",
+    "entity": "GreenWay",
+    "topic": "technology",
+    "excerpt": "By integrating advanced Battery Assisted GridBoosters and cloud‑based management software, GreenWay provides scalable “Charging-as-a-Service” (CaaS) solutions for municipalities and corporate fleets, maintaining a core mission to reduce oil dependency and lead the region’s transition to an interconnected, renewable‑energy‑powered transport ecosystem.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e43",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.43,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "GreenWay provides scalable Charging‑as‑a‑Service (CaaS) solutions for municipalities and corporate fleets.",
+    "entity": "GreenWay",
+    "topic": "technology",
+    "excerpt": "By integrating advanced Battery Assisted GridBoosters and cloud‑based management software, GreenWay provides scalable “Charging-as-a-Service” (CaaS) solutions for municipalities and corporate fleets, maintaining a core mission to reduce oil dependency and lead the region’s transition to an interconnected, renewable‑energy‑powered transport ecosystem.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e44",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "GreenWay aims to reduce oil dependency and lead the region’s transition to an interconnected, renewable‑energy‑powered transport ecosystem.",
+    "entity": "GreenWay",
+    "topic": "policy",
+    "excerpt": "By integrating advanced Battery Assisted GridBoosters and cloud‑based management software, GreenWay provides scalable “Charging-as-a-Service” (CaaS) solutions for municipalities and corporate fleets, maintaining a core mission to reduce oil dependency and lead the region’s transition to an interconnected, renewable‑energy‑powered transport ecosystem.",
+    "source_id": "s_5b211146",
+    "date": "2026-06-22",
+    "excerpt_found": false,
+    "evidence_id": "s_5b211146_e45",
+    "task_id": "t4",
+    "task_ids": [
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.43,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Each member state will be required to complete a National Policy Framework (NPF) plan by the end of 2025.",
+    "entity": "National Policy Framework (NPF)",
+    "topic": "policy",
+    "excerpt": "Each member state will be required to complete a National Policy Framework (NPF) plan by the end of 2025, setting out market conditions and how the AFIR goals will be met.",
+    "source_id": "s_75009cbb",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_75009cbb_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The number of public electric vehicle charging points has more than doubled since 2022.",
+    "entity": "public electric vehicle charging stations",
+    "topic": "growth",
+    "excerpt": "In recent years, the number of public electric vehicle charging stations has skyrocketed. Since 2022, the number of public charging points has more than doubled.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Figure is about 4 years old",
+    "confidence": 0.66,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.4,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "There were over 5 million charging points available worldwide by 2024.",
+    "entity": "public charging points",
+    "topic": "market size",
+    "excerpt": "By 2024, there were over 5 million charging points available worldwide.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); global figure, but the research scope is Europe",
+    "confidence": 0.51,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Over 1.3 million public charging points were added to the global stock in 2024, representing a 30% increase from 2023.",
+    "entity": "public charging points",
+    "topic": "growth",
+    "excerpt": "In 2024, over 1.3 million public charging points were added to the global stock, which is a 30% increase from 2023.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is Europe",
+    "confidence": 0.69,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "China is home to around 65% of the world’s public charging stations.",
+    "entity": "China",
+    "topic": "market share",
+    "excerpt": "Much of this growth has been in China, which now has the majority of the world’s charging infrastructure. China is home to around 65% of the world’s public charging stations and 60% of electric vehicles.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.761,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "China is home to 60% of the world's electric vehicles.",
+    "entity": "China",
+    "topic": "market size",
+    "excerpt": "Much of this growth has been in China, which now has the majority of the world’s charging infrastructure. China is home to around 65% of the world’s public charging stations and 60% of electric vehicles.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.761,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The number of charging points in Europe grew by 35% in 2024, reaching over 1 million.",
+    "entity": "Europe",
+    "topic": "growth",
+    "excerpt": " Europe has also seen significant growth in its public charging network. In 2024, the number of charging points in Europe grew by 35%, reaching over 1 million.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e6",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Netherlands has the largest network of chargers in Europe, with more than 180,000 charging points.",
+    "entity": "Netherlands",
+    "topic": "market size",
+    "excerpt": "For example, the Netherlands has the largest network of chargers in Europe, with more than 180,000 charging points.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e7",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.761,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Germany has 160,000 charging points.",
+    "entity": "Germany",
+    "topic": "market size",
+    "excerpt": "Germany and France follow with 160,000 and 155,000 charging points, respectively.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e8",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.731,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "France has 155,000 charging points.",
+    "entity": "France",
+    "topic": "market size",
+    "excerpt": "Germany and France follow with 160,000 and 155,000 charging points, respectively.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e9",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.731,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union’s new regulations require the installation of fast-charging stations along major roads by 2025.",
+    "entity": "European Union",
+    "topic": "policy",
+    "excerpt": "One important factor driving this growth is the European Union’s new regulations, which require the installation of fast-charging stations along major roads by 2025.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e10",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.761,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union’s regulations require fast-charging stations to have a power output of at least 150 kW.",
+    "entity": "European Union",
+    "topic": "policy",
+    "excerpt": "One important factor driving this growth is the European Union’s new regulations, which require the installation of fast-charging stations along major roads by 2025. These fast-charging stations must have a power output of at least 150 kW.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e11",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The claim omits the specified time period (by 2025) included in the excerpt.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The U.S. added about 20% more public charging stations in 2024, bringing the total to just under 200,000.",
+    "entity": "United States",
+    "topic": "growth",
+    "excerpt": "The United States is also investing heavily in charging infrastructure. In 2024, the U.S. added about 20% more public charging stations, bringing the total to just under 200,000.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e12",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The U.S. government’s National EV Infrastructure Program allocated $5 billion to fund fast chargers along major highways.",
+    "entity": "U.S. government",
+    "topic": "policy",
+    "excerpt": "The U.S. government’s National EV Infrastructure Program allocated $5 billion to fund fast chargers along major highways, but only a small portion of this money has been spent.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e13",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.761,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India added about 40,000 new public charging points in 2024.",
+    "entity": "India",
+    "topic": "growth",
+    "excerpt": "India has also made progress in expanding its charging network. In 2024, India added about 40,000 new public charging points.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e14",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.71,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Indian government allocated $240 million to charging infrastructure as part of its PM E-DRIVE scheme.",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "India has also made progress in expanding its charging network. In 2024, India added about 40,000 new public charging points. The government allocated $240 million to charging infrastructure as part of its PM E-DRIVE scheme.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e15",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The claim attributes the allocation to the 'Indian government' while the excerpt only states 'The government' without explicitly naming the country or scheme owner, though context implies India; however, strictly speaking, the excerpt does not explicitly link the $240M to the 'Indian government' entity, just 'The government'.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The global stock of fast chargers reached 2 million in 2024.",
+    "entity": "fast chargers",
+    "topic": "market size",
+    "excerpt": "In 2024, the global stock of fast chargers reached 2 million, with ultra-fast chargers accounting for about 10% of that total.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e16",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is Europe",
+    "confidence": 0.69,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Ultra-fast chargers accounted for about 10% of the global fast charger stock in 2024.",
+    "entity": "fast chargers",
+    "topic": "market share",
+    "excerpt": "In 2024, the global stock of fast chargers reached 2 million, with ultra-fast chargers accounting for about 10% of that total.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e17",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is Europe",
+    "confidence": 0.69,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "80% of global fast chargers are located in China.",
+    "entity": "China",
+    "topic": "market share",
+    "excerpt": "China has been a major player in the expansion of fast-charging infrastructure, with 80% of global fast chargers located there.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e18",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is Europe",
+    "confidence": 0.711,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.903,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The number of charging points in China is expected to more than triple by 2030.",
+    "entity": "China",
+    "topic": "growth",
+    "excerpt": "Looking ahead, experts predict that the number of public charging stations will continue to grow rapidly. In China, for example, the number of charging points is expected to more than triple by 2030, with a focus on increasing the share of fast chargers.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e19",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.731,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe’s charging network is expected to double by 2030.",
+    "entity": "Europe",
+    "topic": "growth",
+    "excerpt": "Europe will also see its charging network double by 2030, with a larger portion of the network being made up of fast chargers.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e20",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.761,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The U.S. is expected to have over 500,000 public charging points by 2030.",
+    "entity": "United States",
+    "topic": "market size",
+    "excerpt": "In the United States, the number of charging stations is expected to increase significantly as well. By 2030, the U.S. is expected to have over 500,000 public charging points.",
+    "source_id": "s_aa3e6e26",
+    "date": "2025-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_aa3e6e26_e21",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.731,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.903,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe EV Charging Market size was valued at USD 4.63 million in 2024.",
+    "entity": "Europe EV Charging Market",
+    "topic": "market size",
+    "excerpt": "The Europe EV Charging Market size was valued at USD 4.63 million in 2024 and is expected to reach USD 5.89 million by 2025.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e1",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.728,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe EV Charging Market size was expected to reach USD 5.89 million by 2025.",
+    "entity": "Europe EV Charging Market",
+    "topic": "market size",
+    "excerpt": "The Europe EV Charging Market size was valued at USD 4.63 million in 2024 and is expected to reach USD 5.89 million by 2025.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e2",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.768,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe EV Charging Market size was projected to reach USD 13.70 million by 2030.",
+    "entity": "Europe EV Charging Market",
+    "topic": "market size",
+    "excerpt": "The Europe EV Charging Market size was valued at USD 4.63 million in 2024 and is expected to reach USD 5.89 million by 2025. Looking ahead, the market is projected to expand rapidly, reaching USD 13.70 million by 2030, at a CAGR of 100% from 2025 to 2030.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e3",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.768,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe EV Charging Market volume recorded 6529 million units in 2024.",
+    "entity": "Europe EV Charging Market",
+    "topic": "market size",
+    "excerpt": "In terms of volume, the market recorded 6529 million units in 2024, with forecasts indicating growth to 8569 million units by 2025 and further to 22705 million by 2030, reflecting a CAGR 21.52 % over the same period.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e4",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.683,
+    "scores": {
+      "credibility": 0.45,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe EV Charging Market volume was forecasted to grow to 8569 million units by 2025.",
+    "entity": "Europe EV Charging Market",
+    "topic": "market size",
+    "excerpt": "In terms of volume, the market recorded 6529 million units in 2024, with forecasts indicating growth to 8569 million units by 2025 and further to 22705 million by 2030, reflecting a CAGR 21.52 % over the same period.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e5",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.45,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe EV Charging Market volume was forecasted to grow to 22705 million units by 2030.",
+    "entity": "Europe EV Charging Market",
+    "topic": "market size",
+    "excerpt": "In terms of volume, the market recorded 6529 million units in 2024, with forecasts indicating growth to 8569 million units by 2025 and further to 22705 million by 2030, reflecting a CAGR 21.52 % over the same period.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e6",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.45,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe EV Charging Market size growth CAGR is 100% from 2025 to 2030.",
+    "entity": "Europe EV Charging Market",
+    "topic": "growth",
+    "excerpt": "The Europe EV Charging Market size was valued at USD 4.63 million in 2024 and is expected to reach USD 5.89 million by 2025. Looking ahead, the market is projected to expand rapidly, reaching USD 13.70 million by 2030, at a CAGR of 100% from 2025 to 2030.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e7",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.768,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe EV Charging Market volume growth CAGR is 21.52% from 2025 to 2030.",
+    "entity": "Europe EV Charging Market",
+    "topic": "growth",
+    "excerpt": "In terms of volume, the market recorded 6529 million units in 2024, with forecasts indicating growth to 8569 million units by 2025 and further to 22705 million by 2030, reflecting a CAGR 21.52 % over the same period.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e8",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.45,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union’s Green Deal and “Fit for 55” policy framework established clear carbon neutrality goals prompting member states to invest heavily in EV infrastructure.",
+    "entity": "European Union",
+    "topic": "policy",
+    "excerpt": "The European Union’s Green Deal and “Fit for 55” policy framework have established clear carbon neutrality goals, prompting member states to invest heavily in EV infrastructure.",
+    "source_id": "s_39e6aa0b",
+    "date": "2026-10-23",
+    "excerpt_found": true,
+    "evidence_id": "s_39e6aa0b_e9",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.768,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

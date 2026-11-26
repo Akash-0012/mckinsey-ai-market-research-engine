@@ -1,0 +1,420 @@
+{
+  "job_id": "job_20261126_203323_82466293",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "The Reserve Bank of India issued the Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions on 31 July 2026 and a 2025 mandate requiring regulated banks to adopt Zero Trust frameworks (verify the current status) [E1][E2]. India’s Zero Trust security market was valued at USD 1,615.8 million in 2024 and is projected to reach USD 5,635.5 million by 2030, implying a 23.1 % CAGR [E3]. Zero Trust implementations typically take 12‑24 months, with most banks seeing a return on investment within about 18 months through lower breach costs and improved compliance [E4][E5]. This regulatory push and strong market growth create demand for security vendors and consulting services to support bank deployments (verify the current status) [E3][E6].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The Indian Zero Trust security market reached USD 1,615.8 million in 2024 and is forecast to grow to USD 5,635.5 million by 2030, reflecting a compound annual growth rate of 23.1 % over the period [E3]. This expansion is driven by the RBI’s 2025 Zero Trust mandate and the 31 July 2026 cybersecurity directions, which bind all scheduled commercial banks to adopt the framework (verify the current status) [E1][E2]. Implementation timelines are: a phased rollout generally requires 12‑24 months, beginning with identity management and progressing to network segmentation and data protection [E4]. Banks that complete the rollout can achieve ROI in roughly 18 months due to reduced breach costs and enhanced compliance, underscoring a clear business case for investing in Zero Trust solutions and related consulting services (verify the current status) [E5][E6].",
+      "citations": [
+        "E3",
+        "E1",
+        "E2",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "The accepted evidence does not identify enough verified companies providing products or services in the cyber security market to support a company-level competitor comparison. Funding and investor activity may provide market context, but do not establish that an organisation is a competitor.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• The market’s 23.1 % CAGR creates strong demand for security vendors and consulting services to support bank deployments [E3].\n• A phased Zero Trust rollout can help banks satisfy RBI’s new requirements and reduce fraud losses, delivering ROI in roughly 18 months (verify the current status) [E6][E5].\n• Aligning Zero Trust with RBI governance rules—such as board oversight of the IT Strategy Committee and CISO reporting to the risk executive—strengthens risk management and regulatory standing (verify the current status) [E7][E8].\nRisks:\n• The 12‑24 month implementation timeline may strain resources and delay compliance with RBI’s Zero Trust mandate (verify the current status) [E4][E2].\n• Required governance changes, like CISO reporting to the risk executive and new IT Strategy Committee composition, may face internal resistance and create oversight gaps (verify the current status) [E7][E8].\n• Failure to adopt Zero Trust promptly could increase cyber‑fraud exposure and trigger regulatory penalties, as RBI has underscored the urgent need for banks to adopt the approach (verify the current status) [E6][E9].",
+      "citations": [
+        "E3",
+        "E6",
+        "E5",
+        "E7",
+        "E8",
+        "E4",
+        "E2",
+        "E9"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Validate this opportunity with a small pilot before scaling: The market’s 23.1 % CAGR creates strong demand for security vendors and consulting services to support bank deployments [E3].\n• Validate this opportunity with a small pilot before scaling: A phased Zero Trust rollout can help banks satisfy RBI’s new requirements and reduce fraud losses, delivering ROI in roughly 18 months (verify the current status) [E6][E5].\n• Validate this opportunity with a small pilot before scaling: Aligning Zero Trust with RBI governance rules—such as board oversight of the IT Strategy Committee and CISO reporting to the risk executive—strengthens risk management and regulatory standing (verify the current status) [E7][E8].",
+      "citations": [
+        "E3",
+        "E6",
+        "E5",
+        "E7",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "Limited accepted evidence for: Zero‑trust solution providers and competitive landscape.\nThese 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• The Banking, Financial Services, and Insurance (BFSI) sector holds the largest market share in the Zero Trust security market [E10] (publication date unknown).\n• CERT-In Directions were issued on 28 April 2022 (No. 20(3)/2022-CERT-In) [E11] (the figure may be out of date).\n• The Securities and Exchange Board of India issued the Cybersecurity and Cyber Resilience Framework for SEBI Regulated Entities on 20 August 2024, which binds SEBI Regulated Entities across the securities market [E12] (the wording goes beyond the quoted text).\n• CREST-approved assessments provide validation of Zero Trust architecture [E13] (excerpt does not specify Zero Trust).\n• Financial institutions in India operate under stringent directives from the RBI [E14] (the wording goes beyond the quoted text).\n• Seqrite ZTNA provides granular access control that allows access only to specific applications based on role, user identity, device health, and risk level [E15] (the wording goes beyond the quoted text).\n• Seqrite ZTNA integrates with Azure AD, Google Workspace, and other Identity Providers to enforce secure authentication [E16] (the wording goes beyond the quoted text).\n• The Insurance Regulatory and Development Authority of India issued the Information and Cyber Security Guidelines on 6 April 2026, which apply to all insurers, insurance intermediaries and the Insurance Information Bureau of India [E17] (the wording goes beyond the quoted text).",
+      "citations": [
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 26 accepted, 18 need review (the 8 most relevant are listed in the review section) and 7 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nOnly one market-size estimate was confirmed from accepted evidence, so it could not be corroborated across multiple sources.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_c5d7ca12_e1",
+      "claim": "The Reserve Bank of India issued the Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions on 31 July 2026, which bind banking companies other than Small Finance Banks, Payments Banks and Local Area Banks, together with corresponding new banks and the State Bank of India.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_0549ffdf_e1",
+      "claim": "The Reserve Bank of India issued cybersecurity mandates for 2025 requiring regulated entities to adopt Zero Trust frameworks.",
+      "source": "snmcloud.mk",
+      "source_url": "https://snmcloud.mk/zero-trust-security-indias-strategic-imperative-for-digital-resilience",
+      "date": "",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_0549ffdf_e2",
+      "claim": "India’s Zero Trust security market was valued at USD 1,615.8 million in 2024 and is projected to reach USD 5,635.5 million by 2030, at a CAGR of 23.1%.",
+      "source": "snmcloud.mk",
+      "source_url": "https://snmcloud.mk/zero-trust-security-indias-strategic-imperative-for-digital-resilience",
+      "date": "",
+      "confidence": 0.74,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_e5827e71_e7",
+      "claim": "Zero Trust implementation typically takes 12-24 months through a phased approach, starting with identity management and progressing through network segmentation to full data protection.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_e5827e71_e8",
+      "claim": "Zero Trust ROI is typically realized within 18 months through reduced breach costs, improved compliance posture, and accelerated digital transformation capabilities.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_88dca786_e2",
+      "claim": "RBI underscored the urgent need for regulated entities—especially banks—to adopt Zero Trust approaches as part of a broader strategy to curb cyber fraud.",
+      "source": "seqrite.com",
+      "source_url": "https://www.seqrite.com/blog/rbi-emphasizes-adopting-zero-trust-approaches-for-banking-institutions",
+      "date": "2025-08-11",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_c5d7ca12_e14",
+      "claim": "The RBI requires the board to be named and includes a composition test for the IT Strategy Committee.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_c5d7ca12_e15",
+      "claim": "The RBI wants the CISO to report into the executive overseeing risk.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_e5827e71_e1",
+      "claim": "Regulators such as the Reserve Bank of India are demanding more than just perimeter security.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_0549ffdf_e3",
+      "claim": "The Banking, Financial Services, and Insurance (BFSI) sector holds the largest market share in the Zero Trust security market.",
+      "source": "snmcloud.mk",
+      "source_url": "https://snmcloud.mk/zero-trust-security-indias-strategic-imperative-for-digital-resilience",
+      "date": "",
+      "confidence": 0.68,
+      "status": "needs_review"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_c5d7ca12_e19",
+      "claim": "CERT-In Directions were issued on 28 April 2022 (No. 20(3)/2022-CERT-In).",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.63,
+      "status": "needs_review"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_c5d7ca12_e2",
+      "claim": "The Securities and Exchange Board of India issued the Cybersecurity and Cyber Resilience Framework for SEBI Regulated Entities on 20 August 2024, which binds SEBI Regulated Entities across the securities market.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.6,
+      "status": "needs_review"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_e5827e71_e4",
+      "claim": "CREST-approved assessments provide validation of Zero Trust architecture.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.59,
+      "status": "needs_review"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_e5827e71_e6",
+      "claim": "Financial institutions in India operate under stringent directives from the RBI.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.589,
+      "status": "needs_review"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_88dca786_e4",
+      "claim": "Seqrite ZTNA provides granular access control that allows access only to specific applications based on role, user identity, device health, and risk level.",
+      "source": "seqrite.com",
+      "source_url": "https://www.seqrite.com/blog/rbi-emphasizes-adopting-zero-trust-approaches-for-banking-institutions",
+      "date": "2025-08-11",
+      "confidence": 0.588,
+      "status": "needs_review"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_88dca786_e6",
+      "claim": "Seqrite ZTNA integrates with Azure AD, Google Workspace, and other Identity Providers to enforce secure authentication.",
+      "source": "seqrite.com",
+      "source_url": "https://www.seqrite.com/blog/rbi-emphasizes-adopting-zero-trust-approaches-for-banking-institutions",
+      "date": "2025-08-11",
+      "confidence": 0.558,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_c5d7ca12_e3",
+      "claim": "The Insurance Regulatory and Development Authority of India issued the Information and Cyber Security Guidelines on 6 April 2026, which apply to all insurers, insurance intermediaries and the Insurance Information Bureau of India.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.6,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_c5d7ca12_e6",
+      "claim": "The Reserve Bank of India issued the Managing Risks in Outsourcing Directions on 28 November 2025, which bind scheduled commercial banks and require existing IT outsourcing agreements to comply by 10 April 2026.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_e5827e71_e3",
+      "claim": "Zero Trust is not a single product you can buy.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_c5d7ca12_e25",
+      "claim": "Banks, NBFCs and the other RBI‑regulated classes fall under the RBI’s Directions of 31 July 2026.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_c5d7ca12_e31",
+      "claim": "The RBI’s cyber security Directions of July 2026 and its outsourcing Directions of November 2025 are separate tracks.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_e5827e71_e5",
+      "claim": "CERT-IN empanelment provides deep regulatory assurance for the Indian market.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_e5827e71_e9",
+      "claim": "Zero Trust helps financial institutions exceed RBI requirements.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.769,
+      "status": "accepted"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_c5d7ca12_e22",
+      "claim": "A Data Fiduciary is anyone determining the purpose and means of processing digital personal data, which is orthogonal to sector and can bind alongside any of the above.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_c5d7ca12_e27",
+      "claim": "Insurers and intermediaries fall under IRDAI’s 2026 Guidelines.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_c5d7ca12_e9",
+      "claim": "The PFRDA Cyber Security Guidelines were issued in 2024.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.74,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_e5827e71_e2",
+      "claim": "Regulators such as the European Union's DORA are demanding more than just perimeter security.",
+      "source": "briskinfosec.com",
+      "source_url": "https://www.briskinfosec.com/blogs/zero-trust-architecture-implementation-for-financial-institutions",
+      "date": "2025-08-21",
+      "confidence": 0.739,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_c5d7ca12_e10",
+      "claim": "CERT-In requires six-hour incident reporting under section 70B(6) of the IT Act 2000.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_c5d7ca12_e11",
+      "claim": "NIS2 places obligations on regulated firms' suppliers.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_c5d7ca12_e12",
+      "claim": "DORA places obligations on regulated firms' suppliers.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_c5d7ca12_e16",
+      "claim": "IRDAI states the CISO must not report to the Head of IT and must not carry business targets.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_c5d7ca12_e17",
+      "claim": "SEBI sets the CISO's standing at least equivalent to the CTO or CIO for its larger entities.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.73,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_c5d7ca12_e24",
+      "claim": "The breach-intimation duty in Rule 7, and section 8 of the Act, commence on 13 May 2027.",
+      "source": "bitscore.in",
+      "source_url": "https://www.bitscore.in/resources/india-cyber-security-regulations",
+      "date": "2026-08-10",
+      "confidence": 0.73,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_203323_82466293.pdf",
+  "warnings": []
+}

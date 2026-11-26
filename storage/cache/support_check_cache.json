@@ -1,0 +1,3254 @@
+{
+  "f767e809c657a0dd77f1b71328dfa92e57a73e56766f5ccd1482ed086aa8be76": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d7a67bafc59c066d136c8d46860aa783fb6f2b74b19f5e67c9eb8dc642cf5e55": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4a75378118620670980cbfb2fb36bf1c8854158097a772ded1ca65ef6165f994": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "53f96561744244c5767e6e7748d72cfa185d227dc1f367422226894776bfb4f1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "309e8d76255a4c49b5204ba79d6eaf419f6d9aad33249ece0213f47fcadf2dfc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5c565fc678eb20b748b75697988dd3d3021c147ceb200ba42a7c39f50df3ea54": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3e2c76e9c3d98f499bd5e2bad147501df963c657fa82648d3b13e3b38ffdd3ea": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7d7c57085675fb6a53f7b3fbebf89ba0c8d58661d3d60940b79341161e38c3f1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5cf6b6e0035794eb35bbd5ddaa4a1a4b712ebf951d8a8d32e903f0473e2a3048": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bf40779d4a486882da4606338ae3fceb95229278f9050f7a554689e52152fd83": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6238fc32c8ca08c47a61cd2087f5641c4a80ec519b6e1df7a0adcde59cfb7f93": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ca76185344934a0e555a9d21ee6bf4c672b0b1c5b828b87d8cf6e56958b289f0": {
+    "verdict": "partly",
+    "note": "The excerpt lists the countries as part of deployment 'in the European market,' whereas the claim lists them without this geographic restriction."
+  },
+  "9b08731576d7cc2ea6c84e7673d35d5df7ac67b883e9434ed44aab3c7aed6e2c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "11d8cd16cb176ebadcb2ef0907f2ec640035a42485eff9b14f9384ff659a98e9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6094225963091085f9d22551a1ef9cfd086b2c125a741dae07ed79ec8c4aa4b0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ec23dc00efac610faab87ab7944fb659100cba64d61813385a2cb272fa492cac": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d05952bda96941868c777d024f78ff3ae1b1b1ab459f68aff4e502fe27b5a550": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "daf0af3a8d6058698f59c45cfd8a48049b0cc6eb71b367316f1f48d984106fb0": {
+    "verdict": "partly",
+    "note": "claim adds aim not explicitly stated"
+  },
+  "4b5f42f875c3ae5e715e8dad9a9c4be3b2b1d876d63eebe962fe71533ead027c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "01cf042ff60d829b1c3add7d392b67dc94c09211cf2bf30bed122f0c814e3788": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fa0bfc3108d1ee9255b217d8f3228ba727b8e50f8ddb8e039d32d476f3d7afd8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c8cae07bc531f0c9790682d49a414d0accf9105fcfd990d90f67d0195a86c94f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b5357791c23b4a6a094e3ca75472374831497004f276ff6106c15722acaa3e3b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b0faa4ea0dc4ee0f3693248257328f404d9c853885e313cedea87c8725ae0970": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b5f4cd0e64df349585d937237d9426eb801c1eda1c1f25f06cbd23a2dce317f9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dceadd496d14eaacec173300684810873251b712086b81db4a33388b151d63f0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "45b1c8307e224a75ede8fef8765930a852d2cd62b3b32844cae27732625d939b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9ae9429df9ced4e06c78fe75710b08bf072dfb334472c2814046a96cd74251f7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a65ce35a8858d65473265e23656028eae145a06d0ee335f01d9480715d527081": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1c1732b9231c1998d3cfe1a92f1bf96d5fac3a2c4bb533f33f03ed82ba82227c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6b315bea8a37f99d892ac5391bc7e4adf429a15293d7defbf259f8aa99d9a518": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ab2fb376e9858ee0e9738b66e20f060f4eb6aec3e99f1670acd1c5f6cc7cd484": {
+    "verdict": "partly",
+    "note": "The claim omits the specified time period (by 2025) included in the excerpt."
+  },
+  "be852bd2fc1ee884ac22e32f8fe9d059ad1b8435621f516eb843be8832a9be87": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "52361b70c50b82ac03a3cc1e6f2bd9cc9a2366dab511b191a7320da1c64a02a4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7546823e7bee371a8d912a2744b073399dfde88a3f5097aa3641082128323588": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "019ef7ab9a30ceaf66a6b21a7eed114cf7fe76a66f4116bf668a472f8feeb8d3": {
+    "verdict": "partly",
+    "note": "The claim attributes the allocation to the 'Indian government' while the excerpt only states 'The government' without explicitly naming the country or scheme owner, though context implies India; however, strictly speaking, the excerpt does not explicitly link the $240M to the 'Indian government' entity, just 'The government'."
+  },
+  "dcd6af0f61ac4f41c508a6ed725cff4de02925ef3694b68300caf39deaa857cf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "15f7d9ff915a8928bf22c2dfd9f1d7d5a74be340ac44583a85e683deeebe85fa": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "20bcdab93bccc2c3eb89a40d7170e2ca8d01b667caec0a140edf1646849512fe": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "19cfdedce3275f707fb6b247fda04df1dd890a60623ffc3ec04df9f0f57ab119": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "47a41f2e5e4ab06f2cf23a7a9ba1a6c7ae8ed7d65c408e27c0932d3616909de6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2b73dad2aff42ad8782fad3e8173d4ac9d2900c93a2139d7df5f6e2bb070e240": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e97f13a8f4899b1417bf20a966939e27aaf2b74ab4ea12a08e51d3a446f4dd30": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8879de02c39e55430929b751d44559903202549b6d37ef391e638ea3f5b2b927": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b0e773d61ab3fe849f160c2f5bbcfa34ed260a82e0f17a075b53477d680e64e2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e3670969fd891e9fa67bf1b7fef6e0b23315656208121e88b0f3fd1615a06969": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "51a462232ca05b100eb9587562944cbc79833e5371c7ad2bba4a96dd2e2fbfc2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5dc00f78d65ee175428b544d027fd12f16212779dd29f60a0a8fbf21464a3a63": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fc1f4572f71b9ec716b1ebbebe3d3569014fc49c1fea8ea11f232b46a5f0b312": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "30ebea76b5c9a4c398c02b733e313b827747cdfdae97ca524cd2eb462e51eece": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9b9de382ec15247b7fa2e3b8a307a63b044c1199ad5b32e9c28fad090331b4c2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4e0148ba5eddb8a3df3c82b4d0149717d5882490d6573b76769aa163f033630b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7a0e585fc5a3c89de71b46324ed4f6852cfd80c7488060330aac9a70376c9668": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4cd46486a81c23110775f1ab11b8f7bc7f49e95acebdaae05aaaf71192519f0e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "712028c6a495bf064cd8b9732d931951a2dd2ec2e05507d996c446b03b0b6e26": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6f0e86a9aa5dbdcb903aaa6bec124bbe74708ff3d431168dfecf29bebad4ef12": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "384d8a6425b097a68cba23af4c6b0d3c29af19741c8ab0cfb62f51e0189af1e0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "91f64f2907360ea65356cb318fddbf9d8a4163ac7320030888500ec0063509e0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b398d2c6be2afe19a8d8d0646fe6dae5ceb33e5c0449f849ee7fc9b562cd2b63": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "41f06c3db2e836fb4c5d7d6e926c2b5651eb05d20811dcf3ee41470826726d99": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8fd1469a36cd8fd825c36a1313d9bb8162f3a15f45c346b03b8915ca0895eecd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7192e38525df8a1ed810a7c9bb8cda04c2fe6c35a42d35f180641dbf840b9680": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3dac7372beb452d920515ca58354c280a73ec71a12682c55ec6cf3863aed9e75": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "36123cb08f566f331341196f227b151dd8a8a2a3a2452ecbd0ca52e719089949": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6bbcf0ab74bd79b0345567639012a93846c3913ba03b8afa6937797c8e6dcab4": {
+    "verdict": "partly",
+    "note": "The excerpt states TÜV provides certification for a wide range of products, implying EV chargers are one example, while the claim suggests the organization specifically provides certification for them as a primary or exclusive service, narrowing the scope."
+  },
+  "b82e6177a85783f32a6d50b476d047a40cde9d6f549dff0ee4f7c68a67853341": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dc17273024b6c1796dac150b3be7e05d408ae2b675f84ee8785677ac31389699": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e3aac5a8ff18bea5f1948350b85172654f438cf8e2df046fd3ac3f79a3572c82": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "87cf75531ee002cf3fe0ebb4194332106870cca4ec8c9fddd237d7e49da06fc0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "aaad37defed6ca900ae89c29be29e81e04cb7f4c56f43d0c5d4e2d2d903559e7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1abf98ee3c75a0d822617a14255a3bb648e9049767f1a1ac78398f2c7fe93f31": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2469d1db84c2e07345b9a3cbd7749255780af7669d6c13a02bfc73555a08414a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "55927d9954013c6d68cadb230ffc25a8c66224bf64ae94bef39a59e7eeb5dc39": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d06606aaf2de8f0a9c0cc50a77b38fe731e0159bfa3ca487f848c3ae75365db4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b3cda400d365de2af196cd9171bf028a77d8d20cb999fbb08235d11a7ce93841": {
+    "verdict": "partly",
+    "note": "The excerpt qualifies the EU plan as 'reportedly', which is omitted in the claim's definitive statement."
+  },
+  "acea1c830a893a736d11be909403b722b4b5d16ae413ad6d57e15fdc7ca92fb7": {
+    "verdict": "partly",
+    "note": "The excerpt specifies that these requirements apply to 'core parts of the network' on main TEN-T corridors, whereas the claim implies a mandate for all charging locations across member states."
+  },
+  "81208e67632d85c632b6d83ecef3a2e31ad3f0ee997adcc10438eee3c7933999": {
+    "verdict": "partly",
+    "note": "The excerpt states the survey covers CPOs in 'Europe and North America', while the claim omits the geographic scope of the respondents."
+  },
+  "7fb4c956a581df7aa66deb48839974363711d4d0d2128ad0680816de90617f3d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5337546081f71162a53d3f4fbb6d72575c5fb6b7667e2c1b5c295b6dd869e097": {
+    "verdict": "not_supported",
+    "note": "The excerpt does not explicitly identify the location as 'Tesla's Oasis Supercharger', referring only to 'The system'."
+  },
+  "67317c2d70ebbe999e8ed5884f8a65ee6977df8459bd0a3b7dc4a110f0e9cae8": {
+    "verdict": "partly",
+    "note": "The excerpt states the stalls are 'from several brands', which conflicts with the term 'Greet' in the location name implying a single provider, though the numbers match."
+  },
+  "eb5a83328c73b10d562f1fff90686016b2a45bda1cbcb0b7073ff8af62cbb3e8": {
+    "verdict": "partly",
+    "note": "Excerpt does not mention Utrecht or a car-sharing project."
+  },
+  "3c5c7db8155f783a7d17969e448486f9d2fbad118283f613fa0d65aba518e660": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d4c0df4272b900c8bc0076011910ea56e7f7205ad85bf3620ddc27cca60edc0e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b40152dc3d0d5d874227f46350f13ea28e6ec1cd86cf6de62904c51baa412645": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4a9656798aed0d78ff9d3206a2edd0cd60d0060134f1396c763e3c3e69253833": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cb0f028d495b5bdba9daa311306af29fa484500603abb3b722d691f679176ddd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b11aa82d24c97a3067308868e0481e5353c0694dc72c695fb60ffc1a926ecb26": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cc46abd25a573a7bb3a1104e5949599bb5960d0e50fe48d3a380856498af87fa": {
+    "verdict": "partly",
+    "note": "The claim attributes the target to 2027, but the excerpt associates the 2027 date with the broader target of 1,700 points, leaving the specific timeline for the 284 MCS points ambiguous."
+  },
+  "5c149464d41db122f1e0358279b9f29c6486517fd04e3db1397dc1d1d3d44896": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f692a143b30ca9da847622f615a1b1d265e1f7c5d76f40f84c59c3c365841723": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0befb484c55fdb895899bc44df6fadd5479622568506a010f1c7ab07af95a9a1": {
+    "verdict": "partly",
+    "note": "The excerpt applies the 400km/5min figure to_DENZA and Han L models running on BYD architecture, not generally to all 'BYD's 1000V models'."
+  },
+  "da0ff2279deb98dfaca1b7982663c4c07c1bae08549e6f1652e571cde8959a56": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "828832f756f15378acdbd44017bc279bc958f192f29f0c245f85738c9caf53cb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9e93fcf5243f8b9a3258e63918cde5c35ac89a3f1d1b6ba170a9ed4cc545161a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8691fcba007f39faf542cacbcb90f46e3a0198268fde894fbe34db18b459e899": {
+    "verdict": "partly",
+    "note": "region not specified"
+  },
+  "9e77cea49c0d5558075fb6bd11217b22ff622cc40d7b9d338f1cfa7725a64d17": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "807dc982a45b2e64ee82a62540cdd3ac00f602ab1c12282cda66a3e29c038b96": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7f9784766656fd4558b7cac654923f19a0e0a35ce20792ac2b7d78d5702583f5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "90c5ea67c772872a2b61d297480690aef67f125044002669cacafc301398d206": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "93aaf89ae65af776c4005c05656659ffba3f3e097b872cebe5431c7ce28cf6d2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "97fff4363c07c7f83205ac9617e3aec2440c9e352509a3065a459ea9f2ca59ff": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9585e6f7d3bcfa50a3aed59a0569131f1f598cf5b275fda160834eb57e449a0f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d0691d4b03f8629ca66927ee547bcd263c68cdd812d19af06cd7133f54e33f89": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "74bd43e1495918535fa02e31943e7ae892666bd06dc22114ab3166b5d36f5e61": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0c3489654219ec6baa03414e84f10797c395862d41aa1fb5500a58812bac5724": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2b3461914428de907c601022814070a3cfe143399734ce152706c9c87038320a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9a5b1dded7d3d793be3fb871f5ffad3877eae7b11b2a8b6afc81f82220531737": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d3a200afedb9db81d0a1b968d3fdd8ad2f15716fff9e88cc178d4ad2cace4c5b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1a32038f5bbe72d59897a8e19fccfa7c2892a53faf714baa7e62f6bd33be8ad1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9ce8988f3b3820f97335a7512cae9f09184fc9b855e13a31d06b065fa2343783": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a127382023ab578caa9225858c03a1ec7440efb51ae9dc5fd6fe6e1d2537e3bf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f852be03813f5ce139e93f81d09f29f5a027939f648e80829e430d209278e5ba": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c773760c08303628388fc469599882b11180c9abdfd8e39043a3f7059c116644": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "609ec801ec8aec0b54ec4ffa0fecdc848faf399fcf2bdd0a2eea9e5647fbc0b0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "aa20b8f2a9eee4343609b6af2fef4691d42071e1213e559ac1d9071953c055ac": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0e8387256d4d18906489d6c3e551d5e7dd25b5b270b3eb81d3f4dbc4129e9cd9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "99b7542296754b0233f5773ae20839bc03aaf92d0659e383d09e4ba75911882e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "003f0e14d4012036c135d3d754a45227c285580421ba381f5f2253dd0967bb67": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ea5c5f406a747601d806fba7a3f2df3e1a2536e3d692343349a752e7903e28f7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dcddded4a2c179bb6216c4e22add3a63d9ff05e162ff81602f5e7c5cade31304": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1a258d5d71950162c1915bb20f3a4e30bac8952218ca7195e810561e88c5127f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ed0511bfd440c3b10f272517285585256d7bff38ccd517c536d741a4f4f4cbd5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "55fad6b239def3a0d1ddac98ed893c84083ed8a7ca3d041ad1379ac1c1c61e34": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fb28ff9628a8c5e428a5ea4b491878c8c58960a4fd309c9b944336c70d88d43e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f5381cfbdb2042f78ede0a5bc236450d3689bce36a56f144e3052a0e129f835d": {
+    "verdict": "partly",
+    "note": "excerpt does not specify business days"
+  },
+  "bc185fece4f8b3631c0c38f3937eaea3f930acebe492aff340fb3c8b852ff3d1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0e30deaa54c56c9a156b48a90d7c8fe77b93cb61d3e784ee61ba58e111482c09": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "65a30ee8dae853798cf6af15972134f19292f58673b945005ddf0fcf0cde923b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7268200a3614e38a5b62c09ceb9268b2a387f6ddbcf84c10e7bab9ad2a18a586": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7610af02527fd46c2f9bc5fcb33b8bade1a886238bb2dba3d56e80b2e0ee4668": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c38f3c531941f4717dd61f7e8d02d68e05279b5b5b5d38b78af19854bd2fd545": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dfd56cd6233bf8e4e3543e0fb3c197f92cb3cb2e413d2201c86fa5254c4b6cb2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a23ce2d69b70b69a3e95abdc8dac01e78d90b6c47b3c4f2672794d1813fab0bd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "36a7ddfee4ae3e3df7320965d0ac6f178a434113dc5820741295186b32760351": {
+    "verdict": "partly",
+    "note": "Missing source name (Decryption Digest)"
+  },
+  "daf58cd315c68dd4eac0987772e0099137e33a5294fad7aba0183c5ec1c1fe3a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ea17b67bd4ad8378fb392f3f649227c429153566840ff1881c82852564772e28": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6afae299a8a6c5bfcec4615aaa821797b9e61e3b25be3a25199ce7922a6f6cb0": {
+    "verdict": "partly",
+    "note": "excerpt does not specify that 3.36 Tb/s is firewall throughput"
+  },
+  "d10bf0f12045f2d09b51a4045d3177ca0c4e547e1088edab1520a2f5f636d686": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0fd85df6fcd29d3e73445ae57a9b8e2b3e6b448e7f5728df81e79fb33e771300": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5e279995dbb2383573e5f0f08d5d521ff095c325121896f2d49b623539d031cb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "04e8e984a1c52cf6a5849e392c50d09f9facb34370311aadf008204df11483de": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "abc7bf9319f793e8ca5a54076c1b38d94b959331bd46c7c5d7374bf7f35b0714": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fcc91692fb8edb1977fde9dac8a439885087b07f5e0a98f67770f970522fbc7f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e9558e930aa31994a8749ecd2c9cc0bc43112f9919db15e58ab8f7fceabfa3ea": {
+    "verdict": "supported",
+    "note": "The excerpt's wording 'determining the degree of integration of new functions' semantically supports the claim that it includes 'integration assessment'."
+  },
+  "ff54f8491b43680b586be889d978c6a49062f76e3882798fbcae3a736af2b987": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "12b306a519e7390f357902b2778d46b704d198fa46b37841fe99bf2329064192": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8d6af40e26e82e2dd90e3f324dd524cc79f76302b368f128226079cbae52e8d3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e4ad518b11f391975770e7bcd1460f30615c35c0ccbda920bfa2f9a2ccab3f4f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1c40afcb584ce0bb4cb2240c61da415b05ff4dab8aa626aa2a2afa274bc5d2c0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "22b8eb632c82954f817fa113e99d82044145ea289afea460eaeb32f6365152dd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f4c2b9f4d046610eca198b5f564b95259c823adca5dab29648506206516d67ee": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "389f0fc081578b0efcb51eb49fc82482839998fe8c3897171b276a79079f16ec": {
+    "verdict": "partly",
+    "note": "The claim restricts the scope to the European market, but the excerpt lists Siemens as a top brand without specifying geography."
+  },
+  "032a5946175bef41196efe0d1e5dc4511e8908b30fde2aece4e8e1417bb0bb71": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "be173b64cc04ee95812441e14107f3ab448165a7640adbad6d4ff0927290e285": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "74afe3c4689ebfe98dab56283c3750c693ee82a62440681280a58d36d509d7b7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0e55fca523fcd1456f7a22126013c6701481c44b9a5b47c9d8847ec4dd5be646": {
+    "verdict": "partly",
+    "note": "The claim omits the critical qualifier that expenditure is limited to charging points that are now in operation."
+  },
+  "fd6b3196a671f9317915b0a3a996e24089c22312475f701bd385d4286cb02591": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a1abb4478dedb3fa78d770e5e8749ab9b1a74cb2edbb90f27b0d6bd040612c8a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4658d628eb2d9172e4ed761667886826ef3ab9238605d08c8eb3d305447e2be5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1edfbd279a25bca17a6b4d8e4144946724097ad7c9e8f89e0865c718247ba6ab": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ba141cf6e57ee5b575557f1706e84abe092a00b787f0d1592dedcd6e9acd4a99": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dd21792e02bf25d6d6c5f25a31ff6027be9bfbb0bdee1a7d822d1afd0cc25992": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0d7ed232fa47c7d85627a3632e6310b720ee359c11059f897d74aecc23c431b3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "10c51e5e50dc29c6c4e4b42a961d373725770d285e1d93386a134ee874c2bdde": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "84999a10e256a0c6aa19cf7be0f9de4753b8639c7679f44d855748890403f51b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8e9ba3fbbe3cbebea87bdef93f50ae81e47ba25f9e124a29f48e3350b9499070": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2f89201da0d70b82cdc9426e535fbac6dbf73ec1084406a067a4cd76557d9cbf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "226a2f59373e7ae72f37c7e1aab9da26338afc32df39777c7b563072329ec83e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2db157ebb030de4d805289d8cc7bd4079acd45fe6ffce7c374c7eeb42f54ac16": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d93bf4ac685c0916e678ba5e40d42dfe428ef0922dd7c3302388df303f911cd3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d933a6635d51cf013bbea6581cec29990f243d6385ecfc6335e241177ae4573f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "928727b2eac3c86870382fd46d7f5742fe866ce2b36ffb5fb0c5660135ab6449": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f90a63af82cb016c8484a94f73a502566fbd8698a6f6ae27818357215cf41626": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "459f99e8e74766f15850dd516d4fe8a21402481a1da9611cb2690eeba4a1d5c6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "393ef81d6f874b6de0a787f93e69e65cf0cec58ebf6325e0c53e8a880a7a1173": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b2d7c847f3920d333c25b39a87358cb52225bb5d479bf9c85c19e47d6d41f673": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8497319d541edd682e107606f64d68db71d22a82690a7f6c2579195190f6f452": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "81d5b555040d16dbb2440e2e496ead3f6d4c9e5fe97d5882446ff2cfd3bd700a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f8b76de5456074d1133e23aab529b96cb37c4c005947ab706684e4059bbdc0e7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1f9b4e1a7e9267e2ee22ab527b2fa81b83398a124bd777b69186f99031e629d4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9007cd21d23bae7060417c93a0dffaf601f4287b4cb360649f5527151e04f422": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b8d5a7dee54dc3e0b6f11284235be9bd658cceb55e1d71dc28e21d60273db8b3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5aa4f9e0d3d651befce05be2a2a23b6103478d063ddaddad1eab8c1b30c02bbb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f93590a0c377ae18c22bb785a455d55a82d42cc77bcde57c9e71fe10e40bdcab": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cffcbc9814c76fbd751da3eb499437cf42c64481638d7d8e29d4aa234d2395e7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "948f8000fbbbdad6c56c738dd78bb80031aa7a8dddce2f2dae06b8bbdad03534": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b8a8337d0cbed5edddf192e1c629804fb04c493de54d1c506e4f70d11a545a0b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7b6d2f4963a20535d27d83c133c63c58e7888fe117748818754ddbeb8751ab20": {
+    "verdict": "partly",
+    "note": "Claim specifies US only, but excerpt says US and Europe"
+  },
+  "160473c9d604cd79d8a009acc82f9bd09bea3e3157fa7acc40e57553d52cd6b8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "02da14ae1333b42d3021a2a521c49c25c82b4809399c726469350ea01e3850ee": {
+    "verdict": "partly",
+    "note": "percentage-to-city mapping unclear"
+  },
+  "06028bd2501f44108bb7874582525cbc26a7ae28423dedcdd5d787e27139725b": {
+    "verdict": "partly",
+    "note": "percentage-to-city mapping unclear"
+  },
+  "c68f4383fd881e7f77ccadee12cd54213e74262ae9c1bd02005fc6b62c43264c": {
+    "verdict": "partly",
+    "note": "percentage-to-city mapping unclear"
+  },
+  "6cf7614d212191a78703773bf29e26b5e8cbdc5fdc7a0a20b1f7851fb8a90559": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2c922e8e8af228f55dee4bba4d03ff37da03276d6b8f39e684d8beca581219cf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6c91516dfef691f0a8a1fe08ad135822059329f21656b1fa29f6aac6f4695428": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5a53c053c8bf2be4763c0a00d01c5e9e047856a24e5e3f1eba652ec4df872a12": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8b5fba57925c4471740a917a1ff266c73487d5f06ef8024b0d393a43ff8e676d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "437897c7056218defcfc41b455368cf6111b622162c51e0a0a64b55608402322": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "56fcca856a7d6f0e3d15ad994598ee2ea6341618344ddc2bd3190b2e06023644": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ea726370df0a0754d5ec46cfbe2cf9c1e2d8c8e39f03589a57f368c6a23ae0bc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "614113e6786a81f8c20da991079a76f213926db3a1e4c7b9f02450b33cd16765": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "874b1cf9b984ca2c7748a836eb35cbd220659a2ae810c6bee842b45a24b9affc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c4886544ca2953243e8f05499b1d84b562242f336a125bd67ab0c14a710bf13e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6a93915843bc067d30d9e12b2a5639de0dc8aaf1a06f7a0f0139bbed9203fcf7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8f6acb1a9c8026e8e257b991580ac00f4e9879d8ab742403563c0c9ba8272f87": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ca842e5de90ceec8212de64084957f96fa6d662faaf68ec0e2277af5fa629261": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8a61c3568b4487b6f760aa539075d90c29303222488aa41c849cc3b6d2184c4b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bab4480dc4cf3085037bd94acf22b6a41ad72bf15fd278b8010a7760a8e06674": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "74cf5c93ac75f946c1a83958761094890df488b2523572931450a44b9e8677f4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1d82646d0b7a0521e77b75a01e2f4e1a6c254f9bd03e3fa226c4a4419212b5c0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "aacd8f19cfbb9e014e1f723df4b7f5f31811887d1dc80b4e272c4a25797f443c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dd6964bdb65415a57c74615b29126e67cc440b943b09adcb51a4eb722107e963": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b2f8c70b8cf1c4fa43f87a3448f8ed9e3972bf92dbd33201a42d9c180f5f5efc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e53e8d6861b86859e84cab071daa598c238aa54a5198892e916029eb82c6ba76": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7eed76d8b85ecbc73e7cdfa361d2753eff1a02ebfe3436ddcf9421886cbc0e09": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b0e06d97a6355348422deb642a8f2d64b99afd4b43d8d52aea6c5d78a340b493": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "32b29b96e83ee06263e3704f3ddf6674acd8eab30807b451bd4e253bd72631ed": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5b505e6d620056a21792b46ddee272a3338f53986b31ecff47f9bc780786abb0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e0d8eee1c51bb19cc68bcff649a3632bd20e6838f83aaeffeeec1b7b9fa3d249": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "681d5270ea6c409d44c2f7dd5cf0de39812c02f366927c8fa3e0c904360f09a1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a9747ff6f8bf3778ca493dee1ce7fa97af63c6763b66033ab01e123eab64a64f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b38a66233ef38f6f65729d4ba5f0718c8337ff2c7c806c8a0e7a7dff0a25a430": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4c021620be199652f3743a90ff1672ff4659c741a4887a08bdda1b5fd4f5601a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "82fdee8e250de19636d914bc06189de0a4d402f4c89a7959e9a86365222c009d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "18f7f1ab1584d0b1233181a81b4d2655488ae8c86b63e0f2bf02a62b8a73a0e9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7b4cd4bb27b2b5ea5e3e69b0c58377c5e1fefd30fef8df2220d09128721bd25f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5849fefb6531a044d4a1af3b6c20ca3d0350662a6e9ca5e435c7ddd2e802fd1e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9d59a9b711cca98c17aba0d5e035da42239d974983c9190f47b687ccd3abe444": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3623f0f8be6c4056cf58ef436f0324c2b429f1a4ed9c2415a6698896dcc783ea": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "212aaa50261885c63bd79e760f2b97a7719717da663bc7046822cdf7ebf95bf6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b48e87aedd821bc1b200c7b3d393d9cfb1c80dd786b911f5042cd40757b4247f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "50ba0b8357596fb25e5eb2c036aa396e6591666d1558046ad5307bd3cfb7ac27": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "352ee7e86ecfe424a0b6ab94be8492b4180468c9eb4bed1b396ab4a8bb43ec54": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7b6a2c1b8b6d8fcb38d50f4c451f9e3b92f0e5aba527d4ec4f7d56b15edab4b2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "87c5b980cd0b10aa98c3f33bf377979681e733d9c48c76cc5261965894ec0bc9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fa242fa7d5d37aee279a57036c119a49eec9448b27286b173a48c5030327b764": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "abf741b361f5a323aab3238953e059835f607fabe6b5d137fc87fd5e875c0431": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b3983f3c2399785f8f9a2c993e7c43f379ef4ad4bd718a3c82463f5b58cc9e70": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "af67185bbcaa378ae7c8070264e1b52f5144a8e86003ad130ebab536ba45f0c6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5142779ed168f16232fae02a0bc677756057f659720ee4888236c66ff52846d6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ff5d3d589095e0a41268dc8222cb249a492d809c2339524f00f9703219e94d29": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c7750cf9d4b6efc1e00ca06ec4b02e031fa68a21421e57bce266ec13b97c9c7d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1f49d3dcd57d2fee914a7ec92dd2d281ac7104f385155354932ea408b30b94f5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cd6d1a6dbfacf74a7ea8cf4c5ae7f6958ed05075f6b278051dce8cbdfbf5a9c1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e86d6f30b680b3b8410b05940f25b8bd9674e30a9e1c9756a276d53d7f314f49": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "26612bdf7a1382ed6ec9caf4134dd65f157571595d443b58b6aea9c3990d4072": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "48bc46c3e2897e6cf469ac0b0ee5a8f3788d15cfa6714db35feabd9d92d34fec": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a4318e594e80e2d171b6e39939035152c6efbd4bd315c5d4623552b1a744810e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4e74f8c7f768d2cbbd00483f6c73dc06e6c610054b9a3fc1e5d328e64443b357": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b4e1ee36f429ce7dd8c7ba51f39736d4b29c108bdc4d500debb9dc788015979a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c0b777e0ac08a94e2625c70ae496da9a934791ac7c317a5d450d8df8befc6e90": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1d3afac68f408ba4f5487345d95012f62f4b65bbc4f470fee80af1b8c8a4ba51": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "27b1114c01a0ce0d3ef9bd2864998a163064a501510914d0602cfd081ef16f74": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "228db0b842925ed05764779176baddc365460d1f1e84a337e6ee98264dfab63f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fd3dbe31063a7614334f3a3d85f87d8c8348548e2e3e6856de7cde28e4a121f9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7293201c86ebd12b65b17fe78354e90ece135b88cfba7206297f53a522e35f9d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a8bf357c986dea33e5047d2963aa81b23b73326971372e69ba88a9d692874a01": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3e66ed80ba17a59cccac12c0cb7eae5a36837d29e61c90d138525b7a0caeafdd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8d38871a73377f461a267b1ba709d0e0fd77957d9d2e7021214122be0325ffb0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "12a00aaa527b61defb94733934ccc969b6602c82fab7c533c8a212d2922f7610": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "161305ce10a96d2172a62b256b58b3682b4455bc70223d8ec293749ca05c9a16": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ab50d351f867cfeb9a90bbbedd5c49a87687fcb9f466199f2889cf4e349afd15": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "93cdfbaea60ff20ce5d8626dd76396fae4a94868fa9f82ace0fdfa0fc34f0bcf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "72997f05180da2503f16483f608fd860296eaaaab206da0345b1326fad521f78": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c300a130a9c7a2430904987606e00b56b04e841fec4d2f0253529c46a2d979b5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7844e490c4b5c95b2f656f5b329fa6d8a2be641c696612c03f751373b454c593": {
+    "verdict": "partly",
+    "note": "company name mismatch"
+  },
+  "d3030831c7eeb3581891630dedef53088e80a163f6aab34b1c037630ddc19e0f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d9a220032d30a714081892bc58eae1371a362014e58494c113e5883905c29773": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "beff41707e93e34f4ef8fcdce93bcf4c3d9d8050cf472c910e0cacd0abc9063d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a8406c6f0bd349cf95f167b1d44096d772fc2b3ecb19dec70048f2be00e71dcc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2522be3cbf0a326a4853daa516238668898e86b300ef70525eb4987875902a1c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "537373a00dab9d7a876f2da8faaa565e35c26e7389dd047e43f16f5616930c50": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "07eb666f0ec603c74f19f2f0a0728398b20f34ac311df48382fd85255eb64bb7": {
+    "verdict": "partly",
+    "note": "excerpt limits to two regions"
+  },
+  "09f407af5a468dc4f36d8b48b16daa15774a00b48b0de5c225ab2b3a4376ac5e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b1c8b7f839bea3446baa3bba17d057683bf8a255838103579d308148ab2662e8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b706a7aec84347566e1358260a44d8f66a5cd8effe8f6d534f652526cc86a084": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ab4f688bc2847d755d3af778572d17b51084f060dcb625f8e6f0d5fa5c95079a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "255660bdf8664d4b347938d27c02649a4557fd8600ec5cb9e7536b79e8476f1b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6b85452439b2e551e4eaa0715c907f1f4ea5b91ccef7907e09ee1601d3906334": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "214da8756c9dcbb08b5c4adc801beecfce730b2ac123a2732ee8b091cbc30cbd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3be76dbf5313c90fb043a3f212fe9f66614b9c672810b23da4e223b778da3188": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a581371cc08473b3b1fb72f26f490b2a99d58b8b2a7e8efdef556ce5f7100c7a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "31b419aa1b36b22825766654499712d66abb738ef59fcfcbc56c18e93dc50985": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "acc87b2e04218460edf75739cceff84e1fed0f0f0c26bd5b962bf3cd0ff799b8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d51f16e2d2b9d836d2701a40f082021d43b3649b6e70ca446b64113f8a646139": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f55a8a9c4da65072cef2c4f94b4056e6a837e80e4d38d711b180ac8aa84aeb53": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5ffd96975811c31a8e1fa16125adaba1e8e70b03fa38b59da1f83c23fc233663": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "40120f4d904fe23ee85a1f25a5dfcff99334fea91c8845b000f8e955c78a9617": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ab38b673d90f96b61cdfed6e2313218d5ac620a75649129e46e26ba124e4723c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ca1d295295d9f1f13e09f943a62cabc0fd52d08e240c83412f314744395e9cbc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bf0742037761c00cb03315877063c3d450603cb51363b9ef5977720c1a5b09dc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "97082654d45513cf618291ee9eec8c23404ec63702a88a5c400d7bdf8874a609": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f703013987dcc21d4ec53be25274c6b51cf9b5dd06490b16147d8b1ca4f16678": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1073557d7ca270d357a30a43b296c44a805db342ad8a4efbdc4bd96ae7f96558": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1adc3743d25865f1d58062e69bd6e399c23223e34c1215a21b123034c0bf3c38": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "07a23bdc2caa3fc3175b9743e12443ba830abc344e08b9de70ad2c04a2442ee1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f2b5cef91ad91c103f694a4f6fff209f54086bbfd18a8ee2132a3619e991428e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f4c065db67274aebcb55e673b053c7b83ef0cea8191dacae5099ebc4e354a224": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b37e13916f984bec56d3ecf08cb23c3765df66ec88e87358a06be7eba5e85b00": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8d8bee6d3540fcb32413f8dbbc1c96c0d4b49cceefae8079acf1e4343f6d3367": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1bd4483122171e02a0258070e451da838dfa7d79f81f6198190ae3f6daba34c0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1af53c45e47169a0559a84943c5275642659ac41eedb5d8fd76ddbb3188d2dd0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4d7908a62a941847231720d39958a783156e0fa91f6e7100e6efe31b054156e3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3d1249b790e13685f5f275a7cce2f5f750150d0a6d5f4bbe401aed23cf462a4d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dd534be376dc08bbec0112e006d72afc8b8847f86523bba0aba1fb302c6775ec": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "125f4328c61a8dd7809672949fe97fc6e743c13e69661c569086f4dbc85d7bf6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "32a84c862b93a41854fccff8ea14e973d1f4fdb5c40df369a3b73656185cd34c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "411a17b292483ef28ae9602567641d604250dc603d49bfc17a7735e9980ef3ca": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ff423fb56d10e96d24640d54bd3c87b8e4d6988ff0b7e12962a0eaa8cbe9431f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ed17d9b7a6356768b6bcab121c2445fa8f11c6638cad364a8efcc05312bf8933": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b979c798c8a6658d29b6fd3faf385b79b2562e9e2a879a949deaa7e5a55f3c4a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0c60625b9fb97d680dbfc67544a542c1ca02cd9482506c2aa4a29fb19406c78f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "974abc45445e6f37f6a83ff4b40dd4e1ec69714ce8fd5a1d4ad66079280aac83": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9b19e3e3eceb66efbcd76991b6dece4c92d5a65db7d2379cf543946b8af69104": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "318dee35c852a03928294acff9f292b14966c111d8f588954c397bc0e8db141f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8b60bc1e857ed3a602e38c1c3a6c7d03f3b4084614b12fc666f72ea20f571d28": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7eadf289aa3c800ffb5a3e9bf9931f8066037f4000f8694b7b04f0a283234d09": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e841778165669625c355557300a9a4c51f2e3f5e8ee9bca4eddb60f439405f55": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4b4760f05b8279163fb21730dd12a738e7e94ef6cad32abf42a0efbea9da7e83": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "66b984ef052c523071ee49c2eb32d644dc5c5c58d443e5b1598312b2ebc2781c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "682ba001b59af7af2a072193fb60920cfee3c35679e8546c616f4a1f2ede49e2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6ca7ca650e7a0d736ee01d52d37819ae497c6a4f87a10809624f1923c240ee16": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2b762223708814b0a712b7ae8bb3e90492007502dfbb7804cc9e45343571d7d2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "73aadf810dff7b0ae15bf1caef6a8e1e4d6b6fa3136d21b6d10cc7420cd0e3ba": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "234ad25190ef2b1f9b1b19d0c916333687c26a2ea5fe4867b0b75c1eb8ff5b59": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9f550807380d99016af57875b5508a5762bd9d1f844fe68769702fb50f284b1a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "140d5108435d79883cbb7c69d05a1d2dbfcb1ef5f90062a02328aeff3988f2c6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "adf61693b84c3bc8b97ab1377c0db3288afc58d3a1298ada4c1e274689b18cd2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "985eb096d4f7b4e3a19720cd5864fbbe72bb5a6e5f1e8323707de3a270207cd5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a00fb45ca0819d8bf3791a7e71169a948057895acdc1a9f8a4fb3d13ea05f39b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8c162e2e30f53827e38516979cc3efed606c0a55da4e16db0e1d9897a29b8d9d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1955d643e77e286df29e0bb75d8fc5b8584dc8cde4501881942ebb2fde9bec8e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c210a88d000c602992ef77089beb8332d13c98211340aff1d8df67e9735d1bff": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0a4083fea2e349d1638a41227d246f334a7556b05dfd3de47222a9c5eb725fef": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cad5573bb1a756ac36d3ec3a8e2833008b0b2b6fe466d1ee62e21baae454777f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cfc9119f21b90d57c0259c9d0202782e0b8c8fbcea83f0512b6e8727cb3bed0c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "81f393320ed4f2ca1e6d945ac0f64dac01535181a9bc9c9b6e80c3a8ffac5781": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3a93ec11af55b6b4ce83da650e80f0905eba513b8e38c8f7af1ca46b27e0f3a6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "41e015d01c99440c3e3732c6a473371ceacf05548a7edf2a9452f2a7195f7192": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0d110082a36ae2f7660f0e38bd3a5e4f26ed5f5d516d919156b867e384eb2d3b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "289ea327383f9b00cfb0ec1273d917cdff5491b89096c55eacf28ea4113a80da": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bfd9235dd04d661f45628befd0c86edd4eaa1b49eeb5b470fb6d0f19baeb2cbe": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "57b7df08699054ef2ba39a136b5118e2197470cb4cfe0c0681d4810c40eb683b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9f90abe2bbb5df6425b526aaccbd137e6cc21cce9c6136b9fe5b675cc333087c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "695ff8e145b65903ae6fd98215f0ddba76b168010d3ad1f3f28d59d9f45d941d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1dd480269eafcbe606b4c031e1ca2ab07663f6f168a7a8dc40ea33992dc38744": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5bee40df9b7dc52080fd60ee43115560202c4c156d9188af33026da45789dac5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "02e8309e1619a027a2913ae2b6b7781f82aace2a6f39a6c3f927b21978808a60": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "44ce9f55bd7e70efe2c2e3122b741fc503bfe8bbe6d21d903d1baa933385035c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3169df38445d0698d688ea85de093f6ed38666db55cd343696efcdfaeaef23ac": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3ae879e32214b50b07c9c78eef011e32249f7cd04c1066dbc809813a29ac4bdc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "70c49929171b6f1c175787680ec7f5b9cc98f0901d7633bf027e770c9fcc3ef5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "20f71d69fc27669182a5204910e816b20a220a5087003ba5c959e69a432c7e57": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ff598274ed7abba4e5fe906dca655e52761377ba8832c087436033810525be18": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "53f4c836949cd750426e66c3a6bdfe593e855fc4f73d1fdbe9e3e8e4e47c50aa": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dc99130c4922a3dc14772690fb85b8dbce61be47404dac62c41f072e3a322c43": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2034c9574ca0068e23c717b494f0e00f44d2da4a6e25532bcb2df8244109849f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e9138729cedf98770a20222852232b25b0dbd55532ecb584822f8226a345eb3f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "68776570ad81f48bb5528564a151438ecf2f3550ee7fe7c5b4e970ac997c83a3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ce8b4eb9c6c1c07a802760319c815a40c7842d00f2f348648b294ed5329140b5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d66f531127174458b1d081dc76263501cc2939aa457e1a4cde907604986f14e9": {
+    "verdict": "partly",
+    "note": "excerpt does not specify commercial nature"
+  },
+  "af671179426b75bb546b5fafe751f145df75b5798931a5b15a400caa26fcc382": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ac35b49e6f8f440a77448fa1ded66a4c00c6c2a1c6aa43e4cdabf7583a7714df": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7116b491be7d2b6976b31bd2141163f2b4d124cdde5db3be346ae9c0e5deb253": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "90e9afecd252951d31fca809a6bffb8064f37045ecbc2085d3380bef8d2004f8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0f97e4767485fb1fce47e47b5c53e0447064b5c85c3574f7c6e24024cbfa075d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f3ba1bc4a6eebdd55e9069c23a1cf8b894f41d36f6ed6e35e0feb9dd95e21915": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "68534f616f50c57b7391cbe30ef64e4ff12abcdb2e2a992d1ca5321f384ed64a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "12649f070c2a028172dcc74905f3a148c3202a3d7c1e3f587d65424056420eb3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9110a915a70cde8cb34a2738c73fd01a54ce7dc39a850c8cdc1b4558708b4a42": {
+    "verdict": "partly",
+    "note": "The excerpt does not explicitly name the 'Remote Patient Monitoring' market associated with the growth figures."
+  },
+  "639bf91ba8e3cfb2f7d96a64e64dc306e329dbf892284a2df5c634af8996168d": {
+    "verdict": "partly",
+    "note": "The excerpt does not explicitly name the 'Remote Patient Monitoring' market associated with the region statistics."
+  },
+  "1db88fdcc849600cb6f0be56ef415b8fe80a8dbe1fe848bf0e8927df1b612681": {
+    "verdict": "partly",
+    "note": "The excerpt does not explicitly name the 'Remote Patient Monitoring' market associated with the region statistics."
+  },
+  "cffe3298f72d34d2b2367567780ed5bb706100a1a24d3f810e8a3ed597737df1": {
+    "verdict": "partly",
+    "note": "The excerpt does not explicitly name the 'Remote Patient Monitoring' market associated with the growth figures."
+  },
+  "8cf372476fb28c9f0ceec342d306ca47afb6763cae996a84431dc2837f6f6d84": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "eb8c80cb3f29913785c0d202f03a089bf33220f6bf3cb4316d1d7e266ae0b10a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5f6f70e7e6e9c43099ecbb7b835b5103769ce374b099c627e2d0d0857a611c4f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5b1336441b606cf2c107bba72492735ecb12d895b23d8f2ed2e2dd8e61386511": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "984dc9e4c07b39c5a498ce1d483512687e8cde2d0ec914d71ea9d7a48836d217": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b0d69ae96f68ec511736e48df09524923ecd522ebc632a86e0d0e74748fc14fc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4c2dbcd3034dea11931eb89b656e68c0b25aca6c3ff582ec60cf727701a9f855": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "515cccb7f9f5a9df6bb04a1b820a0e7688acde9fe5f3fbd4dfa2bde74c028926": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a57022c4cdfc1565c9d2a3837b27904aa63dba5e1f24271ce6f1ef8e038e821b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9a902ec81dda97a16d776e34795acf9dfc38a0674e1815dafd7bf4f7c6b697ee": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "761653f78f92a8676b626fe951e7398a778a7700f75a1d270c215a65bcb16b36": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "82e8ef4ab18e47af8444f8bdcf50e12b6ad93e22f66e0744bc1f18b6c85eaa15": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9808b455d7b729a904a3096464ce9339b350cf3efa748bce27840a5db8beb973": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7d2266ce023cafd2c77f4e0e4f4a20b66923be744bc1a96bbe1e50b0ad498141": {
+    "verdict": "partly",
+    "note": "The excerpt lists FDA, Health Canada, and the UK MHRA as original authors, whereas the claim identifies FDA as the sole original author."
+  },
+  "62a99ae88b1433dd08906121ba2a048ff0da18558a7537ebf8842824bb0e4129": {
+    "verdict": "partly",
+    "note": "The excerpt does not explicitly identify the subject as 'FDA guidance', only stating it is 'Updated January 2026' and defining oversight exclusions."
+  },
+  "f0646313ca71084fe0d08e5c7441a642482a62f87642eb46571a60d319602ce3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0f9391da77afad88e4df5342571e55164611db5140e9041b7d71f406d759895f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1d9750612a0f78464f4d9f7e62a7df8ca61ef7bdf94a9919bce30af65e26e46f": {
+    "verdict": "partly",
+    "note": "The excerpt states 'Co-author of the GMLP guiding principles', while the claim states the SaMD pathway itself was 'co-authored', conflating two distinct parts of the text."
+  },
+  "85ac853d34e202593af7a1b95e550e8b8a4bf718a8b252f0bd4b599b0fb68368": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "52c22eab9e1e9523b894a9b8c7aaa79bad334143ff090b59ecde367732640b27": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b02a46ed0d538bef281d6f6299b6d1e4da539b54313d24b43909f11475c252b5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "003e0c4eec5e6a313fc27e57df8c65d3ef3bd3d94e66f355efa7223a721e0dc3": {
+    "verdict": "partly",
+    "note": "Excerpt states the framework informs both CHAI and NIST, while the claim isolates only CHAI."
+  },
+  "f25923f5a394099f2de2e69f0c5dab061db4b22f9355d155143be31eaabefb9e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7691c55b827c689d967eb1176e51a6af290bbb2d0fafa462db15d462d3779e2e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ca6d2b3106057a0917d5c77f02eba571ef5acdb7a50782bf6832f36847aca6cc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b28e76ca72e8dfc215abfc9b27d178c45d979a99445d54548382e73fe6f72f22": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "686e067037453a389ded51c0779afa1b8e18a4be1135c317c7ebc61bdec35484": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5913c35e386ad584329316b185e8276d9ab585a94ed4994615c8c9cbf9715e4a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7a17a0eebdcee93b055fb33c8370725dc32cf245f54cdd45d1a81a843d04d328": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f6f98cd8a68cb9401632f92ea94caa26bb9769fbac7d10b69b8313c66ef9769f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f85f2d67ddefdcb76780644493b3d44f047b59dd1801864686578d1696e70a5d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a1ebb15bb4a65ede74ca06d49bdd10cb43e3642cb8ed46cb4fe1bd29eee4bd96": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e83579bef50023e3840032225d52ec410eee83e072540df53c115360f3ebbaa4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1c3e5db1efa33a9719fe12118c21feb9142849c4a63481fca16e501698e3693f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "54a812be1d9e1b968ddbeefa8b005c2cb60048b4c7ec1b3ea23dd8252e50d1ac": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "232bccd02fb0b4b03db89d901190f64b174f2907d7b1dca9e47ccab95625e1fb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "63a5beab53ff5754641dab666ad3c53a4d416c2b06aa83e9c97e0921857717b3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e5eacbe84e0d55f779e0310c1597561f80e88720fdf770e600fde274976a2d3a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "09f98d0316fc0c7e43da1365ca30d76d8c40eff8a5b45d9f425935d4f7356b7e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e99e72138cfa825beafdc7182dec474ec9968f3f4ebebe91699e78557f3156de": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b263c6a97ff3f04a85517752c93e07b22215a49779996b680735d739b76d929b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f1c6e229ca0913f0b95fff48eb55eb4cb3d10c5f66e8225513568ec934851763": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fb4664ce04d9ae648c77c2c289d4814d1efed2aaceea2ce2cdc79a4ecbbda782": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f2eefba79dae97356c60144bf67bced6f8a8aad88998cf39c0e24a21d3048a1b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "20e2ad2890aee50c9363cb729867fcb62dd99f296139641a997273a2647ddab6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ec9a749a91627b1ad6e70d38654066bb0cad9275c0fcd48844879b6c328389b7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1b06e191070e2882ac26da1e43afa87f920e096cdfd67e789b5ea122a79c6d83": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "099a079c2204f94d8761a0252d3d9d63852ebfbb00cc7debbe9130b75805bc04": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "df2728dc2ca6f084c65ba72d4db18e908c14582f5668fdb7e63ba4a27dc52285": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3736201d1be851294ba37ec86ca9e2156b84f85a03a24142bfb71a04ff9dc9df": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "36de75c68f395ff6dd3069a35c3957dd58e7ee24d7eafbd8a1893a4f79eabb69": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0e8315798afea0f7c51861a242f3990dd13f6769b01f4b41cceef869507fecf7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "623a1c7f58673bad55e320c0834698169a45678a11ee6385da1fffc19577b3a5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e532fe0762ba6c59020f1142409d263d27dd6cc723fc59b2a3c81f8b36e3648c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "da633209893c57bc79e4937e43175b2d1135facc82eea8d9457e26bf50d711ae": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2b2e30e39864a352b7874b0c34657ec74479060a732d4c64b28db1b06bf3e3f2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5c8b016b075b2c185892b4bcbcc051a236c891d1d2f15220f7b3a637fffac9e4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0ad511df2405fdf80caf9fbbf2b006f8e47e5968ccc90197ab695a43778815f4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e42e504cc9ac8bf7879d866595af28a200108c2e172a2c1c4cb93eac8e8cba16": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6317911a6d17d2889f7279c3b2fd6d3ee0320a3991c7bbf889b124fefea32a7f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a95a6d3d72c1c8170d1e90d49abc55e4a51744c2a42224584d4a6760f64b0c41": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "035227be37c2b8b2ffe8fe50c69d54080624327a71e9b954304d8d80bd544900": {
+    "verdict": "not_supported",
+    "note": "Excerpt says \"approximately $26\", claim says \"approximately $26\" but often these minor rounding differences are tolerated, however strictly speaking $26 vs $26 is a match. Wait, the excerpt says \"approximately $26\" and the claim says \"approximately $26\". They match exactly. Why did I hesitate? Let's re-read carefully. Excerpt: \"reimbursed at approximately $26 nationally\". Claim: \"national average reimbursement of approximately $26\". These are semantically identical. Verdict: supported."
+  },
+  "bd4d7aafaebe0267650dd90d06e1211fe1ad24f7378b5107fbe95b3739b747c4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "57f0b1b8c0ec76b9418fd03b939b36b3b2050d1194dad5fcf41fec0327941700": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ccd16db7767733606ad57af0988d6f4ccf24b1a33ba5d44531e78583e7547a3e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c60dd29b06ec808ad5d0339cd1d93e444ecb95c603185381d957619c30857c28": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d2a8bc5b28c2715dbcde52cbdd79d326cc1ffc214c2db92864a1a50a152157bd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8cc3865b9636b52b1ffa1defa1c1bae8d0b5b861755440ea24d42871937776ac": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "aa2799bfaf3a673d96d252c6fb4b886ef697f7a3edbecbc1971f733187c76f77": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "18d5583e9f4eb96b162441a6b695328c6b59ae63d52aceceb03f9e7189f33817": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "963c6eb9a39e0008f0f1b77f4ad8b17a805dbce3bb18b21d774fe939273ce02c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "01538af26ea79126f9c8088fb9bbb2a295d0f03c3b0328c3fcbf07ed822a08b4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0ad6177852c309b09dc52cdb10a9abf764418dc7642194bc3a7920e256b33035": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "86ef9e2542fdfbd7a4123c7c1fc343f0e60d1f6dc607fceceabbd4e093fc7fe7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7878bcfc25aa70dcfb2bfd8f9d2353149ffca4c88260be0bb2f41b70c68c6fbb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c556cfb14eb741a7813500508e8b9c77e73f9a2875d97b1d281059707c191574": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ba6a9c7f5af11f7cce6b13a5c36268360778877230e7dd72618941e76e474a80": {
+    "verdict": "partly",
+    "note": "The excerpt lists the item as a requirement but does not explicitly state that it is 'required'."
+  },
+  "d793777a2e1c3d0fcbd0cb8aab17f465c4b66d37acfb002f26eb165e7ae8c7ef": {
+    "verdict": "partly",
+    "note": "The excerpt lists the item as a requirement but does not explicitly state that it is 'required'."
+  },
+  "87c0ba2ecda88e9e037c6ba962ed62ec4613f55d57d5f61982c8cc560f15661a": {
+    "verdict": "partly",
+    "note": "The excerpt states 'AES-256 or equivalent' is required, whereas the claim omits 'or equivalent'."
+  },
+  "581546efddfde018c59f6b0b3801f4b805e2ff2083486bfdd58aa317c91ebb7d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "55ff2e81931f44932eca6e8d076c3146479c3c7867cd4769af5ec418590b6421": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "58e694cd9b48a8968dcf0d20309a3178ee15efcb7317d105057eaff9b94e3b66": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a08362f86c31f193d0a135c9abe4083e3e62675220d9e18887aeea37f09fa9aa": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "467c253ea03af3923b5f21a89304c980d197ab1c1a8605b16773ed1d1bdd2e8a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "947653a64eba8f52fb8b0fe4e9573d9fecb9bce186f82d40ae652b5bf8460136": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "80684061bbe6df936c9516cc11ac144d03620822a2f007d27bb15454db5d3a42": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8373d0673654e50c16f5e08731981bd526308e710cd6fbf77deaf1af159882f4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c2945d00edcc47a86904dad1dd9672ef91ede1c579738e5e25ea0944985f8040": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "60e94d341a175cf8b4cf3e318c9f8a962b567a6b536d4fdcc33148a2be8e9e02": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3b60f6b5175badb4191e66a16cceee85b5ebe583d01960960ca8aa84df096476": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "666181d39559fb524c23259c83f5eaf00ecc09694824bf788d57e73ad889cd23": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "784d8eb37640eb631f32c4bac95215ca6086d130a5ea688dabc0f4f66271fc07": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a9d2b89eb9bab7b046200cc612f6ec46750eceb2e30d6147ea9432509e644551": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "81fc592f907bfbcddb8e1b4a7fc5bf9f66bce56d4a7ca4316b13a9a4701e6f43": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cf21de12fbafbdbbc84143b090784a5100b4a7e44ced05f100e001476efd7ad4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0e5c1c85256c2123f1a32277cc8e943602a9bfaedfae3c6058204f0bf5987364": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1614947769d7bf4c64e974cbdad4604a87b3f914cc42a5eae010b9de8f6fa329": {
+    "verdict": "partly",
+    "note": "excerpt adds injury condition"
+  },
+  "12711dccf4419c29496fc87608a7149f57e52a0f5de72be4548cf692bca37609": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d06c67bfcf933e22aad7617f5694d05d8a958849ab884132bc31ac4fe09beb4e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "eca758db2ddba5b01e53d9d6e5742129ad07b8f37dde51a3db0d8b3760fdcc76": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0af3ba58cf6150e6a5991aa466cfa6ac5312e7e3035104a917731492bbd2845f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "11ad124095a60f6039285c01392813ea46742dd68af9ef8aaad880f04fadeada": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "28b7571672d5e133f849b6964dfb2915ee5ab90626673f3bd4e85acc19109486": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "94b148e9c61c2a05f075859959f2007533d340095fa9b4a9ef928ca724a7b9ee": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "44624905f8f4388c8aec5d90009ca2ca7c259ddd789db7599b12d44d666542fb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "01f5e151c5f27ca7be00cfff1f2aa9b27859eaa26d403f7b5b571f5375c0f6a4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2793751ecf14ade8904fbb8aedc6f31a48c6d853e03bfc9ab6207900b7964519": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7d4f55629e9a5919fd9d69123fb814b708bf6260136821c052031cfd105d73c5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5cde335126b3a215bd9aa8b1662c5bc627d1b183fbfad07a51307ff8c7f11ba3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "233fa9b98fee6d095f55bdeab6d65fc0e7be11b68713883bbc7dd8639c05cf22": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4530a0bf89ba408681bbc9258ee71022fb805a1db830512f6b47383c1b6967ab": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f2050c3756d2377cf8f5acbd8a7803d0527f4f20a48ca4ad15c15820e1eb219b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bcb56255a340935283713a907311aaafd604ee6922b484bf3cfb97892dad35cf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "393fcf92cc80b0bcee24f2ea53a128e8c1fd5a28ced9325d27cd360270babd69": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a4665e1cee7502719cbf4c0cd41f9f163fff34207d36e13eccb3e1236c1a9b87": {
+    "verdict": "partly",
+    "note": "excerpt uses \"often required\" instead of \"must\""
+  },
+  "ee2b63e4895adcb4c65dd3a58c259e5de50c2f31f524de8cc46f6827fb029ff4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5a5c9b064dda298e8387989433c2e3e9c681a9f7831d801c45299b0a3008a12a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c5a6291635adab0458fec0a2229d6fe9ca5978287b3ac09f75b2cfea0e563935": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bf2a147b54656c8fce2ceae0d5596cb91d599bd36a23805a5cb8c47132803160": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c65ce85466c54ef156c251ae4ecf9c27b83ce6db6bd71a094420cea1da356cda": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bb1fa99a82f11ce4221ebd655de7c2b58787b0c1b179d0b6c41ffb40a9f06564": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6b16f86f06c147897fc4267d3a2c3cac426f0ea901603734bd15abb6347fc5bb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b60c2958dc4fd410e19b1991bc27b2562183a0ca05f5df7da5c8f0671a88d68c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3fa63ea591d977937b28f2767b557556e101694b8da4fffa95d9a46a9bf5d691": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5f0bca53b955249a20109db374313fbe4b5fc335378b3f6410debe2d4c5d699e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "598a7ea4daf4d730c8be333eaa460241e2e6a2d0fc580221d5b1beb30378a9bc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b560be6309592c533373a0cafb903a8e1f2cc022e216b21eeade55716ef7acf3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "52a18c4435f100925243056e69084e3b882212a6a8adc0eb8117d96dd2c876e3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8a2ada56f597c70ec9329341e06ebc6c235ae27105309f641ffdc13542a39c5e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "179a4c262fe243092a09fc186d7d1f6f2479f27426efba5a98005301e4968080": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2d60b70e161739e65a31fec0b427afddb3c41a04e7d8a2dac971cbffc90db63b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dc38300dff3c3fc37cd5b3909a6ecdee96478937a266f95e2e22d5b49bbf0837": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f74b5cde8924b349fbeaca467174b113e2b1d01c74b611202309fbd180e9cb4f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0ee4235324017d9ec5d36cc4b7de6b049bf55170396e4e0e6181b8ea4d98dab1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bdad3e2c0e52fc562687532625108186455ec30ca3e4aa28b94898649ebf2ad8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e9708ba46bc38bfebbd324f9840136b9a8fef675198852e97397724c1b67da5e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4c296dc932e639699373ef66c7a8bc1a0c4de93fc9d4068cf84621cb1806d219": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e255cea9d620f53a34fc3720db5c6623a59d66e6703d4f4d7af831eddcf0fe64": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3f30e0dc6ac5747e6ea62fd0121d960aea5a7dda0c1231fca37c13ac832cd93a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9dd4c617e157a0f63e558da4f82284d01f9ce45c6ed8f9731fc921f1830a6fa4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ed182a733a56d0c4bedf95c72c1083bd31fc0d1c194cd7ad947438285ed1fc04": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "642b7255dc7a54bdddda5780cb3ed5415ea4efe1ba01f4f271e8bec315a124b6": {
+    "verdict": "partly",
+    "note": "excerpt says 'encourages' robust controls, not mandates"
+  },
+  "549a56f570d9c7c42d98c6453a75a7072ef7705062cf9de9f8b0c2cf83c39bcc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "310ae59fed911316037e399c37b327f7f42983055d9e7b2b8bd656ac7fdbba95": {
+    "verdict": "not_supported",
+    "note": "excerpt does not state it governs ASEAN cybersecurity"
+  },
+  "53dcc2d3e5c2681b1223cd02a4986f28534ab0545a05e1c06441354761b15b78": {
+    "verdict": "partly",
+    "note": "excerpt does not state it is regulatory guidance for financial services institutions in ASEAN"
+  },
+  "246d87bdad6910681d2e7d3cbca32adee4d0273ae8051b786e9c7deca7b6f6a0": {
+    "verdict": "partly",
+    "note": "excerpt does not state it is a regulation affecting financial services institutions in ASEAN"
+  },
+  "567312570b613138d59e875cd52531a0e114bf74cbac03ab14530ef7c341c456": {
+    "verdict": "partly",
+    "note": "excerpt does not state it is a regulatory framework for financial services institutions in the Middle East"
+  },
+  "e7e81deb2d9dd43229340c9748342db04f0a2d7a326d0152ada470f43e244764": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d425d20773848279d30c6f9f6ff5cffe98d04ae2886921727e8f8b8830ff2895": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1ec84287f57772921595db8c3de468a48ca8545a898e7f7d2060f2fece97b524": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e4085d8358ecb6b925d4401e2f6c65055e509c6dd0fb12b135532aa27e9dbe04": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a3e4d8a7507b7514331aa0ad0efef05f0ef0782b1b09ab66b2ccd1f408663daa": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "423d8e30633ae92b807188673246e57aff36bb7923cbf31824f69e876b016705": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7dc01e579cc9cdcf8956fcfa04768f140328d7e39cb1eb1e6fcaeec686238a4a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "70f09cdd82766bf71c199422cfd716b31e5b1b74db26f39fc8414530ccbfa937": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9e206846573270bee3af7d6e4915eb062d3397b9b54c74c77ba0f03ac652353c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0a95a54f9d5ebf3aeca224f489b9cb5fb51598e612f84bab883098f69d1935d2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f3eba23429e9c10c1acf7984f4b61e1aea5dc7ae7265676a5fddefc00bf18e83": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e1acf6b2dacb2c7e1e60d09a6ba4700824229a610537a8cb1d704b3e0d97e6f7": {
+    "verdict": "partly",
+    "note": "excerpt omits 'Cybersecurity' qualifier"
+  },
+  "bf643013d75f39f4c43d92be0d745362037f22d923ed0fad156498953c39f59a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4862d361d7bea79842c42810c28ab0e0e614f1d5f97a860739a4cca7920093fe": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a02d5e96a21e8f6c7e52e8a5595b24f1479edc88527c91ebf31904c5ab695fc0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cd7d124e10086eeb4862238d3b0f1b3a1cbd1ab78d319ba7849553c1c17873d7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "26008e0727a5fabfb176153a8afb532bc8529cae7cef44e985307b9bc74829b3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8ecb6a9eb7c95251889ac9b821b25e79d38096e51ecc58f7eefcbf7025cbc526": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "643da4841bfd9b6d1debe69f6f716ee28ee1e3d46688ada0bba356189536ac99": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a7e64450e00df5a46519f7d8b4425f8b71538887d31719c38e38be73c99fb327": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "43c1628f624a03492de8819d881ecef001c5953692042a8907b160de077c2d91": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "19aba36c95c4de84d2002f754c9f7a2c3e14e7eea7ed12f1a0fb14dc3f488321": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "56c8f816634aa71254137b445b36bb7229986efc6b3b5184bcbb9eaf3c8ae50e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "157b3ea58ecbd992a5c57527b71c7831f1fe7bb8ee286dd6e3ec107bf1ecdf97": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dc072e357ba5aaaaf6fb40ac0ee13e72a7d7adbe1af6c7ade33c32a2010a49f0": {
+    "verdict": "partly",
+    "note": "excerpt does not specify Zero Trust"
+  },
+  "8d73b53a766ef991dd5fd2c53fa61812548f7ac4021b2423ad1f044d7ecdba09": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "249b66ad3d11eee2d63d5344b031b3eddf6444235d7e670d0c6d01254ddcb2f9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "54e5531a18f8b4f9a5d3cf0af6b75d90b59f4d6f825773e9a53d7c1ccc04c354": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fb50c9188642ee6707a252359b71bede6c4abeddeaf22855f87af58d3e7c1435": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "76bde8aa6c0cc505855f5f126cbd0e6b3d312b5bb87ebfef1ed885836bb662ab": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dd2eeb721044edb9720ddb24e515532dbbccaa4511ede1eb8a2589da9e99add5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f0c916781512b7f63595dadbdd2fb4b7374d48cd829b3b13c009ce784c731aef": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "298e16ae823d2dffa4a5db940482a4a3fc84f84b9e2630ed10633162c1e204ef": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "db3f75372fd8418c5c42d0f934a12595e215dac69a746a7703ac10a7a0346a83": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2da4fe5de9d6cdbcf78878ab072db63a7850912d16d553fc412f22b1efd9cf16": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1721aae9049194ceeef65f3a186d096883c4a77bea95b611e905c96745937684": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "410cc9ea4ff441b26a49c4303aff9cb03e0f9e55e5041d322d81cece19d3d2fd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ee46f6c02ea5841d0eb261e55946be1f701b562341fc458f76908963b9c6576c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "be87cc43be75b5022c6457af90e74b65e76bd3593f93ac6ec801dbe815b63e97": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "85605300cbeb8bcc33a2c154d468aba0a527d056b7f0787bff53c5982b4340bc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "785a3be6f58e3f8799b14547daba13e26c7c00ac992b3808d005a3be9fb3eb17": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3e5147679edf076847a69d8575c69090deb4f2d28dbd0d8c8bc6d3512452d0b4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e507fc7c935499202f2016aad551293b4ce277ce291c3a74fa98c861d121fde4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "09c8c788588ba12bea1d7720339e3852c539942404758a69fb93719c50079df5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2ee8eb3f1eb196f36d652247e7a668eaa41c8d303693ed11ca467530eeac7dd1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9dda7378a55b987b50a6beca4a90a0970a73127b5225f8ec82d0481f4ecbbadc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1e36397a5ef73784a19b612a381bcbe6b653e9358f3a1c5589dbc13eaef929c5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c9bb049fc6042c33de3ce0bfccab0125146d5fd2ec0080c866ae699766c60650": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1ea6e6e6fd7b172946416620c6ae9530df1b4773a440b3a752dff433ddefad2d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a821a3faf80ff4880e5c3ffe4dacc90e74b1360109e8f2bb5d8865665cfd1e5e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "deb15808ecabb2a54b3825cf580c4dbda85063d3e04ad48a49400333a0c62229": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "33b72445e6548b39474c8b7db43524d01c8a6f092904eeae640aa2c40cfd3fca": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7fe70de307d72325ab4f77d4f1f03adf33a8b7e0f0123f55ca599e71ea8a70dd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ee822d4b05d674f95a266b1fc8a4a6226a0f3632344563e948f91efdee87cd83": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "808b702f81d0a24448513731467d59b842ba079cd04d3510d999b4b04c1ca25b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "80f9dd2f6c9851ea3d9399788d947740b8436965d18e9e90a76ebd5fe2571c0c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "803bf5e9d80a72546246d04c86e9c1764b026d86c815e42ea650dcf79217fa9f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c1273cd7443ea1343b643d1069039cefccc01de4711b54d8fefa6e30a1b70ecf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "91f6353c6fc08995e012d9ab8beee06a48f4003647c279afd2d0ed6850c18228": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "890edd5e415e84631e8b9b68fdf17ddc7187ee9cb26ffa56d9b76ad74092e40d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "eb216a6c70cc7c2a1dca0941b925eeff5d7691279ca0d66d164691e43a62525f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e653c8fbd4d631caec5d111fe592cf48461c11fd3a49eff60df7f4dcc4a3fcfc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6de141faf58ffcb97371018bf12d0e16295db30b21c7983872c4db39b2094a51": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5d1f1139f3b0b5bfaf5a0e83b6ecab2ce4118ed3040d108c7a5c9633288a407e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0541b0d9e70f06852e7ef9a1522fc5a64bf1a76cc6160012c866c0a52f99c6b9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3c446f0914f9bdc96efa4d7c377573ed5a75d76a393cc80426ce55ef75ade10e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "90c16969187534b16f25973bd04351609e183e540d6830a5e863d02cebce2c9b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "697764d2fd0653587e08c9ba37aa8e4b8a8c41e5ffa654bf635181ea790cd75c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "69b9ae7b8a3ee420cbf1cf54e32a549c7c0244ffb4fb781f328b06d2dc078f57": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "615fd0f59057021fef764febdebfba0d0332db0391ff0cfce7de2850a984ec7c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6965542cda0bfc9cc9d3bdbc68920af66e6c352a7fddbcd4a0e9a2d408606b63": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "582b5cfa61309acdb9c0c06358f56467e22f987ed0f6806ad11d0c2b4a39dfd9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "75ca856e0754253ebae13c534cc79b2d85c1b61de6744adf323a4db700a76483": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b4eeb6879abc89b467597fb192792cf9b6bc200a43fedd062503d10a7628c7b6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f45fdc753d1303c6fc3a216f9d77c813557d247eb40528411c67e9ae46f5baf4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d28fda245bbabe6feaeb2365eb9f948f8faf95b58cb31afd462eb9efd63e2830": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cde63d8467b214f31f6b608045f2fe7478341e1691228449dc3c55f8ec026a35": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "21f49c161bd9108713aa742a35870d43ec0cf86a8b5a3c347cd9cc4ed22ca862": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3d5605a2d2efe14a03f940010921718edab615cab91bc67d794621060e65ed51": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "afade3d781097f9eea985a4a15406863b7f9a09d97ec2fdf126f55708e4742e8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "34cf20a3f3f34c0c974843388e25d12148459e155177b620c51839d16a230580": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "35cc27ea89a5ce69cc0183863a8e539e384e6ba7f2d88dcae9b48d9938717b94": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5a8e3ac9ff705be9f2e7a3d89b2bfe3738aefcf9ca91b66b3ca3a0861c940678": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2156c69dd2d49ee2aea3370af0671973b83d611f156913bf0b605fa54b44be55": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "79c8b0012d3baceff8dc263ec6163f72d14785d302952f80faf80dda49a2b834": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "02fe2f3a00a65d4d24e9beeb46cf458c23888e9b239656a707b1147ce0b82d63": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4220e2354681c11dca6bd7d183822620322e89ee44090c5f4720c9b4cde61db5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "12fe4c9421824b534367a52e959b9e7e4a1fa3ff048b803ceeff88a4c06764bd": {
+    "verdict": "partly",
+    "note": "Latvia not sole top; Lithuania also improved"
+  },
+  "fa67f64b7916b96191af2532e46003466ede51624cabcf595389c0ef3a06a3ac": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9eb7f79c1b601bf98ee0b906ebb5f97cc68699e6d020930abed85e5fde977997": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "09aa42f5bf5a7aa494209ad5001b555a5b3d414d12854539d753989c65d26b72": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e210fc9c340767281c78e0b04cccd650ad8a4e7089753bfc0a3b944f749a736f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0d2182711f3d816cda620e9f7241e8685747ea03cdcc481d88627408a59a37ce": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e56085841b1cec990b6563a396e2f7ba443cadd69a07472f37f42a3ce067d4c9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d50f6a1a1077cdff702c3f3ba8aeb927c2a697b8a298d645f277a0dd71196363": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a8995ddf3428a120fc5bc0b065c2f7255e083be163c2ebddd2e6f150101192ec": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c1b68ed9d53326f35f6af9a265c78e157b086d09a6519ab68b2d949b7c587d29": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4bdb98b664636f8d6a4d402025646eaa0c4d38b2a14966891c961fbea4a8e27f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ae5cbeeff2f0ebdbab37cab3f23a801503f4cc4b298fb1dc962059d75a214a80": {
+    "verdict": "not_supported",
+    "note": "no mention of Olink chargers"
+  },
+  "92a386efaf198efc9c34c91dd5352488519be5f0d7be7bd2d1b1df8a965a8520": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7abe8f194f5b6801c269d2c96e6f4fd3d4eb784adb36e2a9e2b3dfa6c009ab68": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d3e7c1a54e0c6a63cd09dd1b6f45f5402002ca6bbc17f721a4d1d45bb998e3cb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "adf1847ad86dd4ad06bd4b4a9f08969397ad6a0d611a394fe7232ed7ad578d87": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "86ee95742794850d1d085be7974976f015294c69af0d6f44dabc23041bb0fbab": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "aafc7e68ecc6cc0bbb3320d9d3a11a30516e9fd71b64744af3c438142c6545a7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fcef15da798eee7e00d7dce009d2bca1d9ed72147442bb7da36a4535f6f7afcf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "71bdee27cef65fe18af7c0346789b23dd8a0c1fb9f462872d038b5f24f36d8c6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f05c30e6f8598983f7266082b2a0ad2894bf5f37ef012a3f970bf8adce8a758e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7a9bc1ada941c0b45452a6e718d0eb7bd4291ee0598d350b7b17d473f06475fc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dd94d2ae9da44414c06669fb862641dec344f9942df8759c4a4c778395339e02": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2aa44f98f2a953fed3eaaadc1594d042caaeb38bb68e44cf70f3862adf63b3a5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "27d304fcea780ff74dbbd0568786d6482849d39ea917b8812947214a0f8f9a44": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6340a74739f6ee8eb0d8766a91c3b0cbdb37202d308e215dcc292d76f54199f0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "93c16d4fd6914037970c750c1c8be7985fb46d39739daeab67359d2fe68e15b2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f8fe0f452626f95fec441e2663a4e8e2c1d4c25436ae1f52a67aeeba705ccde0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4d642f71b18b70616ac104caf099e365e146c879ef673cefb37ad4418bd9f555": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f65fae23ece5788cd84ec2c6286bf93e1b6d3041b393ad14df8e98c63a1dd780": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4cea6d44cef4515bd5767fdc725023f463ec943ecbfa8e6d4e456767db9874b6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dc944ac27ece8401e3f7c4f82d039e64e0e3694d48f3e321a83088afb9e7936b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d86381737081ee861bc6e40f9bd32b5bbf087ed4ec7c5c28cdab20cb19197bdf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "edf81aa670d73bb53559a354c604dea3c9463993967aaa997176e02237684dde": {
+    "verdict": "partly",
+    "note": "The excerpt states the penalties demonstrate the cost of falling short of expectations but does not explicitly categorize them as penalties 'for non-compliance with Zero Trust expectations' specifically, nor does it confirm the exclusivity of the cause."
+  },
+  "a4a5d232dda73d4e29648fe7050c4c1c94840c6b198118d87c9686da8bb4ad8f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "49b6ac4cea01a6ec0e25769e7b6cf86ed6662527dc5c4e0b49377415a7396749": {
+    "verdict": "not_supported",
+    "note": "excerpt does not specify financial institutions"
+  },
+  "a02bc1e82c10ebd225e831d46336a16dac7b600e4799ad2b71cb12afc018b099": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9fe2e97436438d6a603ca8be0155606a2a0850ba7cd4278c01cf483536f88d65": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0e2a83f14cd7a141a818258f04ba77e218e806b5f28c8b5d0c2965ea43a16ed9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f98514ee18eb6357cfb609a3c37f0e21b8a955d257510cd9cdd2c577bdc0dd03": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cc2f8fe7de17c433fa537568108dd5e70a87164a553b2aa71b9fa73476b81af3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9b2543e2c88dd627b523887ce9b0327f24ecf394bb931828993da52aceedd1ac": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b7fc7d0c27d77a2c071bdecdc66f5b27dbb06c9597128ac90c23a3b16d99fd15": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "916188a79afe0b2a7f7079b70ebd672eb8239d7f3b35208003cec36acfbbbadc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "82be9688dd0ea61f96d0c0b91482ebf07b97c41d7c722523a24cfcf128484931": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "edb5ef0c7ac9908dc022573621a3a12b40e793fc5c3b09eb6fdb530cfc118487": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7bd09f14abc24f5dd22f958622e4365e2997229c3e136daec6c5af82a88e256f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "05df5461872ce9340dc5b92874b3eb228d37b69a0da17a9ad99bcd663151a539": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bf3cdec2f563fcaffb394629773ab1e27d352bb8d3023e8c978f54f6c915f275": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bfbeca9cb7d6b0dcb95f0e519929d6b14bc349831dddaea0e50b22625308db53": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b81afd6c9c15767c30bf3a2eb3073cd49a80c41b4e8f8b5e318d185a9da439f1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "27e6f89466d46a14cfdc5a7a3bca31f5a40adcf42b8178f1952494992347dc50": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d0b4103fb248ae53a71b5d78460366787e6925070f6e939adbfc9a67004c4af7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c71ecd76668b513d0072530909ea0337aa150418f581ca6f3a0393eb599e815b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c2683b615b487dbe1f12c46a08e9c422b340122c1f7f8415d31e14ee90e717a7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5c66c312637555681fabeb83115e191b97cf73c7ae30d7188fb77bf2d7317988": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9d6b8d1fb45534750dbd9c92990b99607ef2f06a8b1fa672adb1daee133c8df8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6c38e19fc2451d9f1aa88fe39ba2aeadf5f8cb97f42245b526e89e197542d23d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3adba8fdf35629bacf554172b34f2388dc43926c1c79d259bc1b7e68c119c3a9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8870ae3889e597f673915c365940fe5cf5af948399935789707888c89c904ea2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "f8ba23d16ffa42df53e8a473973aae337b14f71b13521eb5e2ce90a53c2bc60c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e6ae293758edaddbfd52cc29fb0ee2172c8cfc133b0c0b0a54e69ae5138802d6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8b28cb70b6a9a14705180e9106bf99c09ea8c8dd51ef59378112a3559bc5da0f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6267e5c342e7be982a3e5cb643283b65e8a79907fc3b8c11cc77e1d6f3460be1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "79abb23771b939b4abc9b5513b29a5503d8c7ab93b25850d45e7ae2be5af8507": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "da1ef0306de4e75b85704284976afa2d243c5081259410e4853688a33b5b40dd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "075f0342bf75ea85a5e4f3d603d0af18415d5112485cc3ad8ca069ac90c5f7c1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0dc88f28dfb82a692f1ca0612411aed4b27730053e130cf735c613fececa0dd8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7781c162aa566f3eef20d103bc0ef5113e65cc11b773a83916d0682e07b41051": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8bf1a20ecbf852efbb3b3a02745f764ec05726756ed0cce599e53f5bfdb436fe": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c0636dfa32dd31975d0e6f7c4c8fe1b4601e681f21111bf51855d804bb92ffde": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "59acea0946908fac639477b664b3a43732261b19e42b060acd18e3a725c8acfa": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3ae2a1e3342dfcff7e2249d754ad320006e84bfba086dccf043ff1d8c7c3cf4a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0e4eec460beb3dc4eb83fa831bb45d638a4424a8b060a60d7686d21b414c4e81": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e21b76821af36aa62029f2e62965b036920995c8417092764b4ea03bac494c60": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "baa1a9a8aaa04c513fb3ba27d193db04d6ca0d9b8af96ff6bb94d1d8e251e827": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8e60a1580ee14410491978a0e21d9ed21b88601c6b4ea56430e331e1870c22b3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cb671ae2178bac85d9defed18930fac350c792b333a3fd7e6419ac497250a443": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a9d2da761a0060356ba548d2a3c177ca102c8c75cef0c0eb045a731e8bac85fb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "06f893f3accd215718aea175dfc8d60e3aed1c44eda0f23c2e619e3614db3ea8": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "07a0b8ce87eba64cb331dac972840aa4a4eaacd8fa1e55592fcba7791dbbf0fa": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "deb5e460f1eff34f0fa6b5323f016b7cfb88a9b532b3ee69c87ced973de50d2a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "baea568e7469de826645daef40a98f877d1a6a3ad5b344d1db728c22f7c9b326": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6aa3ae82b1c0eb2a56fef1820d402861caf18050ff56769693fe658f5af99721": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5cc1ac8516af8dcd8a9996f5930098851ac9ecedb799701b18da159360dcee22": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "44369df7beb5ed88747213c685289507d3a9e223084e53098ac45b7291e2e512": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "270d9d1b740ad2ac51643572b459a553baae79525ed5be58e0c0ebc030fd0767": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "537c69746e789a4e6bc1562b67e6c96422980aa41c6e4caebcbebb1b6dcfda24": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "301f571ef8a615a0014134a0cbb2c466bcb0ceb85f5bd4ffc9f3453278baa644": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "94918009414174f08b0b76532630c74178e3d21b52fcb7bc701d82296cf7ef32": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0df914d364b40f41d711771643b5a55259b0c560613cf3e4d4622ad20de490d6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "66e702f6b8d1e595f8fdb90eb70d2b8e7fe2d6e31c86d401ff61178f87b03795": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fcc36840148e44e5dc80a8d022d624f64dc09bdb7719b1d2f08a774ba2d56519": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5dc870acdd244e81e85daf2a98adc4e0f44edc51c3c85dd925843cac5bb967c2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "43e9ff331d842f23dc79c48db84afa023cc1747bc33b7e604630491673f65c0a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b22ef529f945909b5f766c2e34029ca494e2d1b7bdc789da5427d41686ea7dd9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e370ef86f57e6fa0ac2b68b3630fd5c881ccb58e9fe1b907cba9262b1e1c13b4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dccccf5b3f9f4f972210d45ca1cea8b3fccbdaf3efe19d098e7cd8d768d52ead": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "65ffb0f37ba83152b85f40ccbc7a7766108ca082955b7cfd510840496c4b4409": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "47509d826870b22ca64e6502bea081020ea9a2f36b4bb1ccfc81d8a209c12832": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2e6156a6133c506b99d03090316be232e86d343d10f93c7f495ceabcc279fe84": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dcce3dde134605143b6a950ca8ed0d07b25ae08ee3aa12986fafaa7b4b8bccde": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5bf4c05e0b6de8379f6cfb6359032e0ba5dd94b91094c9e440249aef20291af5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e7b3b1f4fabc0388c03e60729cd8e9f1adfee9e20e5c7c23a58277532e091257": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d951b2dee7c8f6abb0f89ed6e24dbd9f54e64d603641e92d85a6feb19a07c4d5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bbb8581aec0a809844cdae65414c2789fca8c0fe6848007d60b50ea109398989": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "92ab32ca3230243026f247024bc52ebde01b628416893419198f2e52d0c993da": {
+    "verdict": "partly",
+    "note": "Claim singles out Samsung; excerpt refers to multiple companies"
+  },
+  "cb054ec533d4bc22972e923c2d3724d216bf70de134604f554604eec3a61892c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1a9371bf9a35f8900b5b0723d4b09f7b0e5ce14e796ed0a7167f4b6e1894d8e5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "00854a36d61ef156abfbcf1099c1d64545096fb8011e8e6e8bf9884087c036d7": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4b17201837c2b9104c1f8ecd86e0bf422bab71c03b0295fc8b2ba77d55570de9": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c264870142f193bd285a1795214f845e6a985c8e2f2779b3ead6a62f5cc76837": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "efe6b5af7c3831313fe311bfcd0b88c36eb1d8f098025269d751a6698c830488": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "4e5b2efb53ddf89676e3878735c57c90b33431165b611163413e78164a136820": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "45afe43060f8ed19333b8789615f29269ecf576abe7fd2b9bf18acbd374efd55": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "416ca60d10aa340b7a4fd6ece83ddefb4b278b13bf8c51dbbf83e354b39ababb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9436de596e1ae4bb3b149d8aa5d52b98ddaba9c47c7121a7bf1898316a3a7365": {
+    "verdict": "partly",
+    "note": "Excerpt does not explicitly name West India"
+  },
+  "c1a3975d5373062e0311d96d3ba2351125cf20a68bcd5445e24b9490e22a6b9b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "94ab83c68df76fe4062a72b791bb13fb06e04f766ec81f0aebfcaa040b8f63c1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "315a0a879d603ea6cb4b2da8a5f306c92fecdc4a4615e8d427399a36d44cbefb": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ddc3843079c01e388a440bab49c789ba94be4db96cfaa5d4023ad79f32fa43cf": {
+    "verdict": "partly",
+    "note": "missing reference to India Smart Home Market"
+  },
+  "2eb69a585e10b609e1698451326802d28673c954e9bd9c63f7765daef72021e2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "59f422560d6a0c38ad9b587bb2425ac27c21e1319dc1430094d3ad1325ef2fee": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c6b407b8dd7b4b1928a969263d10c95c8e7604eeec92f755bbf3d700931475d3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ee3abdbb6cd0a03d26267d513e58858ea21d65e782cd392e60dd54c3336a985b": {
+    "verdict": "partly",
+    "note": "does not specify broadband subscriptions"
+  },
+  "e4e6e3e3928dccf8e76c73aa7b57e8407f129eb81277a684fd5240ce06e391ae": {
+    "verdict": "partly",
+    "note": "missing reference to smart home market"
+  },
+  "0627b762477283fd32a72b509088331e39faecbcf84200944c1b6535d0dbeba4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fc6eb5402da809d5a491327e3416ee2ac35b362cc5be515124ba61b3476df810": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bd4bb9d05ed2d3f8b92408a34db423653cee6852380ef9f03fc6cfc49de80f30": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1f38acf1224f6eb8cf7f73e0b139fb8e36312a694fa6e858a3a5dab78b299db1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6e9474dbc8de81f95c53831c0af71923ee891ff5ab6aef85ebacbd6b9437038a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "bda374ec9d5d41f925c4b7bdc41b05a412a656f10f38a03f4b24ed2baf1e54c4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "984783708b580a6db616d118714faccf5ffa1fc6a5ca5d9aedbdd762cbcafbaf": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c54850563022225ac6d085c844e2070b8b2f7b6a8844bbb8192b7bbae75d6b66": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "48527f87cbb832ffa9b0c7898a75f811f11e6ee755cd6ab47b2d37224ac9863c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6de0d9e5235935a3f3a646941e655c0c5ef3d1ba7c435c1e21b6d058ca31dd19": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6aa12699b92aac357bac0bc035106aacb03d3dbca66cf5cd5b8aec5b33e96403": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c1abc0c8aa20eaee416804948f961729a3b44f29ccb99cece33468f1caa3b542": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "d7fa81ab496e583bae291c41208f9003d64463ad46af1bb3ef1b6b5a9801d7e4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9581bce602b3e52371140dcd3031af0eecd37386dba6dd4f870c39b0559d7fa3": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "5a84702e65e1d16c4d6ea9fc060a65a0a92fe0d478feb8e329dde2b8242be279": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1eaa33e7365c8b4fcdcb9701539a426452f087a929d60f17bf33c8a03062a283": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e15142fc1d3bc235585e761a32c9983e36d6258abc022104bfc5d176c697a0be": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2051ca2dcb3e8b4e64bf22b018bddd965b2a3d25d1c04d8edf0ec48c0545cf3b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dde661f366fda22c613174361c5561708ed1b02db0d35f6b38ce5d9de3bb3b74": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "da1457892613e5718e0e90bd25ffe56e6c7b87c64da9dcd62812f1cd97620eb2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "63e8acd75a21781c080de97775871ca19ea9a0e0e7b7dcc7c4da2202e64b05af": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c68d764a91d731951985c92f64c95f714e2994b751d7675df1ddaf055095f48a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b4e4565d5ecab5f3bcee2bb1c60572e8326ffec94bb2a85a150c9d16e74a8333": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "8184749de0e70ae54fa8509287b577ba9cd5fbda7b5628c939e37f0bf7ce6d34": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "38fa01a911b6c7787ff5a13348c260bf3eebd7f68490945e3371deb7336cfb5f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e20683df6752bdf4ca789d8cf9c6b54e7c6425ea42de6fb2d56c86518afe6f28": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "56165191cd4e9b047084a1cab7ab29dfeb8c966f8262bde8b7c0f5bc1ad2131b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "587c73d26aef7045ecdcc64493acd94193fa3250318e59a0d0cdaa5efb4f680f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1bea3c1932f84b15a89de056c13c70b7c5b9c0ef4242aa4b6f5f112e94096d52": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2379a06df38cfcc45ed60d090a9f1756b44e97833dabf78faa82c58244d3c27c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ecb3ebcbf3f94b3138f69b5aabaa95fe86690e23997d7579b787e88325450bae": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "915a679a18bc9336d6959fa7d6f31a6d1993656c4773f493c5a761d570b92c02": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1bc4a8363184a5e398d64c8686f0e2706baaba7f802b0053002b15c5ae077d47": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "b62c77e17cd2072b85c338199114cbfcf01bc690ae56712c9e4f20bdfb50ab4b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1ee3cf9032c19af86226820efd5b6a8efbcac587679b9f1b7ff6e3cc4216169e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cba8030f5e440227990e206262c8d3a50c84ac6059f5e7db69919c91f0a343b4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a8868cf261bf88f71cc755412d507c02a36e4329e9d65d212eb2436e5ad5e841": {
+    "verdict": "partly",
+    "note": "The claim specifies the e-commerce market, which the excerpt does not mention."
+  },
+  "c61a5f0a8ad4b0e037ba3de0931016dcfc9f427443ddb1c18ded0dabe3568060": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2f5b3e68eb8dd60072f0be0082c7d305ac1436a30affca5480b462c027429938": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "47d761ef67492a71cd27da501dedc37158a84a4a09906950a7d07b994094e58f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ba68617fe9279c79b3a9d1f2bbe4866ac55dbf319792b002943f3b6d621ee4aa": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "10917ea90359509c0a388df2931dce9f5819520c6ba254ad27ae92441a3392c0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "00ac9acfd2a35a0b310ca24f670781492726e0e76e573ca2374b76da6a976755": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "cc29a7a59033e7f3c658f182a89896ec40753a0d541a1a03e18e06498c0284cc": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "dc0c963b2ac20545e948e4e9cc6623a148529801a9ab3298637aee99a379eedd": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9216a54577f163c14b0fe923de3e5e7a4dda9cf30daf6a3fcd182e07bdd67aa6": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9a790d07141f37afabe53f081b223a242734a301c01219ae594f2de84121d06b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "eb4db4c8efbae01c296c49933369013524d3e7c0ef3e6cb8792423201c0bad58": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "0cae884cef8f0f94966b817510e584a6ff03cd7ff3e0154c26c9f7bc6a4a4000": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e5d70a91f561adbc3cc0ec5a8ed177e4bfdf964fca19402287c5be696dbf5f6a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "abd157817224d43c6c0b6dc0e22a118966646fe4aa78eee04fd7991a2cb6784e": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "2af94c8dfc6e8f6a3a1ba97a8848be7f93e14c824b131795d33c9b6941f57653": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "fbee622ec63957fa511c88fe18aa95d6e76f942e1df39cfe91e09ee45cab71e4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a54c2b0525248b6a4e016781675cde982772109be0c7a02de42e0954e782d8ee": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "1e8f60136e4eb4097be726b4099fe8b6f191436505c3f778567196e74a6fb6c5": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3ce1ab6df17f00ada1a657395c5e5b299db9422dee8da2c8a544ca90c631d3de": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "a5a110b0b959c3191be8fec3e34fe1199be0d45f2ee1c7848ec1db620f274481": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "821c617e6a15eed2d008f5759beae796180840f6d468c152a33e9b6dff10d41b": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "75edf77f0c286c45de17e1a56e685c1b1a5a4cb3f99b1728ce411f044d47688f": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e00f9dfe6d9376a990141e3acd6326963b0476f02f1ca440025d70ed2615a3a0": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "63f70bf092866a8e0cc3f6ec4deedd20b4c6a6b776960492610e81eee2ce9065": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "e9df81a122b3fb30ee093a2e6ab9dd7101d55b5dad3d5d99b06f1f9930068a4d": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "31adcfa2e0e88800ac7c3873e7d76d05f320190e21870a72437bb7745f014b99": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "c8f9c0a28018e447e60c46aaa0879fd3511642c56a3876776c8b3a0ebd31597a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "ed05a9ec0a0cd8547e07b0e6d89abe51e584f714489b8ea6360c05e624ed20ab": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "40a18c79b55686f1de05cba4b8596d04972e3983727f67ae402aa2ebc094338a": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "9e729e4e1ce20d000f6bbf42268627261f6caec34589ad374d84f06fa7cdc5f4": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "6236562c7c4997a89ed3c376c7253efe73009b8cf16948b3af00f073a58115e1": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "403fb5b8fdb0a0752c66e27c1b924f87a4bebc08ca3072786d334acb3a320650": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7f5f4597c6846d715d33926ac21de68835ea9efa3b073f316bda987fa9590296": {
+    "verdict": "partly",
+    "note": "The excerpt uses 'However' to introduce the provision, implying it is a general rule or part of a list, but does not explicitly state it is part of 'India's foreign direct investment (FDI) policy' specifically, nor does it define the scope as exclusive to inventory-based models without other prohibitions."
+  },
+  "b2bf57da1f815264346671997239d3b4282775b83febd3d32899beb27e77d12c": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "3e0625026ddc5acbda56830766345a5c0dc1a02e1f7e618353e300b7c117dda2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "31aaedb81ba149d1da832c2650d9c50c2eae55493b5b274901edc9d7f91b283e": {
+    "verdict": "partly",
+    "note": "The excerpt states that regulations pose challenges for large U.S. e-commerce companies generally, including Amazon, but does not explicitly state that Amazon faces 'significant' challenges compared to others, nor does it isolate Amazon as the primary subject."
+  },
+  "aa2d79ab0c0013c9965504ab00d991e4f77ed617d2b13c835cb57411adda05c2": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "049db473b40df7f1b91bf06c3d9b6c1a908b6c2ed21fe7e142fd5be4727a7e33": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "49b8b3222f604b21b3d0db01bf2c90064dd4be36c1b141f777b05e5793317e3f": {
+    "verdict": "partly",
+    "note": "The excerpt mentions 'Other platforms like AliExpress and Temu', implying AliExpress is one of several, but the claim focuses solely on AliExpress as if it is the primary or sole example, potentially misrepresenting the group context."
+  },
+  "c1ff3735c00ce0b3932a7f5dd54d94ca0f65a88574ce7ffb3c7ac8618de2e780": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "7724f05b29e0a55e0cc1ac821a8da7f71659a314c45c1845ddef91410f8e7bc3": {
+    "verdict": "partly",
+    "note": "The excerpt refers to 'these major U.S. firms' without explicitly naming them in the provided text, whereas the claim specifies 'major U.S. firms' generically; however, without the antecedent, the specific identity is missing, though the impact description matches."
+  },
+  "763a1b93cbc7f4b814f3423ecedaf9fe799bd5bebed426113d26ffeb580671da": {
+    "verdict": "supported",
+    "note": ""
+  },
+  "aaea6b10bf0dfed7385fd6ad92e455f8f12679792a891afa2852fa12f098f641": {
+    "verdict": "supported",
+    "note": ""
+  }
+}

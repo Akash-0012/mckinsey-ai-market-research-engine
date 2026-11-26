@@ -1,0 +1,2966 @@
+[
+  {
+    "claim": "Mode 2 AC charging points must comply with EN IEC 61851-1:2019.",
+    "entity": "EN IEC 61851-1:2019",
+    "topic": "policy",
+    "excerpt": "Mode 2 AC charging points must comply with EN IEC 61851-1:2019.",
+    "source_id": "s_f1a534c4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f1a534c4_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Mode 3 AC chargers and Mode 4 DC chargers must comply with EN ISO 15118-20:2022.",
+    "entity": "EN ISO 15118-20:2022",
+    "topic": "policy",
+    "excerpt": "Mode 3 AC chargers and Mode 4 DC chargers must comply with EN ISO 15118-20:2022.",
+    "source_id": "s_f1a534c4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f1a534c4_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "After 2026, all newly installed or refurbished public DC chargers must comply with EN ISO 15118-2:2016.",
+    "entity": "EN ISO 15118-2:2016",
+    "topic": "policy",
+    "excerpt": "After 2026, all newly installed or refurbished public DC chargers must comply with EN ISO 15118-2:2016.",
+    "source_id": "s_f1a534c4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f1a534c4_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "After 2027, all newly installed or refurbished DC chargers and Mode 3 AC chargers must additionally comply with EN ISO 15118-20:2022.",
+    "entity": "EN ISO 15118-20:2022",
+    "topic": "policy",
+    "excerpt": "After 2027, all newly installed or refurbished DC chargers and Mode 3 AC chargers must additionally comply with EN ISO 15118-20:2022.",
+    "source_id": "s_f1a534c4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f1a534c4_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2027,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "All publicly accessible charging stations that are newly installed or refurbished—both AC and DC—must comply at least with EN ISO 15118-2:2016.",
+    "entity": "EN ISO 15118-2:2016",
+    "topic": "policy",
+    "excerpt": "From 8 January 2026:  All publicly accessible charging stations that are newly installed or refurbished—both AC and DC—must comply at least with EN ISO 15118-2:2016.",
+    "source_id": "s_f1a534c4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f1a534c4_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The ISO 15118 series has effectively become a “passport” for EV chargers entering Europe, backed by the binding legal force of EU regulations.",
+    "entity": "ISO 15118 series",
+    "topic": "policy",
+    "excerpt": "The ISO 15118 series has effectively become a “passport” for EV chargers entering Europe, backed by the binding legal force of EU regulations.",
+    "source_id": "s_f1a534c4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_f1a534c4_e6",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2024, the EU added a new layer to CE compliance for EV charging stations: carbon footprint disclosure under the EU Battery Regulation.",
+    "entity": "EU",
+    "topic": "policy",
+    "excerpt": "In 2024, the EU added a new layer to CE compliance for EV charging stations: carbon footprint disclosure under the EU Battery Regulation.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.677,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CE certification is a legal requirement for EV charging stations in Europe.",
+    "entity": "CE certification",
+    "topic": "policy",
+    "excerpt": "CE certification is not an option for EV charging stations in Europe, it is a legal requirement.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Low Voltage Directive 2014/35/EU ensures EV charging stations are safe for use with Europe's low‑voltage grid.",
+    "entity": "Low Voltage Directive 2014/35/EU",
+    "topic": "policy",
+    "excerpt": "First, the LVD (Low Voltage Directive 2014/35/EU) ensures the station is safe for use with Europe's low-voltage grid (50V-1000V AC/75V-1500V DC), preventing electric shocks, fires, and electrical malfunctions.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "TÜV certification is a voluntary third‑party certification from German technical inspection bodies such as TÜV Rheinland and TÜV Süd.",
+    "entity": "TÜV certification",
+    "topic": "policy",
+    "excerpt": "TÜV certification is a voluntary third‑party certification from renowned German technical inspection bodies (e.g., TÜV Rheinland, TÜV Süd) with a century of expertise in testing electrical and automotive equipment.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": false,
+    "evidence_id": "s_0227b017_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.388,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "France imposes a 10A current limit for home EV charging.",
+    "entity": "France",
+    "topic": "policy",
+    "excerpt": "TÜV also ensures charging stations meet country‑specific rules, such as France's 10A current limit for home charging or Germany's strict IC‑CPD safety requirements.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": false,
+    "evidence_id": "s_0227b017_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.418,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Germany has strict IC‑CPD safety requirements for EV charging stations.",
+    "entity": "Germany",
+    "topic": "policy",
+    "excerpt": "TÜV also ensures charging stations meet country‑specific rules, such as France's 10A current limit for home charging or Germany's strict IC‑CPD safety requirements.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": false,
+    "evidence_id": "s_0227b017_e6",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.418,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Pilot Technology was founded in 2000",
+    "entity": "Pilot Technology",
+    "topic": "other",
+    "excerpt": "At Pilot Technology, we have spent over two decades (founded in 2000) engineering energy solutions that meet global compliance standards – and Europe is a top priority for our EV charging line. As a company with 194+ patents, 80+ global partner countries, and a 47,000 m² manufacturing facility, we have the scale and expertise to deliver 100% CE and TÜV-certified EV charging stations tailored for European distributors.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e7",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2000,
+    "status": "needs_review",
+    "reason": "User-generated source; figure is about 26 years old",
+    "confidence": 0.487,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Pilot Technology has 194+ patents",
+    "entity": "Pilot Technology",
+    "topic": "technology",
+    "excerpt": "At Pilot Technology, we have spent over two decades (founded in 2000) engineering energy solutions that meet global compliance standards – and Europe is a top priority for our EV charging line. As a company with 194+ patents, 80+ global partner countries, and a 47,000 m² manufacturing facility, we have the scale and expertise to deliver 100% CE and TÜV-certified EV charging stations tailored for European distributors.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e8",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Pilot Technology has 80+ global partner countries",
+    "entity": "Pilot Technology",
+    "topic": "technology",
+    "excerpt": "At Pilot Technology, we have spent over two decades (founded in 2000) engineering energy solutions that meet global compliance standards – and Europe is a top priority for our EV charging line. As a company with 194+ patents, 80+ global partner countries, and a 47,000 m² manufacturing facility, we have the scale and expertise to deliver 100% CE and TÜV-certified EV charging stations tailored for European distributors.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e9",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source; global figure, but the research scope is Europe",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Pilot Technology has a 47,000 m² manufacturing facility",
+    "entity": "Pilot Technology",
+    "topic": "technology",
+    "excerpt": "At Pilot Technology, we have spent over two decades (founded in 2000) engineering energy solutions that meet global compliance standards – and Europe is a top priority for our EV charging line. As a company with 194+ patents, 80+ global partner countries, and a 47,000 m² manufacturing facility, we have the scale and expertise to deliver 100% CE and TÜV-certified EV charging stations tailored for European distributors.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e10",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Pilot Technology offers 100% CE and TÜV-certified EV charging stations tailored for European distributors",
+    "entity": "Pilot Technology",
+    "topic": "technology",
+    "excerpt": "At Pilot Technology, we have spent over two decades (founded in 2000) engineering energy solutions that meet global compliance standards – and Europe is a top priority for our EV charging line. As a company with 194+ patents, 80+ global partner countries, and a 47,000 m² manufacturing facility, we have the scale and expertise to deliver 100% CE and TÜV-certified EV charging stations tailored for European distributors.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e11",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PEVC2107E is fully compliant with EU LVD/EMC directives and TÜV safety standards for residential charging",
+    "entity": "PEVC2107E",
+    "topic": "technology",
+    "excerpt": "PEVC2107E (3.5kW–22kW AC Charger) : Compact, cost-effective, and flexible for home and small business use – fully compliant with EU LVD/EMC directives and TÜV safety standards for residential charging.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e12",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PEVC3108E has >95% efficiency and is TÜV certified for high-load performance and EU grid compatibility",
+    "entity": "PEVC3108E",
+    "topic": "technology",
+    "excerpt": "PEVC3108E (Fleet & Station Charger): All-in-one design with >95% efficiency, perfect for delivery and logistics fleets – TÜV certified for high-load performance and EU grid compatibility.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e13",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Non-compliant EV charging stations are prone to malfunctions, fires, or grid compatibility issues",
+    "entity": "Non-compliant EV charging stations",
+    "topic": "other",
+    "excerpt": "Non-compliant EV charging stations are prone to malfunctions, fires, or grid compatibility issues.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e14",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CE and TÜV-certified products undergo exhaustive testing, so they have far lower failure rates and reduce your liability risk to near zero",
+    "entity": "CE and TÜV-certified products",
+    "topic": "technology",
+    "excerpt": "CE and TÜV-certified products undergo exhaustive testing, so they have far lower failure rates and reduce your liability risk to near zero.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e15",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CE and TÜV standards are designed for Europe's unique grid infrastructure, EV models (e.g., CCS charging ports), and usage habits (e.g., home charging, commercial fleet stations)",
+    "entity": "CE and TÜV standards",
+    "topic": "infrastructure",
+    "excerpt": "CE and TÜV standards are designed for Europe's unique grid infrastructure, EV models (e.g., CCS charging ports), and usage habits (e.g., home charging, commercial fleet stations).",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e16",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Compliant products work seamlessly with local systems, so you avoid the frustration of “car-pile incompatibility” – a common issue with non-European certified equipment",
+    "entity": "Compliant products",
+    "topic": "technology",
+    "excerpt": "Compliant products work seamlessly with local systems, so you avoid the frustration of “car-pile incompatibility” – a common issue with non-European certified equipment.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e17",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CE certification is your legal right to operate",
+    "entity": "CE certification",
+    "topic": "policy",
+    "excerpt": "For distributors, the message is clear: CE certification is your legal right to operate, and TÜV certification is your key to winning customers and growing your business.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e18",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "TÜV certification is your key to winning customers and growing your business",
+    "entity": "TÜV certification",
+    "topic": "policy",
+    "excerpt": "For distributors, the message is clear: CE certification is your legal right to operate, and TÜV certification is your key to winning customers and growing your business.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e19",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Cutting corners on compliance will only lead to legal trouble and lost revenue – while investing in CE and TÜV-certified products",
+    "entity": "Compliance",
+    "topic": "policy",
+    "excerpt": "Cutting corners on compliance will only lead to legal trouble and lost revenue – while investing in CE and TÜV-certified products",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e20",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "If a faulty product causes damage or injury, you (the distributor) can face costly lawsuits and reputational ruin",
+    "entity": "Faulty product",
+    "topic": "other",
+    "excerpt": "If a faulty product causes damage or injury, you (the distributor) can face costly lawsuits and reputational ruin.",
+    "source_id": "s_0227b017",
+    "date": "2026-04-17",
+    "excerpt_found": true,
+    "evidence_id": "s_0227b017_e21",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IEC 61851-1 serves as the foundational safety and control standard for electric vehicle charging systems.",
+    "entity": "IEC 61851-1",
+    "topic": "technology",
+    "excerpt": "IEC 61851-1 serves as the foundational safety and control standard for electric vehicle charging systems, defining basic requirements, classifications, safety measures, and communication protocols for EV charging stations. This standard achieves safe interlocking, power matching, and standardized charging processes between charging equipment and vehicles through hardware signal interaction (particularly control pilot circuits) and state machine models. The standard covers multiple aspects including mechanical, electrical, communication, electromagnetic compatibility, and performance requirements, ensuring interoperability and safety between charging stations and electric vehicles from different manufacturers.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "EN 61851-1 specifies general requirements for members of the EV conductive charging system and ensures electrical, mechanical, and thermal safety for EV charger installations.",
+    "entity": "EN 61851-1",
+    "topic": "technology",
+    "excerpt": "EN 61851-1 specifies general requirements for members of the EV conductive charging system, ensuring electrical, mechanical, and thermal safety for EV charger installations.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IEC 62196 defines the mechanical design of charging connectors and outlets, including pin configurations and electrical interfaces for EV charging equipment.",
+    "entity": "IEC 62196",
+    "topic": "technology",
+    "excerpt": "IEC 62196 defines the mechanical design of charging connectors and outlets, including pin configurations and electrical interfaces for EV charging equipment.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Type 2 connector has become the mainstream standard for AC charging stations in Europe.",
+    "entity": "Type 2 connector",
+    "topic": "technology",
+    "excerpt": "In Europe, the Type 2 connector has become the mainstream standard for AC charging stations. Type 2 connectors are most prevalent in Europe due to their versatility and compatibility with numerous electric vehicles, making them the standard for AC charging units. These EV charging connectors can be used in both single-phase and three-phase designs, providing an ideal balance between charging speed and flexibility.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Combined Charging System (CCS2) is the European standard for DC fast charging and can deliver up to 350 kilowatts of power.",
+    "entity": "Combined Charging System (CCS2)",
+    "topic": "technology",
+    "excerpt": "For DC fast charging infrastructure, the Combined Charging System (CCS2) is the European standard, capable of delivering up to 350 kilowatts of power. CCS2 essentially adds rapid DC charging capability to the Type 2 AC connector base, becoming the standard configuration for the European EV charger market.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ISO 15118 is the official language for the future of EV charging technology, unifying digital communication for AC and DC scenarios and adding security, smart charging, and V2G capabilities.",
+    "entity": "ISO 15118",
+    "topic": "technology",
+    "excerpt": "ISO 15118 represents the 'official language for the future' of EV charging technology, unifying digital communication for both AC and DC charging scenarios while introducing extended capabilities for security, smart charging, and Vehicle-to-Grid (V2G) functionality.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e6",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Plug & Charge capability for EV charging stations automatically authenticates, authorizes billing, and initiates charging after plugging in, creating a 'plug and forget' experience.",
+    "entity": "Plug & Charge",
+    "topic": "technology",
+    "excerpt": "Revolutionary features of ISO 15118 include Plug & Charge capability for EV charging stations. Plug & Charge uses the vehicle's embedded certificates (stored in secure elements) to automatically authenticate, authorize billing, and initiate charging after plugging in, achieving a true 'plug and forget' user experience.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e7",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Vehicle-to-Grid (V2G) technology enabled by ISO 15118 allows electric vehicles to feed energy back to the grid or home, achieving peak shaving and renewable energy balancing.",
+    "entity": "Vehicle-to-Grid (V2G)",
+    "topic": "technology",
+    "excerpt": "Additionally, ISO 15118 supports Vehicle-to-Grid (V2G) technology for electric vehicle charging infrastructure, including bidirectional communication, intelligent scheduling, and V2G protocols, enabling electric vehicles to feed energy back to the grid or home, achieving peak shaving and renewable energy balancing.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e8",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Open Charge Point Protocol (OCPP) is an application protocol that enables communication between charging stations and central management systems as an international, open-source, vendor-neutral standard.",
+    "entity": "Open Charge Point Protocol (OCPP)",
+    "topic": "technology",
+    "excerpt": "The Open Charge Point Protocol (OCPP) is an application protocol for communication between charging stations and central management systems, serving as an international, open-source, vendor-neutral standard for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e9",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OCPP 2.0.1 version brings significant improvements for EV charging stations, including enhanced protocol security, ISO 15118 integration, and smart charging capabilities.",
+    "entity": "OCPP 2.0.1",
+    "topic": "technology",
+    "excerpt": "The latest OCPP 2.0.1 version brings significant improvements for EV charging stations, including enhancements related to protocol security, ISO 15118 integration, and smart charging capabilities.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e10",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OCPI manages communication between charge point operators and e-mobility service providers, enabling roaming automation for electric vehicle drivers.",
+    "entity": "OCPI",
+    "topic": "technology",
+    "excerpt": "OCPI manages communication between charge point operators (CPOs) and e-mobility service providers (eMSPs), serving as an EV charging standard that enables roaming automation for electric vehicle drivers.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e11",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OpenADR is a smart charging standard that manages and balances system energy during peak demand periods in EV charging networks.",
+    "entity": "OpenADR",
+    "topic": "technology",
+    "excerpt": "OpenADR is a fundamental smart charging standard responsible for managing and balancing system energy during peak demand periods in EV charging networks.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e12",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The EU's Alternative Fuels Infrastructure Regulation (AFIR) requires all new public charging stations in Europe to be digitally connected and equipped with smart charging capabilities.",
+    "entity": "Alternative Fuels Infrastructure Regulation (AFIR)",
+    "topic": "policy",
+    "excerpt": "The EU's Alternative Fuels Infrastructure Regulation (AFIR) requires all new public charging stations in Europe to be digitally connected and equipped with smart charging capabilities.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e13",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2014, the EU adopted CCS2 as a requirement for electric vehicle charging networks.",
+    "entity": "EU",
+    "topic": "policy",
+    "excerpt": "In 2014, the EU adopted CCS2 as a requirement for electric vehicle charging networks.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e14",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2014,
+    "status": "needs_review",
+    "reason": "Figure is about 12 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In the United Kingdom, Smart Charge Point Regulations require all electric vehicle chargers for home or commercial use to support minimum levels of smart functionality, including off-peak charging, connectivity, phased charging times, privacy, and security features.",
+    "entity": "United Kingdom",
+    "topic": "policy",
+    "excerpt": "In the United Kingdom, Smart Charge Point Regulations require all electric vehicle chargers for home or commercial use to support minimum levels of smart functionality, including off-peak charging, connectivity, phased charging times, privacy, and security features.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e15",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "TÜV is a German organization providing safety certification for electric vehicle charging stations.",
+    "entity": "TÜV",
+    "topic": "policy",
+    "excerpt": "TÜV is a German organization providing safety certification for a wide range of products, including electric vehicle charging stations.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e16",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt states TÜV provides certification for a wide range of products, implying EV chargers are one example, while the claim suggests the organization specifically provides certification for them as a primary or exclusive service, narrowing the scope.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe's electric vehicle charging standards framework includes IEC 61851, IEC 62196, and ISO 15118.",
+    "entity": "IEC 61851",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e17",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe's electric vehicle charging standards framework includes IEC 62196.",
+    "entity": "IEC 62196",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e18",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe's electric vehicle charging standards framework includes ISO 15118.",
+    "entity": "ISO 15118",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e19",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe's electric vehicle charging standards framework uses OCPP as an interoperability protocol.",
+    "entity": "OCPP",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e20",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe's electric vehicle charging standards framework uses OCPI as an interoperability protocol.",
+    "entity": "OCPI",
+    "topic": "technology",
+    "excerpt": "Europe's electric vehicle charging standards framework, through three core standards—IEC 61851, IEC 62196, and ISO 15118—along with interoperability protocols like OCPP and OCPI, has constructed a complete, safe, and efficient technical framework for EV charging infrastructure.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e21",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_38a33f7e_e20",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_38a33f7e_e20",
+    "conflict_with": []
+  },
+  {
+    "claim": "Manufacturers must ensure their EV chargers comply with CE certification to launch in the European market.",
+    "entity": "CE certification",
+    "topic": "policy",
+    "excerpt": "To successfully launch charging products in the European market, manufacturers must ensure their EV chargers comply with mandatory requirements such as CE certification and RoHS directives, while adhering to relevant technical standards and performance specifications for charging stations.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e22",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Manufacturers must ensure their EV chargers comply with RoHS directives to launch in the European market.",
+    "entity": "RoHS directives",
+    "topic": "policy",
+    "excerpt": "To successfully launch charging products in the European market, manufacturers must ensure their EV chargers comply with mandatory requirements such as CE certification and RoHS directives, while adhering to relevant technical standards and performance specifications for charging stations.",
+    "source_id": "s_38a33f7e",
+    "date": "2026-01-26",
+    "excerpt_found": true,
+    "evidence_id": "s_38a33f7e_e23",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_38a33f7e_e22",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_38a33f7e_e22",
+    "conflict_with": []
+  },
+  {
+    "claim": "The year 2025 added around 2.5 million new fully electric vehicles to European roads, with over 18% of all cars sold being electric.",
+    "entity": "Europe",
+    "topic": "market size",
+    "excerpt": "The year 2025 alone has added around 2.5 million new fully electric vehicles to the European roads (ACEA), with over 18% of all cars sold being electric.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2015, EV sales in Europe meant 89,000 fully electric cars for the whole year.",
+    "entity": "Europe",
+    "topic": "market size",
+    "excerpt": "Just consider that ten years ago, in 2015, EV sales in Europe only meant 89,000 fully electric cars for the whole year.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2015,
+    "status": "needs_review",
+    "reason": "Figure is about 11 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe reached 202,709 publicly accessible DC chargers by mid-2025.",
+    "entity": "Europe",
+    "topic": "infrastructure",
+    "excerpt": "Europe quietly crossed 1 million public charging points (ICCT), with fast-charger capacity growing significantly, reaching 202,709 publicly accessible DC chargers by mid-2025.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Denmark increased its DC deployments by 79% year-over-year in 2025.",
+    "entity": "Denmark",
+    "topic": "growth",
+    "excerpt": "The biggest growers for DC deployments year-over-year have been Denmark (+79%), Italy (+62%), and Belgium & Austria (both +59%).",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Italy increased its DC deployments by 62% year-over-year in 2025.",
+    "entity": "Italy",
+    "topic": "growth",
+    "excerpt": "The biggest growers for DC deployments year-over-year have been Denmark (+79%), Italy (+62%), and Belgium & Austria (both +59%).",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Belgium increased its DC deployments by 59% year-over-year in 2025.",
+    "entity": "Belgium",
+    "topic": "growth",
+    "excerpt": "The biggest growers for DC deployments year-over-year have been Denmark (+79%), Italy (+62%), and Belgium & Austria (both +59%).",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Austria increased its DC deployments by 59% year-over-year in 2025.",
+    "entity": "Austria",
+    "topic": "growth",
+    "excerpt": "The biggest growers for DC deployments year-over-year have been Denmark (+79%), Italy (+62%), and Belgium & Austria (both +59%).",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_833739c3_e6",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_833739c3_e6",
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe is targeting roughly 3 to 3.5 million public chargers by 2030.",
+    "entity": "Europe",
+    "topic": "market size",
+    "excerpt": "Europe is targeting roughly 3 to 3.5 million public chargers by 2030, which means adding several hundred thousand a year, to ~2.2 million chargers across the next five years.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Germany's 'Charging Infrastructure Masterplan II' earmarks €6.3 billion in investment to reach 1 million publicly accessible chargers by 2030.",
+    "entity": "Germany",
+    "topic": "policy",
+    "excerpt": "Policies like Germany’s “Charging Infrastructure Masterplan II” help – it has €6.3 billion in investment earmarked to deploy more chargers in the country, hoping to reach 1 million publicly accessible chargers in the country itself by 2030.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The European Union has planned to soften its 2035 combustion engine ban to a 90% reduction.",
+    "entity": "European Union",
+    "topic": "policy",
+    "excerpt": "Under heavy pressure from large automakers and certain member states, the European Union has reportedly now planned to soften its 2035 combustion engine ban to a 90% reduction instead.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2035,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt qualifies the EU plan as 'reportedly', which is omitted in the claim's definitive statement.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Under the EU’s AFIR, member states must have car charging locations at least every 60 km by the end of 2027, with at least 600 kW per site.",
+    "entity": "AFIR",
+    "topic": "policy",
+    "excerpt": "Under the EU’s Alternative Fuels Infrastructure Regulation (AFIR), member states now have hard obligations for public charging on the main TEN-T corridors. By the end of 2027, core parts of the network must have:\n- Car charging locations at least every 60 km, with at least 600 kW per site and at least two chargers that can do 150 kW or more.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2027,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt specifies that these requirements apply to 'core parts of the network' on main TEN-T corridors, whereas the claim implies a mandate for all charging locations across member states.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Under the EU’s AFIR, heavy-duty locations must have at least 2.8 MW total capacity and 350 kW connectors every 120 km on half of the TEN-T core network.",
+    "entity": "AFIR",
+    "topic": "policy",
+    "excerpt": "- Heavy-duty locations with at least 2.8 MW total capacity and 350 kW connectors every 120 km on half of the TEN-T core network, rising to 3.6 MW at every 60 km by 2030.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Based on Driivz’s survey of 300 Charge Point Operators, more than 90% expect grid capacity to hinder their growth over the next 12 months.",
+    "entity": "Driivz",
+    "topic": "infrastructure",
+    "excerpt": "In fact, based on Driivz’s survey of 300 Charge Point Operators (CPOs) & charging-related employees in Europe and North America,more than 90% of these companies brought out one key issue – they expect grid capacity to hinder their growth over the next 12 months.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt states the survey covers CPOs in 'Europe and North America', while the claim omits the geographic scope of the respondents.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Tesla’s Oasis Supercharger in California has 168 Superchargers and is mostly running fully off-grid thanks to an 11 MW solar array.",
+    "entity": "Tesla",
+    "topic": "infrastructure",
+    "excerpt": "Tesla’s Oasis Supercharger in California, with 168 Superchargers (!), is mostly running fully off-grid thanks to the 11 MW solar array that they’ve built next to the site.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Tesla’s Oasis Supercharger has ten Tesla Megapacks connected to it for 39 MWh of storage.",
+    "entity": "Tesla",
+    "topic": "infrastructure",
+    "excerpt": "The system also has ten Tesla Megapacks connected to it for 39 MWh of storage, making it a solid microgrid buildout just for the huge charging site.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Excerpt does not support the claim: The excerpt does not explicitly identify the location as 'Tesla's Oasis Supercharger', referring only to 'The system'.",
+    "confidence": 0.39,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Seed & Greet location in Kreuz Hilden, Germany has 62 DC stalls situated beneath a 1 MWp solar canopy and feeds from an on-site 2 MWh battery system.",
+    "entity": "Seed & Greet",
+    "topic": "infrastructure",
+    "excerpt": "We also see an increasing number of solar+charging buildouts in Europe, with a great visible example of that being the Seed & Greet location in Kreuz Hilden, Germany – all 62 DC stalls from several brands station sit beneath a 1 MWp solar canopy, and feed from an on-site 2 MWh battery system.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e16",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt states the stalls are 'from several brands', which conflicts with the term 'Greet' in the location name implying a single provider, though the numbers match.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Renault Group, We Drive Solar and MyWheels launched Europe's largest V2G car-sharing project in Utrecht.",
+    "entity": "Renalt Group",
+    "topic": "technology",
+    "excerpt": "In Utrecht, Renault Group, We Drive Solar and MyWheels switched on what is currently Europe’s largest V2G car-sharing project:",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e17",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The V2G car-sharing project in Utrecht started with 50 Renault 5 E-Tech EVs and plans to scale to 500 V2G-capable vehicles.",
+    "entity": "Renault",
+    "topic": "market size",
+    "excerpt": "50 Renault 5 E-Tech EVs live today, scaling to 500 V2G-capable vehicles, feeding power back to the grid using bidirectional chargers. The fleet will soon include the Renault 4 E‑Tech electric, Renault Megane E‑Tech electric and Renault Scenic E‑Tech electric.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e18",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: Excerpt does not mention Utrecht or a car-sharing project.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The budget for the V2G car-sharing project in Utrecht is around 100 million euros.",
+    "entity": "Renault",
+    "topic": "market size",
+    "excerpt": "The project budget is around 100 million euros, and it directly targets local grid stability problems.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e19",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Kia and Hyundai are offering V2G services in the Netherlands starting from the end of 2025.",
+    "entity": "Kia",
+    "topic": "technology",
+    "excerpt": "You can now find anyone from Kia and Hyundai offering V2G as a commercialised, customer-focused service in the Netherlands from the end of 2025 (for Kia EV9 and Hyundai Ioniq 9), to Mercedes-Benz and Renault partnering with The Mobility House to bring this to life in Europe, with such offer starting with the electric CLA.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e20",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Mercedes-Benz and Renault are partnering with The Mobility House to offer V2G services in Europe, starting with the electric CLA.",
+    "entity": "Mercedes-Benz",
+    "topic": "technology",
+    "excerpt": "You can now find anyone from Kia and Hyundai offering V2G as a commercialised, customer-focused service in the Netherlands from the end of 2025 (for Kia EV9 and Hyundai Ioniq 9), to Mercedes-Benz and Renault partnering with The Mobility House to bring this to life in Europe, with such offer starting with the electric CLA.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e21",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The EU estimates that V2G rollout could offset about 25% of the €584B in grid upgrade needs.",
+    "entity": "EU",
+    "topic": "infrastructure",
+    "excerpt": "The EU estimates we could offset about 25% of the €584B in grid upgrade needs with the V2G rollout.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e22",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IONITY secured financing of up to €600 million, including €450 million in committed green loan facilities and an option to increase by up to €150 million.",
+    "entity": "IONITY",
+    "topic": "other",
+    "excerpt": "IONITY secured financing of up to €600 million, including €450 million in committed green loan facilities and an option to increase the credit line by up to €150 million later for future growth.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e23",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The loan transaction for IONITY supports the plan to more than double its existing network of over 5,000 charging points across more than 700 locations.",
+    "entity": "IONITY",
+    "topic": "infrastructure",
+    "excerpt": "This loan transaction, provided by nine international commercial banks, is the largest such financing in the European EV charging industry to date and supports the plan to more than double its existing network of over 5,000 charging points across more than 700 locations.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e24",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Electra secured a €433 million green loan, bringing its total financing above 1 billion euros since 2021.",
+    "entity": "Electra",
+    "topic": "other",
+    "excerpt": "Electra secured a €433 million green loan, bringing its total financing above 1 billion euros since 2021, with around 500 DC fast charging stations live and a target of 2,200 by 2030.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e25",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2021,
+    "status": "needs_review",
+    "reason": "Figure is about 5 years old",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.2,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Electra has around 500 DC fast charging stations live and targets 2,200 by 2030.",
+    "entity": "Electra",
+    "topic": "infrastructure",
+    "excerpt": "Electra secured a €433 million green loan, bringing its total financing above 1 billion euros since 2021, with around 500 DC fast charging stations live and a target of 2,200 by 2030.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e26",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AFIF's most recent funding round sends out €600M across 70 charging projects.",
+    "entity": "AFIF",
+    "topic": "other",
+    "excerpt": "And these weren’t the only rounds, with both international commercial banks and the European Investment Bank (EIB) providing the support for many CPOs across Europe, alongside with the funding rounds of AFIF, the most recent round of which sends out €600M across 70 charging projects.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e27",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "EVgo secured $225M financing in 2025.",
+    "entity": "EVgo",
+    "topic": "other",
+    "excerpt": "With some equivalent examples also taken place in the US side, like EVgo’s $225M financing this year, it is a clear sign that the large institutions are now looking at the already-built charging networks as stable assets to loan against, and the business models are looking sustainable with actual revenue coming from network-wide utilization.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e28",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Average charging power deployments exceed 350 kW per charge point.",
+    "entity": "V2G",
+    "topic": "technology",
+    "excerpt": "A very clear part of EV charging trends in 2025 was the average charging power deployed increasing significantly. Over 350 kW deployments per charge point are nothing to be surprised about nowadays, even if most EVs still can’t reach it on their side yet.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e29",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Milence plans for 284 MCS charging points across 71 locations in ten EU member states by 2027.",
+    "entity": "Milence",
+    "topic": "infrastructure",
+    "excerpt": "Milence, the Daimler Truck, Traton and Volvo Group joint venture, has set a target of 1,700 public truck charging points by 2027, and of these it plans for 284 MCS charging points across 71 locations in ten EU member states.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e30",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2027,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The claim attributes the target to 2027, but the excerpt associates the 2027 date with the broader target of 1,700 points, leaving the specific timeline for the 284 MCS points ambiguous.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The EU truck fleet will require 22 to 28 GW of charging power by 2030.",
+    "entity": "ICCT",
+    "topic": "market size",
+    "excerpt": "Per the ICCT, the EU truck fleet will require 22 to 28 GW of charging power by 2030, split across about 150k to 175k private chargers and 60k to 80k public chargers.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e31",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "BYD aims to install 200-300 ultra-fast chargers in Europe by mid-2026.",
+    "entity": "BYD",
+    "topic": "other",
+    "excerpt": "The other significant development is that certain players are planning to bring 1,000kW+ chargers for passenger cars to Europe in 2026. This approach is spearheaded by the Chinese-but-now-global automaker BYD, which aims to install 200-300 of its ultra-fast (or should we call them mega-fast?) chargers in Europe already by mid-2026.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e32",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "BYD's 1000V models like the Han L can add about 400km of range in five minutes of charging.",
+    "entity": "BYD",
+    "topic": "technology",
+    "excerpt": "They have shown it working in China already, and certain EV brands running on BYD architecture like Denza and their own Han L model, which runs on 1000V, can ‘take in’ that power. This means adding about 400km worth of range in just five minutes.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e33",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt applies the 400km/5min figure to_DENZA and Han L models running on BYD architecture, not generally to all 'BYD's 1000V models'.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Ionity and bk World opened its first lounge in Portugal with six 350 kW chargers on site.",
+    "entity": "Ionity",
+    "topic": "infrastructure",
+    "excerpt": "bk World world as now rolled out their modular charging-site lounges with several partners like Tesla, Fastned and Ionity. Just in December, Ionity and bk World opened its first lounge in Portugal, with six 350 kW chargers on site.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e34",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Porsche launched its sixth charging lounge in Leonberg near Stuttgart.",
+    "entity": "Porsche",
+    "topic": "infrastructure",
+    "excerpt": "Porsche launched its sixth charging lounge in Leonberg near Stuttgart, with a premium feel all around.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e35",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Ev charging in CEE countries like Spain, Czechia, Slovenia, Slovakia, and Poland is leveraging 350 kW chargers immediately, allowing them to leapfrog older 50 kW standards.",
+    "entity": "Fastned",
+    "topic": "technology",
+    "excerpt": "The EV markets that started scaling up a decade ago built up charging networks that had 50 kW as the fast charging standard. Now, the markets that are in the same spot of early large growth, just starting later, can benefit from deploying the 350 kW chargers immediately.",
+    "source_id": "s_833739c3",
+    "date": "2026-01-02",
+    "excerpt_found": true,
+    "evidence_id": "s_833739c3_e36",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Europe’s EV charging network expanded exponentially between 2020 and 2024, even as sales of major European countries decreased from 2023 to 2024 as the impact of government policies and incentive programs demonstrating a strategic commitment to electric transportation.",
+    "entity": "Europe",
+    "topic": "infrastructure",
+    "excerpt": "Europe’s EV charging network expanded exponentially between 2020 and 2024, even as sales of major European countries decreased from 2023 to 2024 as the impact of government policies and incentive programs demonstrating a strategic commitment to electric transportation.",
+    "source_id": "s_2808fae9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_2808fae9_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The EV-to-charging-point (EV/CP) ratio provides a more precise assessment, with lower values indicating improved accessibility and less network strain.",
+    "entity": "EV-to-charging-point (EV/CP) ratio",
+    "topic": "technology",
+    "excerpt": "The EV-to-charging-point (EV/CP) ratio provides a more precise assessment, with lower values indicating improved accessibility and less network strain.",
+    "source_id": "s_2808fae9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_2808fae9_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The rapid growth of EV adoption risks overloading the capacity of existing power grids, particularly during peak times, creating a mismatch.",
+    "entity": "existing power grids",
+    "topic": "infrastructure",
+    "excerpt": "The rapid growth of EV adoption risks overloading the capacity of existing power grids, particularly during peak times, creating a mismatch.",
+    "source_id": "s_2808fae9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_2808fae9_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Investing in grid infrastructure will help address this problem of instability.",
+    "entity": "grid infrastructure",
+    "topic": "infrastructure",
+    "excerpt": "Investing in grid infrastructure will help address this problem of instability.",
+    "source_id": "s_2808fae9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_2808fae9_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "balancing EV charging demand with intermittent renewable energy production",
+    "entity": "renewable energy production",
+    "topic": "technology",
+    "excerpt": "Another challenge is balancing EV charging demand with intermittent renewable energy production.",
+    "source_id": "s_2808fae9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_2808fae9_e5",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Germany increased its environmental bonus to €9,000 until 2025 for BEVs with a price <€40,000.",
+    "entity": "Germany",
+    "topic": "policy",
+    "excerpt": "Germany increased its environmental bonus to €9,000 until 2025 (eg, for BEVs with a price of <€40,000)",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": false,
+    "evidence_id": "s_3eb45ef9_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.43,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "France increased its environmental bonus to €7,000 until 2025 for BEVs with a price of <€45,000.",
+    "entity": "France",
+    "topic": "policy",
+    "excerpt": "France increased its environmental bonus to €7,000 until 2025 (eg, for BEVs with a price of <€45,000)",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Italy increased the premium to €6,000 and €10,000 if an ICE is traded for BEVs with a gross price of <€61,000.",
+    "entity": "Italy",
+    "topic": "policy",
+    "excerpt": "Italy increased the premium to €6,000 and €10,000 if an ICE is traded (eg, for BEVs with a gross price of <€61,000)",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Spain will be subsidized with a grant of up to €4,500 for BEVs, PHEVs, and FCEVs priced <€45,000.",
+    "entity": "Spain",
+    "topic": "policy",
+    "excerpt": "Spain 1.7 3.1 Austria 1.2 1.9 NL 1.1 1.6 EU 2.8 2.6 2.4 2.6 2.9 2.7 Average annual EVCI investments 2021-30 € thousands per EV Subsidy description Germany increased its environmental bonus to €9,000 until 2025 (eg, for BEVs with a price [...] subsidy amounts from €3,000 to €5,000 for the purchase of a BEV Public Nonpublic 9.000 7.000 6.000 4.500 5.000 4.000 Maximum EV subsidy € per EV €9,000 purchase subsidy per new EV within certain criteria €2,800 in annual infrastructure investments per EV on the road by 2030 3x larger subsidies than EVCI investment needs Germany, for example, has subsidies of €9,000 per EV purchase and requires €2,800 per EV to be invested in EVCI between 2021 and 2030. While each country has different subsidy BEVs, PHEVs, and FCEVs priced <€45,000 will be subsidized with a grant of up to €4,500",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": false,
+    "evidence_id": "s_3eb45ef9_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.33,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Netherlands enacted subsidies of €4,000 for private purchase of BEVs up to a price of ~€45,000.",
+    "entity": "The Netherlands",
+    "topic": "policy",
+    "excerpt": "The Netherlands enacted subsidies of €4,000 for private purchase of BEVs up to a price of ~€45,000",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Austria's subsidy amounts increased from €3,000 to €5,000 for the purchase of a BEV.",
+    "entity": "Austria",
+    "topic": "policy",
+    "excerpt": "Germany increased its environmental bonus to €9,000 until 2025 (eg, for BEVs with a price [...] subsidy amounts from €3,000 to €5,000 for the purchase of a BEV",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); age unknown (no page date or figure year)",
+    "confidence": 0.47,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The cost of charging points will average €2.7 k per EV, lower than subsidies in most countries.",
+    "entity": "EU",
+    "topic": "infrastructure",
+    "excerpt": "C| The cost of charging points will average €2.7 k per EV, lower than subsidies in most countries",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e7",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); age unknown (no page date or figure year)",
+    "confidence": 0.5,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Germany requires €2,800 per EV to be invested in EVCI between 2021 and 2030.",
+    "entity": "Germany",
+    "topic": "infrastructure",
+    "excerpt": "Germany, for example, has subsidies of €9,000 per EV purchase and requires €2,800 per EV to be invested in EVCI between 2021 and 2030.",
+    "source_id": "s_3eb45ef9",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3eb45ef9_e8",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

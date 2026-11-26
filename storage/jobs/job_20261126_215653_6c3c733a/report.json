@@ -1,0 +1,17 @@
+{
+  "job_id": "job_20261126_215653_6c3c733a",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "AI-generated draft for consultant review. Not final client advice. Not enough reliable evidence passed validation to write a full research brief.",
+      "citations": [],
+      "needs_review": true
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [],
+  "pdf_path": "storage/reports\\job_20261126_215653_6c3c733a.pdf",
+  "warnings": [
+    "Insufficient confirmed evidence after validation; full aggregation was skipped."
+  ]
+}

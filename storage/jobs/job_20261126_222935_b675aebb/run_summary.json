@@ -1,0 +1,25 @@
+{
+  "job_id": "job_20261126_222935_b675aebb",
+  "question": ". E-commerce Market in India",
+  "created_at": "2026-11-26T22:33:42.916949",
+  "status": "completed",
+  "statistics": {
+    "tasks": 5,
+    "sources": 84,
+    "extracted_evidence": 63,
+    "validated_evidence": 63,
+    "accepted": 13,
+    "needs_review": 45,
+    "rejected": 5
+  },
+  "outputs": {
+    "report_json": "storage\\jobs\\job_20261126_222935_b675aebb\\report.json",
+    "validated_evidence": "storage\\jobs\\job_20261126_222935_b675aebb\\validated_evidence.json",
+    "plan_json": "storage\\jobs\\job_20261126_222935_b675aebb\\plan.json",
+    "pdf": "storage/reports\\job_20261126_222935_b675aebb.pdf"
+  },
+  "warnings": [
+    "Figures could not be read from some claims because the AI service was unavailable, so charts and tables may be incomplete.",
+    "The final wording check could not be run for 5 confirmed facts."
+  ]
+}

@@ -1,0 +1,1248 @@
+[
+  {
+    "claim": "Large Indian Banks have an average maturity score of approximately 60%.",
+    "entity": "Large Indian Banks",
+    "topic": "other",
+    "excerpt": "Large Indian Banks and Telcos are the most mature with average score of ~60% with Small Banks and Insurance are lagging far behind at ~45%",
+    "source_id": "s_3e28ddd4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3e28ddd4_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Telcos have an average maturity score of approximately 60%.",
+    "entity": "Telcos",
+    "topic": "other",
+    "excerpt": "Large Indian Banks and Telcos are the most mature with average score of ~60% with Small Banks and Insurance are lagging far behind at ~45%",
+    "source_id": "s_3e28ddd4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3e28ddd4_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_3e28ddd4_e1",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_3e28ddd4_e1",
+    "conflict_with": []
+  },
+  {
+    "claim": "Small Banks have an average maturity score of approximately 45%.",
+    "entity": "Small Banks",
+    "topic": "other",
+    "excerpt": "Large Indian Banks and Telcos are the most mature with average score of ~60% with Small Banks and Insurance are lagging far behind at ~45%",
+    "source_id": "s_3e28ddd4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3e28ddd4_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Insurance has an average maturity score of approximately 45%.",
+    "entity": "Insurance",
+    "topic": "other",
+    "excerpt": "Large Indian Banks and Telcos are the most mature with average score of ~60% with Small Banks and Insurance are lagging far behind at ~45%",
+    "source_id": "s_3e28ddd4",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_3e28ddd4_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_3e28ddd4_e3",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_3e28ddd4_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "RBI’s cybersecurity guidelines emphasize defense-in-depth, microsegmentation, and continuous monitoring.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "RBI’s cybersecurity guidelines emphasize defense-in-depth, microsegmentation, and continuous monitoring – concepts that align directly with zero trust principles.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SEBI’s CSCRF requires network segmentation and access controls that go beyond perimeter-based thinking.",
+    "entity": "SEBI",
+    "topic": "policy",
+    "excerpt": "SEBI’s CSCRF requires network segmentation and access controls that go beyond perimeter-based thinking.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "PCI DSS 4.0.1 requires internal network segmentation and multi-factor authentication for all CDE access.",
+    "entity": "PCI DSS 4.0.1",
+    "topic": "policy",
+    "excerpt": "PCI DSS 4.0.1’s requirement for internal network segmentation and multi-factor authentication for all CDE access moves in the same direction.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Phase one focuses on identity and access management – 3-6 months.",
+    "entity": "Phase one",
+    "topic": "other",
+    "excerpt": "Phase one focuses on identity and access management – 3-6 months.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Phase two addresses device trust – 2-4 months.",
+    "entity": "Phase two",
+    "topic": "other",
+    "excerpt": "Phase two addresses device trust – 2-4 months.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Phase three tackles network microsegmentation – 6-12 months.",
+    "entity": "Phase three",
+    "topic": "other",
+    "excerpt": "Phase three tackles network microsegmentation – 6-12 months.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e6",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero trust is not a product you purchase.",
+    "entity": "Zero trust",
+    "topic": "technology",
+    "excerpt": "Zero trust is not a product you purchase. It is an architectural approach built on a simple principle – never trust, always verify.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e7",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A phased implementation typically spans 12-24 months.",
+    "entity": "zero trust",
+    "topic": "other",
+    "excerpt": "Q: How long does it take to implement zero trust in a bank? A: A phased implementation typically spans 12-24 months. Identity and access management improvements can be implemented in 3-6 months, with network microsegmentation taking 6-12 months.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e8",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; confirmed by 2 independent sources; excerpt supports the claim (checked)",
+    "confidence": 0.825,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 1.0,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Identity and access management improvements can be implemented in 3-6 months.",
+    "entity": "zero trust",
+    "topic": "other",
+    "excerpt": "Q: How long does it take to implement zero trust in a bank? A: A phased implementation typically spans 12-24 months. Identity and access management improvements can be implemented in 3-6 months, with network microsegmentation taking 6-12 months.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e9",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_d6342be6_e4",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_d6342be6_e4",
+    "conflict_with": []
+  },
+  {
+    "claim": "Network microsegmentation can be implemented in 6-12 months.",
+    "entity": "zero trust",
+    "topic": "other",
+    "excerpt": "Q: How long does it take to implement zero trust in a bank? A: A phased implementation typically spans 12-24 months. Identity and access management improvements can be implemented in 3-6 months, with network microsegmentation taking 6-12 months.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e10",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_d6342be6_e6",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_d6342be6_e6",
+    "conflict_with": []
+  },
+  {
+    "claim": "RBI does not use the term ‘zero trust’ in its guidelines, but the principles it mandates – network segmentation, strong access controls, continuous monitoring, and defense-in-depth – align directly with zero trust architecture.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "Q: Is zero trust mandated by RBI? A: RBI does not use the term ‘zero trust’ in its guidelines, but the principles it mandates – network segmentation, strong access controls, continuous monitoring, and defense-in-depth – align directly with zero trust architecture.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e11",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero trust generates substantially more data than traditional perimeter security.",
+    "entity": "Zero trust",
+    "topic": "technology",
+    "excerpt": "Zero trust generates substantially more data than traditional perimeter security – every access decision, device posture assessment, and policy evaluation creates a log entry.",
+    "source_id": "s_d6342be6",
+    "date": "2026-05-13",
+    "excerpt_found": true,
+    "evidence_id": "s_d6342be6_e12",
+    "task_id": "t3",
+    "task_ids": [
+      "t3",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India lost over ₹23,000 crore to financial cyber fraud in 2025.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "India lost over ₹23,000 crore to financial cyber fraud in 2025.",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_bbd2282f_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "BFSI cyberattacks surged 25% year-on-year.",
+    "entity": "BFSI",
+    "topic": "growth",
+    "excerpt": "BFSI cyberattacks surged 25% year-on-year.",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_bbd2282f_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Reserve Bank of India identified Zero Trust Architecture as a foundational pillar of cyber resilience for regulated entities in its June 2025 Financial Stability Report.",
+    "entity": "Reserve Bank of India",
+    "topic": "policy",
+    "excerpt": "In its June 2025 Financial Stability Report, the Reserve Bank of India explicitly identified Zero Trust Architecture as a foundational pillar of cyber resilience for regulated entities.",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_bbd2282f_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RBI's Annual Report for FY 2024–25 recorded 353 penalties totalling ₹54.78 crore for non‑compliance across regulated entities.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "RBI's Annual Report for FY 2024–25 recorded 353 penalties totalling ₹54.78 crore for non‑compliance across regulated entities.",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": false,
+    "evidence_id": "s_bbd2282f_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.41,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.5,
+      "recency": 0.8,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Identity‑first access with MFA and biometrics was mandated under 2025 Payment Directions.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "- Identity-first access: MFA with biometrics mandated under 2025 Payment Directions — core Zero Trust requirement",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_bbd2282f_e5",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Continuous monitoring exercises called CART require real‑time threat hunting capability.",
+    "entity": "RBI",
+    "topic": "technology",
+    "excerpt": "- Continuous monitoring: CART (Cyber Attack Readiness and Testing) exercises requiring real-time threat hunting capability",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_bbd2282f_e6",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "NetNXT has over 11 years of experience and more than 500 enterprise clients.",
+    "entity": "NetNXT",
+    "topic": "other",
+    "excerpt": "NetNXT is India's trusted MSSP with 11+ years of experience and 500+ enterprise clients.",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_bbd2282f_e7",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "₹23,000 crore was lost to financial fraud in 2025, according to the RBI's June 2025 Financial Stability Report.",
+    "entity": "RBI",
+    "topic": "market size",
+    "excerpt": "With the RBI's June 2025 Financial Stability Report placing it at the centre of cyber resilience expectations — and ₹23,000 crore lost to financial fraud in 2025 — the question is no longer whether Indian banks should implement Zero Trust.",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_bbd2282f_e8",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Duplicate of s_bbd2282f_e1",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_bbd2282f_e1",
+    "conflict_with": []
+  },
+  {
+    "claim": "The three most common breach vectors in Indian BFSI in 2025 are insider threats, compromised credentials, and third‑party supply chain attacks.",
+    "entity": "Indian BFSI",
+    "topic": "other",
+    "excerpt": "For banks, it matters because perimeter-based security fails completely against insider threats, compromised credentials, and third‑party supply chain attacks — the three most common breach vectors in Indian BFSI in 2025.",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": false,
+    "evidence_id": "s_bbd2282f_e9",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The RBI issued 353 penalties in fiscal year 2024–25 for non‑compliance with Zero Trust expectations.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "While not yet a hard legislative mandate, RBI's supervisory expectations, CART exercises, and continuous monitoring requirements effectively make Zero Trust implementation necessary for compliance — and the 353 penalties issued in FY 2024–25 demonstrate the cost of falling short.",
+    "source_id": "s_bbd2282f",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_bbd2282f_e10",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt states the penalties demonstrate the cost of falling short of expectations but does not explicitly categorize them as penalties 'for non-compliance with Zero Trust expectations' specifically, nor does it confirm the exclusivity of the cause.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Regulators including the Reserve Bank of India (RBI) and the European Union's DORA require demonstrable proof of strong internal controls, data-centric protection, and operational resilience from financial institutions.",
+    "entity": "Reserve Bank of India (RBI)",
+    "topic": "policy",
+    "excerpt": "Regulators across the globe, from the Reserve Bank of India (RBI) to the European Union's DORA (Digital Operational Resilience Act), are demanding more than just perimeter security. They require demonstrable proof of strong internal controls, data-center protection, and operational resilience.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.469,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Financial institutions in India operate under regulation from the Reserve Bank of India (RBI) and CERT-IN.",
+    "entity": "CERT-IN",
+    "topic": "policy",
+    "excerpt": "Financial institutions in India operate under stringent directives from the RBI and CERT-IN.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Indian regulatory requirements for financial institutions include compliance with the DPDPA, access control standards, and incident reporting protocols.",
+    "entity": "DPDPA",
+    "topic": "policy",
+    "excerpt": "We ensure your Zero Trust strategy not only follows global best practices but is also perfectly aligned with Indian requirements for data protection (including the DPDPA), access control, and incident reporting.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Excerpt does not support the claim: excerpt does not specify financial institutions",
+    "confidence": 0.39,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust implementation typically takes 12-24 months.",
+    "entity": "Zero Trust",
+    "topic": "technology",
+    "excerpt": "Zero Trust implementation typically takes 12-24 months through a phased approach, starting with identity management and progressing through network segmentation to full data protection.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_d6342be6_e8",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_d6342be6_e8",
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust ROI is typically realized within 18 months.",
+    "entity": "Zero Trust",
+    "topic": "technology",
+    "excerpt": "Zero Trust ROI is typically realized within 18 months through reduced breach costs, improved compliance posture, and accelerated digital transformation capabilities.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust helps financial institutions exceed RBI, DORA, and DPDPA requirements.",
+    "entity": "Zero Trust",
+    "topic": "policy",
+    "excerpt": "Zero Trust helps financial institutions exceed RBI, DORA, and DPDPA requirements by providing demonstrable proof of data‑centric protection, strong access controls, and operational resilience.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.469,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust Architecture is a security framework that assumes no user or device is trusted by default, requiring continuous verification of every access request to protect financial data and systems.",
+    "entity": "Zero Trust Architecture",
+    "topic": "technology",
+    "excerpt": "Zero Trust Architecture is a security framework that assumes no user or device is trusted by default, requiring continuous verification of every access request to protect financial data and systems.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e7",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust requires continuous monitoring, deep logging, and automation (like SOAR) to respond to threats in real‑time.",
+    "entity": "Zero Trust",
+    "topic": "technology",
+    "excerpt": "Zero Trust is not a \"set and forget\" project. It requires continuous monitoring of all traffic, deep logging, and using automation (like SOAR) to respond to threats in real‑time.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e8",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.469,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CREST independently validates expertise in the Zero Trust domain.",
+    "entity": "CREST",
+    "topic": "technology",
+    "excerpt": "Partnering with a firm whose expertise in this domain is independently validated by both global (CREST) and national (CERT‑IN) authorities is the most prudent and defensible path to success.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e9",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.469,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CERT‑IN independently validates expertise in the Zero Trust domain.",
+    "entity": "CERT‑IN",
+    "topic": "technology",
+    "excerpt": "Partnering with a firm whose expertise in this domain is independently validated by both global (CREST) and national (CERT‑IN) authorities is the most prudent and defensible path to success.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e10",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_e5827e71_e9",
+    "confidence": 0.469,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_e5827e71_e9",
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust architecture is designed for a modern, perimeter‑less world enabling secure adoption of cloud banking systems, mobile apps, and FinTech partnerships without sacrificing security.",
+    "entity": "Zero Trust architecture",
+    "topic": "technology",
+    "excerpt": "A Zero Trust architecture is designed for the modern, perimeter‑less world, allowing you to securely adopt cloud banking systems, mobile apps, and FinTech partnerships without sacrificing security.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e11",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.469,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust significantly reduces insider risk by verifying every request and enforcing the principle of least privilege.",
+    "entity": "Zero Trust",
+    "topic": "technology",
+    "excerpt": "By verifying every request and enforcing the principle of least privilege, Zero Trust significantly reduces the risk posed by both malicious insiders and employees whose credentials have been compromised.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e12",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Micro‑segmentation contains the blast radius of an attack.",
+    "entity": "Micro‑segmentation",
+    "topic": "technology",
+    "excerpt": "Micro‑segmentation contains the \"blast radius\" of an attack.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e13",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.439,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.5,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust ensures that a single compromised endpoint does not escalation into a catastrophic, headline‑making data breach by preventing lateral movement.",
+    "entity": "Zero Trust",
+    "topic": "technology",
+    "excerpt": "By preventing lateral movement, Zero Trust ensures that a single compromised endpoint does not escalation into a catastrophic, headline‑making data breach.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e14",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.469,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust allows financial institutions to demonstrate to regulators such as the RBI that they have implemented a modern, data‑centric security model exceeding basic compliance requirements.",
+    "entity": "Zero Trust",
+    "topic": "policy",
+    "excerpt": "Confidently demonstrate to regulators like the RBI and international bodies that you have implemented a modern, data‑centric security model that far exceeds basic compliance requirements.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": false,
+    "evidence_id": "s_e5827e71_e15",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.724,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

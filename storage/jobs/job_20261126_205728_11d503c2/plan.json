@@ -1,0 +1,108 @@
+{
+  "research_objectives": [
+    "Assess the current size and recent growth of the electric vehicle charging infrastructure market in Europe.",
+    "Identify the regulatory and policy frameworks influencing EV charger deployment across European countries.",
+    "Analyze prevailing charging technologies, standards, and emerging innovations shaping the market.",
+    "Evaluate the competitive landscape, including leading providers, their offerings, and market shares.",
+    "Identify key barriers, risks, and uncertainty factors affecting market development."
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market size and growth analysis",
+      "search_queries": [
+        "Europe electric vehicle charging station market size 2023",
+        "European EV charging infrastructure revenue forecast 2024-2028",
+        "EU electric vehicle charger deployment statistics 2022",
+        "regional breakdown of EV charger installations Europe"
+      ],
+      "research_questions": [
+        "What is the current market size (revenue and number of stations) for EV charging infrastructure in Europe?",
+        "What has been the annual growth rate of the market over the past three years?",
+        "What are the projected market size and growth trajectory through 2028?"
+      ],
+      "expected_evidence": "industry reports",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Regulatory and policy landscape",
+      "search_queries": [
+        "European Union EV charging infrastructure policy 2023",
+        "national subsidies for EV chargers Europe 2022",
+        "EU regulations on charger standards and interoperability",
+        "government funding programs for electric vehicle charging stations Europe"
+      ],
+      "research_questions": [
+        "What EU-level policies and directives affect EV charging infrastructure deployment?",
+        "Which national incentive schemes exist across major European countries?",
+        "How do standards and interoperability regulations shape market entry and operation?"
+      ],
+      "expected_evidence": "regulatory documents",
+      "priority": "high"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Technology trends and standards",
+      "search_queries": [
+        "fast charging technology standards Europe 2023",
+        "DC fast charger power levels Europe adoption",
+        "wireless EV charging pilot projects Europe",
+        "grid impact of high-power EV chargers Europe"
+      ],
+      "research_questions": [
+        "What charging technologies (e.g., CCS, CHAdeMO, GB/T) dominate the European market?",
+        "How rapidly are high‑power (≥150 kW) fast chargers being rolled out?",
+        "What emerging technologies such as ultra‑fast or wireless charging are being tested or deployed?",
+        "How are grid integration and energy management challenges being addressed?"
+      ],
+      "expected_evidence": "technical white papers",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Competitive landscape assessment",
+      "search_queries": [
+        "leading commercial providers of EV charging stations Europe",
+        "company EV charger product portfolio Europe",
+        "market share of top EV charging network operators Europe",
+        "case studies of EV charging deployment by major firms Europe"
+      ],
+      "research_questions": [
+        "Who are the major commercial operators providing EV charging infrastructure in Europe?",
+        "What are their flagship products/services and target customer segments?",
+        "What is each operator's market share and geographic coverage?"
+      ],
+      "expected_evidence": "company filings",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Barriers, risks and uncertainty analysis",
+      "search_queries": [
+        "challenges to EV charging infrastructure rollout Europe",
+        "grid capacity constraints for EV chargers Europe",
+        "consumer adoption barriers to public EV charging Europe",
+        "investment risk factors for EV charging projects Europe"
+      ],
+      "research_questions": [
+        "What technical and financial barriers limit expansion of charging infrastructure?",
+        "How does grid capacity constrain deployment of high‑power chargers?",
+        "What consumer behavior or usage issues affect utilization of public chargers?",
+        "Which risk factors deter investors and affect project financing?"
+      ],
+      "expected_evidence": "industry analyses",
+      "priority": "low"
+    }
+  ],
+  "industry": "EV",
+  "geography": "Europe",
+  "timeframe": "Last 3 years",
+  "assumptions": [
+    "Assume the intended geographic focus is Europe, overriding the provided India context.",
+    "Timeframe refers to the most recent three-year period (2023‑2026).",
+    "Scope includes public and semi‑public charging stations, excluding private home chargers.",
+    "EV refers to battery electric vehicles only.",
+    "Relevant data are expected to be available from public industry reports, regulatory publications, and company disclosures."
+  ]
+}

@@ -1,0 +1,1875 @@
+[
+  {
+    "claim": "The semiconductor industry plays a crucial role in powering modern technologies, from smartphones to cars, medical devices, and beyond.",
+    "entity": "semiconductor industry",
+    "topic": "technology",
+    "excerpt": "The semiconductor industry plays a crucial role in powering modern technologies, from smartphones to cars, medical devices, and beyond.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e1",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.649,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Despite its potential to become a key player in semiconductor manufacturing, India faces a series of hurdles that must be addressed for the country to capitalize on this critical sector.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "Despite its potential to become a key player in semiconductor manufacturing, India faces a series of hurdles that must be addressed for the country to capitalize on this critical sector.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e2",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The government has recognized this demand and is taking steps to boost the domestic production of semiconductors, including incentives under the Semiconductor and Display Fabrication Policy (2021).",
+    "entity": "Semiconductor and Display Fabrication Policy",
+    "topic": "policy",
+    "excerpt": "The government has recognized this demand and is taking steps to boost the domestic production of semiconductors, including incentives under the Semiconductor and Display Fabrication Policy (2021).",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e3",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2021,
+    "status": "needs_review",
+    "reason": "User-generated source; figure is about 5 years old",
+    "confidence": 0.527,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.2,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "One of the biggest challenges for India’s semiconductor industry is its dependency on raw materials and components imported from other countries.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "One of the biggest challenges for India’s semiconductor industry is its dependency on raw materials and components imported from other countries.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e4",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Crucial materials such as silicon wafers, rare earth metals, and other specialized components are sourced primarily from countries like China, Taiwan, and South Korea.",
+    "entity": "silicon wafers",
+    "topic": "other",
+    "excerpt": "Crucial materials such as silicon wafers, rare earth metals, and other specialized components are sourced primarily from countries like China, Taiwan, and South Korea.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e5",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.629,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India lacks local sources for these raw materials, and the global supply chain is prone to disruptions due to geopolitical tensions, pandemics, or natural disasters.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "India lacks local sources for these raw materials, and the global supply chain is prone to disruptions due to geopolitical tensions, pandemics, or natural disasters.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e6",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "This dependency on foreign suppliers exposes India to external risks, including price volatility, supply delays, and trade restrictions, all of which can have a significant impact on the domestic manufacturing of semiconductors.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "This dependency on foreign suppliers exposes India to external risks, including price volatility, supply delays, and trade restrictions, all of which can have a significant impact on the domestic manufacturing of semiconductors.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e7",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "While India has made strides in building its semiconductor industry, it is still in the early stages compared to other nations like Taiwan, South Korea, and the United States. The country does not have the necessary infrastructure to support large‑scale semiconductor manufacturing.",
+    "entity": "India",
+    "topic": "infrastructure",
+    "excerpt": "While India has made strides in building its semiconductor industry, it is still in the early stages compared to other nations like Taiwan, South Korea, and the United States. The country does not have the necessary infrastructure to support large‑scale semiconductor manufacturing.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": false,
+    "evidence_id": "s_09206401_e8",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.379,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Semiconductor fabrication plants, or fabs, are highly complex and capital‑intensive. These plants require state‑of‑the‑art technology, cleanroom environments, and a consistent supply of power and water—resources that many Indian regions struggle to provide on a consistent basis.",
+    "entity": "semiconductor fabrication plants",
+    "topic": "infrastructure",
+    "excerpt": "Semiconductor fabrication plants, or fabs, are highly complex and capital‑intensive. These plants require state‑of‑the‑art technology, cleanroom environments, and a consistent supply of power and water—resources that many Indian regions struggle to provide on a consistent basis.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": false,
+    "evidence_id": "s_09206401_e9",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.379,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The semiconductor industry demands a highly skilled workforce in fields such as electrical engineering, materials science, and microelectronics. While India produces a large number of engineering graduates each year, there is a shortage of professionals who are specifically trained for the highly specialized nature of semiconductor design, manufacturing, and testing.",
+    "entity": "semiconductor workforce",
+    "topic": "technology",
+    "excerpt": "The semiconductor industry demands a highly skilled workforce in fields such as electrical engineering, materials science, and microelectronics. While India produces a large number of engineering graduates each year, there is a shortage of professionals who are specifically trained for the highly specialized nature of semiconductor design, manufacturing, and testing.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e10",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); user-generated source",
+    "confidence": 0.499,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "To address this gap, India will need to invest in creating educational programs tailored to the needs of the semiconductor industry.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "To address this gap, India will need to invest in creating educational programs tailored to the needs of the semiconductor industry.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e11",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India’s supply chain infrastructure, though improving, still faces significant challenges. These include inefficiencies in logistics, poor road and port connectivity, and a lack of integrated, high‑tech transport networks that can support the movement of delicate, high‑value semiconductor components.",
+    "entity": "India",
+    "topic": "infrastructure",
+    "excerpt": "India’s supply chain infrastructure, though improving, still faces significant challenges. These include inefficiencies in logistics, poor road and port connectivity, and a lack of integrated, high‑tech transport networks that can support the movement of delicate, high‑value semiconductor components.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": false,
+    "evidence_id": "s_09206401_e12",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.379,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Moreover, the global semiconductor shortage that started in 2020 highlighted the vulnerability of India’s supply chain to external disruptions.",
+    "entity": "semiconductor shortage",
+    "topic": "other",
+    "excerpt": "Moreover, the global semiconductor shortage that started in 2020 highlighted the vulnerability of India’s supply chain to external disruptions.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e13",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "China presents a risk to India’s access to raw materials needed for semiconductor production.",
+    "entity": "China",
+    "topic": "other",
+    "excerpt": "However, ongoing geopolitical tensions between major semiconductor‑producing nations like China and the United States present a risk. For instance, trade restrictions, export controls, and the rise of protectionism could impact India’s access to both the raw materials required for semiconductor production and the technological advancements needed to remain competitive in the global market.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": false,
+    "evidence_id": "s_09206401_e14",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.379,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "United States presents a risk to India’s access to technology needed for semiconductor production.",
+    "entity": "United States",
+    "topic": "other",
+    "excerpt": "However, ongoing geopolitical tensions between major semiconductor‑producing nations like China and the United States present a risk. For instance, trade restrictions, export controls, and the rise of protectionism could impact India’s access to both the raw materials required for semiconductor production and the technological advancements needed to remain competitive in the global market.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": false,
+    "evidence_id": "s_09206401_e15",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.379,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India also needs to foster strong international collaborations, especially with countries like Taiwan, South Korea, Japan, and the United States, which dominate the semiconductor manufacturing landscape.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "India also needs to foster strong international collaborations, especially with countries like Taiwan, South Korea, Japan, and the United States, which dominate the semiconductor manufacturing landscape.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e16",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Manufacturing semiconductors is an energy‑intensive process that requires large amounts of water and electricity. India’s energy mix still relies heavily on coal, which can make the environmental impact of semiconductor manufacturing significant.",
+    "entity": "semiconductor manufacturing",
+    "topic": "technology",
+    "excerpt": "Manufacturing semiconductors is an energy‑intensive process that requires large amounts of water and electricity. India’s energy mix still relies heavily on coal, which can make the environmental impact of semiconductor manufacturing significant.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": false,
+    "evidence_id": "s_09206401_e17",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.379,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Additionally, semiconductor production involves the use of hazardous chemicals that need to be disposed of safely.",
+    "entity": "semiconductor production",
+    "topic": "technology",
+    "excerpt": "Additionally, semiconductor production involves the use of hazardous chemicals that need to be disposed of safely.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e18",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.649,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "To ensure that India’s semiconductor supply chain is sustainable in the long term, the industry must adopt green practices and look for ways to reduce its carbon footprint.",
+    "entity": "semiconductor industry",
+    "topic": "technology",
+    "excerpt": "To ensure that India’s semiconductor supply chain is sustainable in the long term, the industry must adopt green practices and look for ways to reduce its carbon footprint.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e19",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); user-generated source",
+    "confidence": 0.499,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "This might include investing in renewable energy sources, improving water usage efficiency, and implementing sustainable waste management systems within semiconductor fabrication plants.",
+    "entity": "semiconductor fabrication plants",
+    "topic": "technology",
+    "excerpt": "This might include investing in renewable energy sources, improving water usage efficiency, and implementing sustainable waste management systems within semiconductor fabrication plants.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e20",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.649,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India’s government has already recognized the importance of semiconductors and has introduced various incentives for setting up semiconductor fabs and other related infrastructure.",
+    "entity": "India’s government",
+    "topic": "policy",
+    "excerpt": "India’s government has already recognized the importance of semiconductors and has introduced various incentives for setting up semiconductor fabs and other related infrastructure.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e21",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Continued policy support in terms of subsidies, tax benefits, and ease of doing business can encourage private sector investment.",
+    "entity": "India’s government",
+    "topic": "policy",
+    "excerpt": "India’s government has already recognized the importance of semiconductors and has introduced various incentives for setting up semiconductor fabs and other related infrastructure. Continued policy support in terms of subsidies, tax benefits, and ease of doing business can encourage private sector investment.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e22",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.629,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Collaborations between Indian companies and international semiconductor giants can help build local capabilities and enable knowledge transfer, and help set up local manufacturing facilities and R&D hubs.",
+    "entity": "Indian companies",
+    "topic": "other",
+    "excerpt": "Collaborations between Indian companies and international semiconductor giants can help build local capabilities and enable knowledge transfer. These partnerships can also help in setting up local manufacturing facilities and R&D hubs.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e23",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The government and private sector need to invest in improving logistics, supply chain efficiency, and transportation networks to ensure components can move freely and cost-effectively across the country.",
+    "entity": "government",
+    "topic": "infrastructure",
+    "excerpt": "The government and private sector need to invest in improving logistics, supply chain efficiency, and transportation networks to ensure components can move freely and cost-effectively across the country.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": false,
+    "evidence_id": "s_09206401_e24",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.379,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Developing targeted educational programs, partnerships with international universities, and fostering innovation hubs can help India build a highly skilled semiconductor workforce.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "Developing targeted educational programs, partnerships with international universities, and fostering innovation hubs can help India build a highly skilled semiconductor workforce.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e25",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The semiconductor industry in India faces significant challenges, including a reliance on imports, infrastructure gaps, and geopolitical risks.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "The semiconductor industry in India faces significant challenges, including a reliance on imports, infrastructure gaps, and geopolitical risks.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e26",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India can position itself as a strong player in the global semiconductor supply chain.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "India can position itself as a strong player in the global semiconductor supply chain.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e27",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India has the potential to not only meet its domestic semiconductor needs but also contribute to the global supply chain in a meaningful way.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "India has the potential to not only meet its domestic semiconductor needs but also contribute to the global supply chain in a meaningful way.",
+    "source_id": "s_09206401",
+    "date": "2024-12-06",
+    "excerpt_found": true,
+    "evidence_id": "s_09206401_e28",
+    "task_id": "t6",
+    "task_ids": [
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.679,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.806,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The consumption of semiconductors in India increased from $10.02 billion in 2013 to $52.58 billion by 2020 at a CAGR of 26.72%.",
+    "entity": "semiconductors",
+    "topic": "growth",
+    "excerpt": "the consumption of semiconductors in India, mostly import-based, is estimated to rise from $10.02 billion in 2013 to $52.58 billion by 2020 at a dynamic CAGR of 26.72%.",
+    "source_id": "s_d7158f52",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_d7158f52_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The consumption of mobile devices in India will grow at a CAGR of 33.4% between 2013 and 2020, raising the share of mobile devices in semiconductor revenue from 35.4% to 50.5%.",
+    "entity": "mobile devices",
+    "topic": "market share",
+    "excerpt": "The report estimates that the consumption of mobile devices will grow at a CAGR of 33.4% between 2013 and 2020, driving the share of mobile devices in semiconductor revenue up from 35.4% in 2013 to 50.5% in 2020.",
+    "source_id": "s_d7158f52",
+    "date": null,
+    "excerpt_found": false,
+    "evidence_id": "s_d7158f52_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.38,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The telecom segment in India is expected to rise at a CAGR of 26.8% during 2013-20.",
+    "entity": "telecom segment",
+    "topic": "growth",
+    "excerpt": "Moreover, the telecom segment is also expected to rise at a CAGR of 26.8% during 2013-20.",
+    "source_id": "s_d7158f52",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_d7158f52_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Imported components account for about 90% of Indian-assembled smartphones, implying domestic value addition of roughly 10%.",
+    "entity": "Indian-assembled smartphones",
+    "topic": "other",
+    "excerpt": "The Global Trade Research Initiative estimated in January 2024 that imported components account for about 90% of Indian-assembled smartphones, implying domestic value addition of roughly 10%.",
+    "source_id": "s_d7158f52",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_d7158f52_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.71,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Domestic value addition in mobile phones is 18 to 20%.",
+    "entity": "mobile phones",
+    "topic": "other",
+    "excerpt": "By July 2026, the India Cellular & Electronics Association put domestic value addition in mobile phones at 18 to 20%.",
+    "source_id": "s_d7158f52",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_d7158f52_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India's electronic sector is expected to grow from $69.6 billion in 2012 to $400 billion by 2020.",
+    "entity": "electronic sector",
+    "topic": "growth",
+    "excerpt": "India's electronic sector, which ranks among the world's largest in terms of consumption, is expected to increase from $69.6 billion in 2012 to $400 billion by 2020.",
+    "source_id": "s_d7158f52",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_d7158f52_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2020,
+    "status": "needs_review",
+    "reason": "Figure is about 6 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Demand for electronics was expected to expand at a compound annual growth rate of over 25% during that time.",
+    "entity": "demand",
+    "topic": "growth",
+    "excerpt": "It was primarily driven by an increase in demand, which was expected to expand at a compound annual growth rate of over 25% during that time.",
+    "source_id": "s_d7158f52",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_d7158f52_e7",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Imports accounted for 65% of the demand for electrical products in 2013–14.",
+    "entity": "imports",
+    "topic": "market share",
+    "excerpt": "Imports accounted for 65% of the demand for electrical products in 2013–14.",
+    "source_id": "s_d7158f52",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_d7158f52_e8",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t6"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The \"Semiconductor Market in India 2024-2029\" report has been added to ResearchAndMarkets.com's offering.",
+    "entity": "ResearchAndMarkets.com",
+    "topic": "other",
+    "excerpt": "Dublin, Dec. 27, 2024 (GLOBE NEWSWIRE) -- The \"Semiconductor Market in India 2024-2029\" report has been added to ResearchAndMarkets.com's offering.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e1",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Samsung dominates the semiconductor market due to its advanced technologies and manufacturing capabilities.",
+    "entity": "Samsung",
+    "topic": "other",
+    "excerpt": "Major companies in this sector include Samsung, Intel, SK Hynix, and Qualcomm, which dominate the market due to their advanced technologies and manufacturing capabilities.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e2",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: Claim singles out Samsung; excerpt refers to multiple companies",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Intel dominates the semiconductor market due to its advanced technologies and manufacturing capabilities.",
+    "entity": "Intel",
+    "topic": "other",
+    "excerpt": "Major companies in this sector include Samsung, Intel, SK Hynix, and Qualcomm, which dominate the market due to their advanced technologies and manufacturing capabilities.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e3",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_3675b92f_e2",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_3675b92f_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "SK Hynix dominates the semiconductor market due to its advanced technologies and manufacturing capabilities.",
+    "entity": "SK Hynix",
+    "topic": "other",
+    "excerpt": "Major companies in this sector include Samsung, Intel, SK Hynix, and Qualcomm, which dominate the market due to their advanced technologies and manufacturing capabilities.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e4",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_3675b92f_e2",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_3675b92f_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "Qualcomm dominates the semiconductor market due to its advanced technologies and manufacturing capabilities.",
+    "entity": "Qualcomm",
+    "topic": "other",
+    "excerpt": "Major companies in this sector include Samsung, Intel, SK Hynix, and Qualcomm, which dominate the market due to their advanced technologies and manufacturing capabilities.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e5",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_3675b92f_e2",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_3675b92f_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "Reliance Jio is investing heavily in infrastructure to support high-performance chips for 5G networks.",
+    "entity": "Reliance Jio",
+    "topic": "growth",
+    "excerpt": "The rollout of 5G networks is a primary catalyst for semiconductor demand in India. Major telecom companies like Reliance Jio and Bharti Airtel are investing heavily in infrastructure to support high-performance chips that enable faster data speeds and low latency.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e6",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Bharti Airtel is investing heavily in infrastructure to support high-performance chips for 5G networks.",
+    "entity": "Bharti Airtel",
+    "topic": "growth",
+    "excerpt": "The rollout of 5G networks is a primary catalyst for semiconductor demand in India. Major telecom companies like Reliance Jio and Bharti Airtel are investing heavily in infrastructure to support high-performance chips that enable faster data speeds and low latency.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e7",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_3675b92f_e6",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_3675b92f_e6",
+    "conflict_with": []
+  },
+  {
+    "claim": "Kaynes Semicon is contributing to innovation within the Indian semiconductor industry by developing specialized chips for diverse applications.",
+    "entity": "Kaynes Semicon",
+    "topic": "technology",
+    "excerpt": "Companies like Kaynes Semicon and various other local firms are contributing to innovation within the industry by developing specialized chips for diverse applications.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e8",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India faces significant challenges in attracting venture capital investments for its semiconductor market despite the government's strong push to become a global hub.",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "The Indian semiconductor market faces significant challenges, particularly in attracting venture capital (VC) investments, despite the government's strong push to establish the country as a global hub for semiconductor manufacturing.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e9",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India has limited indigenous semiconductor manufacturing capacity, resulting in high capital outlay and investment risks.",
+    "entity": "India",
+    "topic": "infrastructure",
+    "excerpt": "India has limited indigenous semiconductor manufacturing capacity, which means high capital outlay and risks for investors.",
+    "source_id": "s_3675b92f",
+    "date": "2024-12-27",
+    "excerpt_found": true,
+    "evidence_id": "s_3675b92f_e10",
+    "task_id": "t2_r1",
+    "task_ids": [
+      "t2_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.723,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.817,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India Semiconductor Market size was approximately USD 27 Billion in 2022",
+    "entity": "India Semiconductor Market",
+    "topic": "market size",
+    "excerpt": "According to a market research study published by Custom Market Insights, the demand analysis of India Semiconductor Market size & share revenue was valued at approximately USD 27 Billion in 2022 and is expected to reach USD 34.3 Billion in 2023 and is expected to reach around USD 100.2 Billion by 2032, at a CAGR of 20.1% between 2023 and 2032.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e1",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Figure is about 4 years old",
+    "confidence": 0.64,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.4,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India Semiconductor Market is expected to reach USD 34.3 Billion in 2023",
+    "entity": "India Semiconductor Market",
+    "topic": "market size",
+    "excerpt": "According to a market research study published by Custom Market Insights, the demand analysis of India Semiconductor Market size & share revenue was valued at approximately USD 27 Billion in 2022 and is expected to reach USD 34.3 Billion in 2023 and is expected to reach around USD 100.2 Billion by 2032, at a CAGR of 20.1% between 2023 and 2032.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e2",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2023,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.6,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India Semiconductor Market is expected to reach around USD 100.2 Billion by 2032",
+    "entity": "India Semiconductor Market",
+    "topic": "market size",
+    "excerpt": "According to a market research study published by Custom Market Insights, the demand analysis of India Semiconductor Market size & share revenue was valued at approximately USD 27 Billion in 2022 and is expected to reach USD 34.3 Billion in 2023 and is expected to reach around USD 100.2 Billion by 2032, at a CAGR of 20.1% between 2023 and 2032.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e3",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2032,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India Semiconductor Market is projected to grow at a CAGR of 20.1% between 2023 and 2032",
+    "entity": "India Semiconductor Market",
+    "topic": "growth",
+    "excerpt": "According to a market research study published by Custom Market Insights, the demand analysis of India Semiconductor Market size & share revenue was valued at approximately USD 27 Billion in 2022 and is expected to reach USD 34.3 Billion in 2023 and is expected to reach around USD 100.2 Billion by 2032, at a CAGR of 20.1% between 2023 and 2032.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e4",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The memory device segment held the highest market share in 2022",
+    "entity": "memory device segment",
+    "topic": "market share",
+    "excerpt": "By component, the memory device segment held the highest market share in 2022 and is expected to keep its dominance during the forecast period.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e5",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Figure is about 4 years old",
+    "confidence": 0.64,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.4,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "West India held the highest market share in the Indian semiconductor market in 2022",
+    "entity": "West India",
+    "topic": "market share",
+    "excerpt": "West India held the highest market share in Indian semiconductor market in 2022 and is expected to keep its dominance during the forecast period.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e6",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Figure is about 4 years old",
+    "confidence": 0.64,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.4,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India's appliances and consumer electronics industry is expected to grow by about 10% in 2024",
+    "entity": "India's appliances and consumer electronics industry",
+    "topic": "growth",
+    "excerpt": "India's appliances and consumer electronics industry is expected to grow by about 10% in 2024 as players offer more premium products, cater to rising demand for smart appliances and make more investments.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e7",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Custom Market Insights published a new research report on March 12, 2024",
+    "entity": "Custom Market Insights",
+    "topic": "other",
+    "excerpt": "Austin, TX, USA, March 12, 2024 (GLOBE NEWSWIRE) -- Custom Market Insights has published a new research report titled \"India Semiconductor Market Size, Trends and Insights By Component (Memory Devices, Analog IC, MPU, MCU, Sensors, Discrete Power Devices, Others), By Application (Telecommunication, Defence, Industrial, Consumer Electronics, Automotive, Others), and By Region - Industry Overview, Statistical Data, Competitive Analysis, Share, Outlook, and Forecast 2023–2032\" in its research database.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e8",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "West India held a 45% market share of the global semiconductor market in 2022.",
+    "entity": "West India",
+    "topic": "market share",
+    "excerpt": "West India dominated the global market in 2022 with a market share of 45% in 2022 and is expected to keep its dominance during the forecast period.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e9",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Figure is about 4 years old",
+    "confidence": 0.64,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.4,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Micron Technology has production facilities in West India.",
+    "entity": "Micron Technology",
+    "topic": "other",
+    "excerpt": "This region houses established tech hubs like Ahmadabad, Pune and Mumbai, attracting major investments and production facilities from companies such as Micron Technology and Tata Electronics.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e10",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: Excerpt does not explicitly name West India",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Tata Electronics has production facilities in West India.",
+    "entity": "Tata Electronics",
+    "topic": "other",
+    "excerpt": "This region houses established tech hubs like Ahmadabad, Pune and Mumbai, attracting major investments and production facilities from companies such as Micron Technology and Tata Electronics.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e11",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_f1003183_e10",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_f1003183_e10",
+    "conflict_with": []
+  },
+  {
+    "claim": "Mumbai is a key center for semiconductor design and research.",
+    "entity": "Mumbai",
+    "topic": "technology",
+    "excerpt": "Mumbai, the financial hub, is a key center for semiconductor design and research, fostering innovation and collaboration.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e12",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; semantic support check not run",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Pune hosts semiconductor manufacturing units.",
+    "entity": "Pune",
+    "topic": "infrastructure",
+    "excerpt": "Pune, with a strong industrial presence, hosts semiconductor manufacturing units.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e13",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; semantic support check not run",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Cable Connector Market report includes a forecast for 2023–2032.",
+    "entity": "Cable Connector Market",
+    "topic": "market size",
+    "excerpt": "Cable Connector Market: Cable Connector Market Size, Trends and Insights By Type (PCB Connectors, Circular Connectors, Rectangular Connectors, Fiber Optic Connectors, IO Connectors, Others), By Material (Plastic, Metal, Ceramic, Others), By End Use Industry (IT & Telecom, Consumer Electronics, Industrial Automation, Automotive, Aerospace & Defense, Healthcare, Others), and By Region - Global Industry Overview, Statistical Data, Competitive Analysis, Share, Outlook, and Forecast 2023–2032",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e14",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; semantic support check not run",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Semiconductor Photonic Integrated Circuits Market report includes a forecast for 2023–2032.",
+    "entity": "Semiconductor Photonic Integrated Circuits Market",
+    "topic": "market size",
+    "excerpt": "Semiconductor Photonic Integrated Circuits Market: Semiconductor Photonic Integrated Circuits Market Size, Trends and Insights By Component (Optical Laser, Modulator, Detector, Transceivers, Attenuators, Multiplexer/ Demultiplexer (MUX/DEMUX), Optical Amplifiers), By Raw Material (III-V Material, Lithium Niobate, Indium Phosphide, Silica-on-Silicon, Gallium Arsenide, Silicon, Quantum Dots, Silicon-on-Insulator, Others), By Integration (Hybrid, Monolithic, Module), By Application (Optical Communications, Sensing, Optical Signal Processing, Bio Photonics), By End Users (Telecommunications, Biomedical, Data Centres, Others), and By Region - Global Industry Overview, Statistical Data, Competitive Analysis, Share, Outlook, and Forecast 2023–2032",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e15",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_f1003183_e14",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_f1003183_e14",
+    "conflict_with": []
+  },
+  {
+    "claim": "The EMT Fittings Market report includes a forecast for 2023–2032.",
+    "entity": "EMT Fittings Market",
+    "topic": "market size",
+    "excerpt": "EMT Fittings Market: EMT Fittings Market Size, Trends and Insights By Type (Compression Couplings, Set Screw Couplings, Squeeze Connectors, Combination Couplings, Box Adapters, Others), By Application (Electrical Conduit Systems, Telecommunication, Cable Management, Building Infrastructure, Industrial Facilities, Others), By Material (Steel, Aluminum, Zinc, Plastic, Others), By End Use (Residential, Commercial, Industrial, Telecommunication Infrastructure, Energy and Power, Others), and By Region - Global Industry Overview, Statistical Data, Competitive Analysis, Share, Outlook, and Forecast 2023–2032",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e16",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_f1003183_e14",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_f1003183_e14",
+    "conflict_with": []
+  },
+  {
+    "claim": "The India Semiconductor Market report outlines market value (USD) data for each segment and sub-segment.",
+    "entity": "India Semiconductor Market",
+    "topic": "market size",
+    "excerpt": "- India Semiconductor Market report outlines market value (USD) data for each segment and sub-segment.",
+    "source_id": "s_f1003183",
+    "date": "2024-03-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f1003183_e17",
+    "task_id": "t1_r1",
+    "task_ids": [
+      "t1_r1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; semantic support check not run",
+    "confidence": 0.692,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.6,
+      "recency": 0.658,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

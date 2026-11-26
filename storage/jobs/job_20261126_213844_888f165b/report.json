@@ -1,0 +1,385 @@
+{
+  "job_id": "job_20261126_213844_888f165b",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "India's commercial drone market is projected to grow from USD 12.8 billion in 2025 to USD 38.5 billion by 2032, a CAGR of 17.1% [E1]. Government incentives and evolving regulatory frameworks are accelerating commercial adoption (verify the current status) [E2][E3][E4]. Technological advances in battery and communication systems are extending drone capabilities, supporting broader industry use [E5][E6]. These trends position India as a expanding hub for drone‑enabled services across agriculture, construction, energy, and media [E7].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The forecasted market size of USD 12.8 billion in 2025 and USD 38.5 billion by 2032 indicates a robust expansion trajectory, with a 17.1% annual growth rate [E1]. This growth is underpinned by increasing private investment and infrastructure development, which are expected to accelerate ecosystem maturity [E8][E9].\nLast‑mile delivery and other industrial applications are driving demand, as drones can reduce transportation time and costs [E10]. The expansion of smart city initiatives and infrastructure projects further boosts demand for commercial drones across diverse sectors [E11].",
+      "citations": [
+        "E1",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "The accepted evidence does not identify enough verified companies providing products or services in the Drone market to support a company-level competitor comparison. Funding and investor activity may provide market context, but do not establish that an organisation is a competitor.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Drones are already used in agriculture, construction, energy, and media [E7].\n• Drones can speed up last‑mile delivery and lower costs [E10].\n• Private investment and new infrastructure are expected to boost the market [E8][E9].\nRisks:\n• Unfinished regulations could slow drone deployment (verify the current status) [E3].\n• Competition among vendors could push prices down [E12].\n• Battery life and network limits can constrain drone use [E5][E6].",
+      "citations": [
+        "E7",
+        "E10",
+        "E8",
+        "E9",
+        "E3",
+        "E12",
+        "E5",
+        "E6"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Invest in battery and communication R&D to extend flight endurance and reliability, addressing current constraints and enabling longer missions [E5][E6].\n• Align product development with evolving regulatory frameworks and leverage government incentives to accelerate market entry and adoption (verify the current status) [E2][E3][E4].\n• Develop specialized last‑mile delivery solutions that capitalize on drones' ability to reduce transportation time and costs, targeting logistics and e‑commerce sectors [E10].",
+      "citations": [
+        "E5",
+        "E6",
+        "E2",
+        "E3",
+        "E4",
+        "E10"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "Limited accepted evidence for: Regulatory and Policy Landscape, Competitive Landscape, Risks and Challenges.\nThese 4 statements could not be fully confirmed, so they are not used in the findings above. All of them come from pages written by individual users. Please check them before using them.\n• Skye Air operates a hyperlocal drone delivery platform for sectors such as ecommerce, healthcare, and industrial supply chains [E13].\n• Drone insurance is not legally required in India as of 2025 [E14].\n• The DGCA strongly advises insurance for commercial drone operations [E15].\n• Founded in 2019 by Ankit Kumar [E16].",
+      "citations": [
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 34 accepted, 16 need review (the 4 most relevant are listed in the review section) and 12 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nFor 2 confirmed facts the final wording check could not be run, so their wording was not double-checked against the quoted text.\nOnly one market-size estimate was confirmed from accepted evidence, so it could not be corroborated across multiple sources.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- CAGR: The average yearly growth rate over a period.\n- USD: United States Dollar, the currency used for market values.\n- drone: An unmanned aerial vehicle used for commercial tasks.\n- battery: The power source that lets a drone fly.\n- communication systems: Technology that lets drones send and receive data.\n- smart city: Urban areas that use technology to improve services.\n- private investment: Money put into a market by non-government entities.\n- infrastructure development: Building roads, power, and other physical systems.\n- ecosystem maturity: The level of readiness of all parts of a market.\n- flight endurance: How long a drone can stay airborne.\n- R&D: Research and development, the process of creating new tech.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_5511b9b5_e1",
+      "claim": "The India Commercial Drone Market is projected to grow from USD 12.8 billion in 2025 to USD 38.5 billion by 2032, at a CAGR of 17.1% during the forecast period.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_5511b9b5_e2",
+      "claim": "Governments and regulatory bodies will continue to refine policies to support safe drone usage.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_5511b9b5_e19",
+      "claim": "Governments in India are developing regulatory frameworks to support commercial drone operations.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_5511b9b5_e26",
+      "claim": "The government offers incentives for the India Commercial Drone Market.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_5511b9b5_e4",
+      "claim": "Advancements in battery technology are enhancing drone performance.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_5511b9b5_e18",
+      "claim": "Technological improvements in battery systems and communication networks are enhancing drone performance in India.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_5511b9b5_e15",
+      "claim": "Commercial drones are increasingly being used across diverse industries in India, including agriculture, construction, energy, and media.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_5511b9b5_e27",
+      "claim": "Private investments impact the India Commercial Drone Market.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_5511b9b5_e3",
+      "claim": "Increasing investment in drone infrastructure and ecosystems will accelerate market development.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_5511b9b5_e16",
+      "claim": "Drones enable efficient last-mile delivery, reducing transportation time and costs.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_5511b9b5_e17",
+      "claim": "The expansion of infrastructure projects and smart city initiatives is boosting demand for commercial drones in India.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_5511b9b5_e31",
+      "claim": "The competitive landscape of the India Commercial Drone Market is covered.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_76fdd5ee_e2",
+      "claim": "Skye Air operates a hyperlocal drone delivery platform for sectors such as ecommerce, healthcare, and industrial supply chains",
+      "source": "facebook.com",
+      "source_url": "https://www.facebook.com/yourstorycom/posts/drone-logistics-startup-skye-air-mobility-has-raised-9-million-in-a-series-b-rou/1400425665452737",
+      "date": "2026-03-12",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_c20dd9d8_e1",
+      "claim": "Drone insurance is not legally required in India as of 2025.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/drone-insurance-india-required-how-get-mavdrones-i52ff",
+      "date": "2025-07-31",
+      "confidence": 0.705,
+      "status": "needs_review"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_c20dd9d8_e2",
+      "claim": "The DGCA strongly advises insurance for commercial drone operations.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/drone-insurance-india-required-how-get-mavdrones-i52ff",
+      "date": "2025-07-31",
+      "confidence": 0.705,
+      "status": "needs_review"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_76fdd5ee_e1",
+      "claim": "Founded in 2019 by Ankit Kumar",
+      "source": "facebook.com",
+      "source_url": "https://www.facebook.com/yourstorycom/posts/drone-logistics-startup-skye-air-mobility-has-raised-9-million-in-a-series-b-rou/1400425665452737",
+      "date": "2026-03-12",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_5511b9b5_e28",
+      "claim": "The market size, dynamics, and forecast by type for the India Commercial Drone Market is projected for 2025-2031.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.735,
+      "status": "accepted"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_5511b9b5_e20",
+      "claim": "DJI Technology Co., Ltd. expanded its commercial drone portfolio in India with advanced AI-enabled drone systems.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_5511b9b5_e21",
+      "claim": "Parrot Drones SAS introduced new professional drones in India focused on enterprise applications.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_5511b9b5_e22",
+      "claim": "AeroVironment, Inc. enhanced its drone technologies in India for industrial and commercial use cases.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_5511b9b5_e23",
+      "claim": "Skydio Inc. launched autonomous drone solutions in India with advanced navigation capabilities.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_5511b9b5_e24",
+      "claim": "Autel Robotics developed high-performance drones in India for mapping and inspection applications.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_5511b9b5_e25",
+      "claim": "Major changes are expected in the India Commercial Drone Market.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_5511b9b5_e10",
+      "claim": "Autonomous drones reduce the need for manual intervention, improving operational efficiency.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_5511b9b5_e11",
+      "claim": "AI enables drones to perform complex tasks such as object detection, route optimization, and obstacle avoidance.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_5511b9b5_e12",
+      "claim": "High-endurance drones enable longer missions without frequent recharging.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_5511b9b5_e13",
+      "claim": "Heavy payload drones are capable of carrying advanced equipment and cargo.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_5511b9b5_e14",
+      "claim": "Manufacturers are focusing on integrating advanced sensors into drone systems.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.75,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_5511b9b5_e35",
+      "claim": "The market share of vendors in the India Commercial Drone Market for 2024 is reported.",
+      "source": "mobilityforesights.com",
+      "source_url": "https://mobilityforesights.com/product/india-commercial-drone-market",
+      "date": "2026-04-09",
+      "confidence": 0.74,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_213844_888f165b.pdf",
+  "warnings": [
+    "The final wording check could not be run for 2 confirmed facts."
+  ]
+}

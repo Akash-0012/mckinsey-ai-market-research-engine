@@ -1,0 +1,105 @@
+{
+  "research_objectives": [
+    "Estimate the current size and growth trajectory of the Indian e‑commerce market",
+    "Identify key drivers and consumer adoption trends influencing e‑commerce in India",
+    "Analyze the regulatory environment and policy developments affecting e‑commerce",
+    "Assess the competitive landscape, major players and emerging entrants",
+    "Evaluate technology infrastructure and potential risks impacting market growth"
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market size and growth",
+      "search_queries": [
+        "India e‑commerce market size 2022-2026",
+        "online retail sales India latest report",
+        "e‑commerce revenue India forecast",
+        "total transaction value e‑commerce India"
+      ],
+      "research_questions": [
+        "What was the total revenue of e‑commerce in India over the last three years?",
+        "What is the projected compound annual growth rate for the Indian e‑commerce market over the next five years?",
+        "Which product categories contributed the most to e‑commerce revenue in India?"
+      ],
+      "expected_evidence": "industry reports",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Demand and adoption trends",
+      "search_queries": [
+        "India online shopping consumer adoption 2023",
+        "internet penetration e‑commerce India",
+        "mobile commerce usage India trends",
+        "COVID‑19 impact on Indian e‑commerce adoption"
+      ],
+      "research_questions": [
+        "What are the demographic characteristics of online shoppers in India?",
+        "What proportion of internet users in India engage in e‑commerce transactions?",
+        "How have mobile platforms driven e‑commerce sales growth in India?"
+      ],
+      "expected_evidence": "market research surveys",
+      "priority": "high"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Regulation and policy landscape",
+      "search_queries": [
+        "India e‑commerce regulations 2022",
+        "foreign direct investment e‑commerce India policy",
+        "data protection law impact on Indian e‑commerce",
+        "taxation e‑commerce India recent changes"
+      ],
+      "research_questions": [
+        "What are the key regulatory frameworks governing e‑commerce in India?",
+        "How have recent policy changes affected foreign investment in Indian e‑commerce?",
+        "What data privacy and protection requirements apply to Indian e‑commerce platforms?"
+      ],
+      "expected_evidence": "regulatory documents",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Competitive landscape",
+      "search_queries": [
+        "leading e‑commerce platforms India market share",
+        "top Indian online marketplaces revenue",
+        "emerging e‑commerce startups India",
+        "company product pages leading e‑commerce providers India"
+      ],
+      "research_questions": [
+        "Who are the top e‑commerce companies in India and what are their market shares?",
+        "What are the primary products and services offered by these leading companies?",
+        "What strategies are emerging competitors employing to gain market share in India?"
+      ],
+      "expected_evidence": "company filings and independent market analyses",
+      "priority": "high"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Technology infrastructure and risks",
+      "search_queries": [
+        "digital payments infrastructure India e‑commerce",
+        "logistics network e‑commerce India challenges",
+        "cybersecurity incidents Indian e‑commerce 2023",
+        "cloud adoption e‑commerce India"
+      ],
+      "research_questions": [
+        "What is the state of digital payment systems supporting e‑commerce in India?",
+        "What logistical challenges affect delivery performance for Indian e‑commerce firms?",
+        "What major cybersecurity risks have impacted Indian e‑commerce platforms recently?"
+      ],
+      "expected_evidence": "industry technical reports",
+      "priority": "medium"
+    }
+  ],
+  "industry": "E-commerce",
+  "geography": "India",
+  "timeframe": "Last 3 Years",
+  "assumptions": [
+    "The scope includes both B2C marketplace and direct‑to‑consumer online retail",
+    "No specific product‑category focus is given, so all major categories are considered",
+    "Data sources up to the current date (2026) are acceptable",
+    "Regulatory analysis assumes national-level policies rather than state‑specific rules"
+  ]
+}

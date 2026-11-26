@@ -1,0 +1,1546 @@
+[
+  {
+    "claim": "The Reserve Bank of India issued the Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions on 31 July 2026, which bind banking companies other than Small Finance Banks, Payments Banks and Local Area Banks, together with corresponding new banks and the State Bank of India.",
+    "entity": "Reserve Bank of India",
+    "topic": "policy",
+    "excerpt": "Reserve Bank of India (Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 RBI/DoS/2026-27/410 | 31 July 2026 | Banking companies other than Small Finance Banks, Payments Banks and Local Area Banks, together with corresponding new banks and the State Bank of India. Foreign banks operating through branches follow comply-or-explain on selected chapters.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Securities and Exchange Board of India issued the Cybersecurity and Cyber Resilience Framework for SEBI Regulated Entities on 20 August 2024, which binds SEBI Regulated Entities across the securities market.",
+    "entity": "Securities and Exchange Board of India",
+    "topic": "policy",
+    "excerpt": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113 | 20 August 2024 | SEBI Regulated Entities across the securities market, graded as Market Infrastructure Institutions, Qualified REs, Mid-size REs, Small-size REs and Self-certification REs.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Insurance Regulatory and Development Authority of India issued the Information and Cyber Security Guidelines on 6 April 2026, which apply to all insurers, insurance intermediaries and the Insurance Information Bureau of India.",
+    "entity": "Insurance Regulatory and Development Authority of India",
+    "topic": "policy",
+    "excerpt": "IRDAI Information and Cyber Security Guidelines, 2026 IRDAI/GA&HR/CIR/MISC/51/4/2026 | 6 April 2026 | All insurers, insurance intermediaries and the Insurance Information Bureau of India. Compliance required from the financial year current at issue, which opened on 1 April 2026. Supersedes the 2023 Guidelines issued under IRDAI/GA&HR/GDL/MISC/88/04/2023 of 24 April 2023.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Pension Fund Regulatory and Development Authority issued the Information and Cyber Security Policy Guidelines – 2024 for Intermediaries/Regulated Entities on 1 August 2024, which bind every intermediary and regulated entity under the PFRDA Act, 2013.",
+    "entity": "Pension Fund Regulatory and Development Authority",
+    "topic": "policy",
+    "excerpt": "Information and Cyber Security Policy Guidelines – 2024 for Intermediaries/Regulated Entities PFRDA/2024/14/ICS/01 | 1 August 2024 | Every intermediary and regulated entity under the PFRDA Act, 2013, in two categories. Category I — CRAs and pension funds — takes the whole instrument. Category II — Points of Presence including APY service providers, the trustee bank, custodians and non-individual retirement advisers — may rely on its principal regulator’s equivalent, but still reports incidents to CERT-In and PFRDA within six hours.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The International Financial Services Centre Authority issued Guidelines on Cyber Security and Cyber Resilience for Regulated Entities in IFSCs on 10 March 2025, which bind any entity licensed, recognised, registered or authorised by IFSCA and are in force from 1 April 2025.",
+    "entity": "International Financial Services Centre Authority",
+    "topic": "policy",
+    "excerpt": "Guidelines on Cyber Security and Cyber Resilience for Regulated Entities in IFSCs IFSCA-CSD0MSC/13/2025-DCS | 10 March 2025 | Any entity licensed, recognised, registered or authorised by IFSCA — the GIFT City IFSC. In force 1 April 2025. Applied on a principle of proportionality, with express exemptions that the March 2026 amendment restructured into two tiers: branches, group-only Global In-House Centres and REs with fewer than ten employees at para 21, and foreign universities, newly incorporated standalone REs with no parent, and Credit Rating Agencies at the new para 23. Both tiers are conditional and lapse on 10 March 2028 unless extended.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e5",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Reserve Bank of India issued the Managing Risks in Outsourcing Directions on 28 November 2025, which bind scheduled commercial banks and require existing IT outsourcing agreements to comply by 10 April 2026.",
+    "entity": "Reserve Bank of India",
+    "topic": "policy",
+    "excerpt": "Reserve Bank of India (Commercial Banks – Managing Risks in Outsourcing) Directions, 2025 RBI/DOR/2025-26/171 | 28 November 2025 | Scheduled commercial banks — banking companies other than Small Finance Banks, Local Area Banks, Payments Banks and Regional Rural Banks — with the corresponding new banks and SBI. Immediate effect, with existing IT outsourcing agreements to comply by 10 April 2026. Repeals the 2023 Master Direction on Outsourcing of IT Services for the banks covered.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e6",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Computer Emergency Response Team – India issued Directions under sub‑section (6) of section 70B of the Information Technology Act on 28 April 2022, which bind service providers, intermediaries, data centres, body corporates and government organisations and require cyber incidents to be reported within six hours of noticing them.",
+    "entity": "Computer Emergency Response Team – India",
+    "topic": "policy",
+    "excerpt": "CERT-In Directions under sub-section (6) of section 70B of the Information Technology Act, 2000 No. 20(3)/2022-CERT-In | 28 April 2022 | Service providers, intermediaries, data centres, body corporates and government organisations. Cyber incidents reportable within six hours of noticing them.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e7",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Digital Personal Data Protection Rules 2025 were issued on 13 November 2025, binding data fiduciaries processing digital personal data and requiring full compliance by 13 May 2027.",
+    "entity": "Digital Personal Data Protection Rules 2025",
+    "topic": "policy",
+    "excerpt": "Digital Personal Data Protection Rules, 2025 G.S.R. 846(E) | 13 November 2025 | Data Fiduciaries processing digital personal data. Phased, with full compliance required by 13 May 2027.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e8",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The PFRDA Cyber Security Guidelines were issued in 2024.",
+    "entity": "PFRDA",
+    "topic": "policy",
+    "excerpt": "The PFRDA Cyber Security Guidelines, 2024.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e9",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CERT-In requires six-hour incident reporting under section 70B(6) of the IT Act 2000.",
+    "entity": "CERT-In",
+    "topic": "policy",
+    "excerpt": "CERT-In's six-hour incident reporting under section 70B(6) of the IT Act 2000, and the DPDP Act and Rules for anyone processing digital personal data.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e10",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "NIS2 places obligations on regulated firms' suppliers.",
+    "entity": "NIS2",
+    "topic": "policy",
+    "excerpt": "Indian entities serving clients abroad inherit a second set on top of these, arriving through the customer contract rather than from an Indian regulator: NIS2, DORA and SEC Regulation S-P each place obligations on their regulated firms' suppliers, wherever those suppliers sit.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e11",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "DORA places obligations on regulated firms' suppliers.",
+    "entity": "DORA",
+    "topic": "policy",
+    "excerpt": "Indian entities serving clients abroad inherit a second set on top of these, arriving through the customer contract rather than from an Indian regulator: NIS2, DORA and SEC Regulation S-P each place obligations on their regulated firms' suppliers, wherever those suppliers sit.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e12",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SEC Regulation S-P places obligations on regulated firms' suppliers.",
+    "entity": "SEC Regulation S-P",
+    "topic": "policy",
+    "excerpt": "Indian entities serving clients abroad inherit a second set on top of these, arriving through the customer contract rather than from an Indian regulator: NIS2, DORA and SEC Regulation S-P each place obligations on their regulated firms' suppliers, wherever those suppliers sit.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e13",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_c5d7ca12_e12",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_c5d7ca12_e12",
+    "conflict_with": []
+  },
+  {
+    "claim": "The RBI requires the board to be named and includes a composition test for the IT Strategy Committee.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "The board is named. Not “senior management” — the board, with specified committees and, in the RBI's case, a composition test for the IT Strategy Committee that a board either passes or does not.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e14",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The RBI wants the CISO to report into the executive overseeing risk.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "The RBI wants the CISO reporting into the executive overseeing risk;",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e15",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IRDAI states the CISO must not report to the Head of IT and must not carry business targets.",
+    "entity": "IRDAI",
+    "topic": "policy",
+    "excerpt": "IRDAI states the CISO must not report to the Head of IT and must not carry business targets;",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e16",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SEBI sets the CISO's standing at least equivalent to the CTO or CIO for its larger entities.",
+    "entity": "SEBI",
+    "topic": "policy",
+    "excerpt": "SEBI sets the CISO's standing at least equivalent to the CTO or CIO for its larger entities.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e17",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The RBI issued Cybersecurity Directions on 31 July 2026.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "The RBI Directions of 31 July 2026 — all 7, and which one applies to you.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e18",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: excerpt omits 'Cybersecurity' qualifier",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CERT-In Directions were issued on 28 April 2022 (No. 20(3)/2022-CERT-In).",
+    "entity": "CERT-In",
+    "topic": "policy",
+    "excerpt": "CERT-In Directions, 2022CERT-In | No. 20(3)/2022-CERT-In28 April 2022",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e19",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Figure is about 4 years old",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.4,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RBI issued a cyber direction for commercial banks on 31 July 2026.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "Commercial BanksRBI | RBI/DoS/2026-27/41031 July 2026",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e20",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RBI issued outsourcing Directions on 28 November 2025.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "RBI outsourcing Directions, 2025RBI | RBI/DOR/2025-26/17128 November 2025",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e21",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A Data Fiduciary is anyone determining the purpose and means of processing digital personal data, which is orthogonal to sector and can bind alongside any of the above.",
+    "entity": "Data Fiduciary",
+    "topic": "policy",
+    "excerpt": "A Data Fiduciary is anyone determining the purpose and means of processing digital personal data, which is orthogonal to sector and can bind alongside any of the above.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e22",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Full compliance with the Rules is phased to 13 May 2027.",
+    "entity": "DPDP Rules",
+    "topic": "policy",
+    "excerpt": "Next date — 13 May 2027: Full compliance with the Rules.Phased.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e23",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2027,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The breach-intimation duty in Rule 7, and section 8 of the Act, commence on 13 May 2027.",
+    "entity": "Rule 7",
+    "topic": "policy",
+    "excerpt": "The breach-intimation duty in Rule 7, and section 8 of the Act, commence on 13 May 2027 — plan against them, but there is no DPDP breach clock running today.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e24",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2027,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Banks, NBFCs and the other RBI‑regulated classes fall under the RBI’s Directions of 31 July 2026.",
+    "entity": "RBI’s Directions",
+    "topic": "policy",
+    "excerpt": "Banks, NBFCs and the other RBI-regulated classes fall under the RBI’s Directions of 31 July 2026.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e25",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Securities‑market entities fall under SEBI’s CSCRF.",
+    "entity": "SEBI’s CSCRF",
+    "topic": "policy",
+    "excerpt": "Securities-market entities fall under SEBI’s CSCRF.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e26",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Insurers and intermediaries fall under IRDAI’s 2026 Guidelines.",
+    "entity": "IRDAI’s 2026 Guidelines",
+    "topic": "policy",
+    "excerpt": "Insurers and intermediaries fall under IRDAI’s 2026 Guidelines.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e27",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CERT‑In requires six‑hour incident reporting.",
+    "entity": "CERT‑In",
+    "topic": "policy",
+    "excerpt": "On top of whichever applies, CERT-In requires six-hour incident reporting and the DPDP Rules phase in to 13 May 2027.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e28",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CERT‑In Directions of 28 April 2022 require specified cyber incidents to be reported within six hours of noticing them, and they apply to every organisation rather than to a sector.",
+    "entity": "CERT‑In Directions",
+    "topic": "policy",
+    "excerpt": "The CERT-In Directions of 28 April 2022, issued under section 70B(6) of the IT Act 2000, require specified cyber incidents to be reported within six hours of noticing them, and they apply to every organisation rather than to a sector.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e29",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); figure is about 4 years old",
+    "confidence": 0.48,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.4,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "DPDP Rules 2025 apply to any Data Fiducary processing digital personal data, phased to full compliance by 13 May 2027.",
+    "entity": "DPDP Rules 2025",
+    "topic": "policy",
+    "excerpt": "The DPDP Rules 2025 apply to any Data Fiducary processing digital personal data, phased to full compliance by 13 May 2027.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": false,
+    "evidence_id": "s_c5d7ca12_e30",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.45,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The RBI’s cyber security Directions of July 2026 and its outsourcing Directions of November 2025 are separate tracks.",
+    "entity": "RBI’s cyber security Directions",
+    "topic": "policy",
+    "excerpt": "The RBI’s cyber security Directions of July 2026 and its outsourcing Directions of November 2025 are separate tracks, and the 2026 instruments preserve the outsourcing obligations rather than absorbing them.",
+    "source_id": "s_c5d7ca12",
+    "date": "2026-08-10",
+    "excerpt_found": true,
+    "evidence_id": "s_c5d7ca12_e31",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RBI highlighted Zero Trust as a foundational pillar for risk‑based supervision, AI‑aware defenses, and proactive cyber risk management in its latest Financial Stability Report (June 2025).",
+    "entity": "Reserve Bank of India (RBI)",
+    "topic": "policy",
+    "excerpt": "In its latest Financial Stability Report (June 2025), RBI highlighted Zero Trust as a foundational pillar for risk‑based supervision, AI‑aware defenses, and proactive cyber risk management.",
+    "source_id": "s_88dca786",
+    "date": "2025-08-11",
+    "excerpt_found": false,
+    "evidence_id": "s_88dca786_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.468,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.942,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RBI underscored the urgent need for regulated entities—especially banks—to adopt Zero Trust approaches as part of a broader strategy to curb cyber fraud.",
+    "entity": "Reserve Bank of India (RBI)",
+    "topic": "policy",
+    "excerpt": "In a significant move to bolster cybersecurity in India’s financial ecosystem, the Reserve Bank of India (RBI) has underscored the urgent need for regulated entities—especially banks—to adopt Zero Trust approaches as part of a broader strategy to curb cyber fraud.",
+    "source_id": "s_88dca786",
+    "date": "2025-08-11",
+    "excerpt_found": true,
+    "evidence_id": "s_88dca786_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.768,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.942,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RBI stated that traditional perimeter‑based security is no longer enough and financial institutions must transition to continuous verification models where no user or device is inherently trusted.",
+    "entity": "Reserve Bank of India (RBI)",
+    "topic": "technology",
+    "excerpt": "RBI has clarified that traditional perimeter‑based security is no longer enough, and financial institutions must transition to continuous verification models where no user or device is inherently trusted.",
+    "source_id": "s_88dca786",
+    "date": "2025-08-11",
+    "excerpt_found": false,
+    "evidence_id": "s_88dca786_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.468,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.942,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Seqrite ZTNA provides granular access control that allows access only to specific applications based on role, user identity, device health, and risk level.",
+    "entity": "Seqrite ZTNA",
+    "topic": "technology",
+    "excerpt": "- Granular access control It allows access only to specific applications based on role, user identity, device health, and risk level, eliminating broad network exposure.",
+    "source_id": "s_88dca786",
+    "date": "2025-08-11",
+    "excerpt_found": true,
+    "evidence_id": "s_88dca786_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.588,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.942,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Seqrite ZTNA removes the risks of traditional VPNs by providing just‑in‑time access to authorized resources.",
+    "entity": "Seqrite ZTNA",
+    "topic": "technology",
+    "excerpt": "No VPN dependency Removes the risks of traditional VPNs that grant excessive access. Seqrite ZTNA gives just‑in‑time access to authorized resources.",
+    "source_id": "s_88dca786",
+    "date": "2025-08-11",
+    "excerpt_found": false,
+    "evidence_id": "s_88dca786_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.418,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 0.942,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Seqrite ZTNA integrates with Azure AD, Google Workspace, and other Identity Providers to enforce secure authentication.",
+    "entity": "Seqrite ZTNA",
+    "topic": "technology",
+    "excerpt": "Easy integration with identity systems Works seamlessly with Azure AD, Google Workspace, and other Identity Providers to enforce secure authentication.",
+    "source_id": "s_88dca786",
+    "date": "2025-08-11",
+    "excerpt_found": true,
+    "evidence_id": "s_88dca786_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.558,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 0.942,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Reserve Bank of India issued cybersecurity mandates for 2025 requiring regulated entities to adopt Zero Trust frameworks.",
+    "entity": "Reserve Bank of India",
+    "topic": "policy",
+    "excerpt": "The Reserve Bank of India’s (RBI) landmark cybersecurity mandates for 2025 explicitly call for regulated entities—particularly banks and financial institutions—to adopt Zero Trust frameworks as a cornerstone of cyber resilience.",
+    "source_id": "s_0549ffdf",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_0549ffdf_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India’s Zero Trust security market was valued at USD 1,615.8 million in 2024 and is projected to reach USD 5,635.5 million by 2030, at a CAGR of 23.1%.",
+    "entity": "India’s Zero Trust security market",
+    "topic": "market size",
+    "excerpt": "India’s Zero Trust security market underscores this momentum: valued at USD 1,615.8 million in 2024, it is projected to reach USD 5,635.5 million by 2030, growing at a CAGR of 23.1%.",
+    "source_id": "s_0549ffdf",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_0549ffdf_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.74,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Banking, Financial Services, and Insurance (BFSI) sector holds the largest market share in the Zero Trust security market.",
+    "entity": "Banking, Financial Services, and Insurance (BFSI) sector",
+    "topic": "market share",
+    "excerpt": "The Banking, Financial Services, and Insurance (BFSI) sector holds the largest market share, driven by stringent regulatory requirements and the need to protect sensitive financial data.",
+    "source_id": "s_0549ffdf",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_0549ffdf_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Regulators such as the Reserve Bank of India are demanding more than just perimeter security.",
+    "entity": "Reserve Bank of India",
+    "topic": "policy",
+    "excerpt": "Regulators across the globe, from the Reserve Bank of India (RBI) to the European Union's DORA (Digital Operational Resilience Act), are demanding more than just perimeter security.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Regulators such as the European Union's DORA are demanding more than just perimeter security.",
+    "entity": "Digital Operational Resilience Act",
+    "topic": "policy",
+    "excerpt": "Regulators across the globe, from the Reserve Bank of India (RBI) to the European Union's DORA (Digital Operational Resilience Act), are demanding more than just perimeter security.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.739,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust is not a single product you can buy.",
+    "entity": "Zero Trust",
+    "topic": "technology",
+    "excerpt": "Crucially, Zero Trust is not a single product you can buy.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CREST-approved assessments provide validation of Zero Trust architecture.",
+    "entity": "CREST",
+    "topic": "other",
+    "excerpt": "CREST-approved assessments provide the ultimate validation of your architecture:",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: excerpt does not specify Zero Trust",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CERT-IN empanelment provides deep regulatory assurance for the Indian market.",
+    "entity": "CERT-IN",
+    "topic": "policy",
+    "excerpt": "Our CERT-IN empanelment provides deep regulatory assurance for the Indian market:",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e5",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Financial institutions in India operate under stringent directives from the RBI.",
+    "entity": "Reserve Bank of India",
+    "topic": "policy",
+    "excerpt": "Financial institutions in India operate under stringent directives from the RBI and CERT-IN.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e6",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.589,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust implementation typically takes 12-24 months through a phased approach, starting with identity management and progressing through network segmentation to full data protection.",
+    "entity": "Zero Trust",
+    "topic": "technology",
+    "excerpt": "Zero Trust implementation typically takes 12-24 months through a phased approach, starting with identity management and progressing through network segmentation to full data protection.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e7",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust ROI is typically realized within 18 months through reduced breach costs, improved compliance posture, and accelerated digital transformation capabilities.",
+    "entity": "Zero Trust",
+    "topic": "technology",
+    "excerpt": "Zero Trust ROI is typically realized within 18 months through reduced breach costs, improved compliance posture, and accelerated digital transformation capabilities.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e8",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust helps financial institutions exceed RBI requirements.",
+    "entity": "RBI",
+    "topic": "policy",
+    "excerpt": "Zero Trust helps financial institutions exceed RBI, DORA, and DPDPA requirements by providing demonstrable proof of data-centric protection, strong access controls, and operational resilience.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e9",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust helps financial institutions exceed DORA requirements.",
+    "entity": "DORA",
+    "topic": "policy",
+    "excerpt": "Zero Trust helps financial institutions exceed RBI, DORA, and DPDPA requirements by providing demonstrable proof of data-centric protection, strong access controls, and operational resilience.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e10",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_e5827e71_e9",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_e5827e71_e9",
+    "conflict_with": []
+  },
+  {
+    "claim": "Zero Trust helps financial institutions exceed DPDPA requirements.",
+    "entity": "DPDPA",
+    "topic": "policy",
+    "excerpt": "Zero Trust helps financial institutions exceed RBI, DORA, and DPDPA requirements by providing demonstrable proof of data-centric protection, strong access controls, and operational resilience.",
+    "source_id": "s_e5827e71",
+    "date": "2025-08-21",
+    "excerpt_found": true,
+    "evidence_id": "s_e5827e71_e11",
+    "task_id": "t2",
+    "task_ids": [
+      "t2",
+      "t4",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_e5827e71_e9",
+    "confidence": 0.769,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.947,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_e5827e71_e9",
+    "conflict_with": []
+  }
+]

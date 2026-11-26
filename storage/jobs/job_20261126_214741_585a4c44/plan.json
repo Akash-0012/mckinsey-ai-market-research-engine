@@ -1,0 +1,152 @@
+{
+  "research_objectives": [
+    "Determine current market size and growth trajectory of semiconductor manufacturing in India",
+    "Identify drivers of demand and adoption trends among Indian industries",
+    "Assess regulatory environment and policy incentives impacting semiconductor manufacturing",
+    "Evaluate competitive landscape and key players operating in India",
+    "Analyze technological infrastructure, supply chain readiness, and associated risks"
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market Size & Growth",
+      "search_queries": [
+        "India semiconductor manufacturing market size 2023",
+        "India semiconductor manufacturing output 2024",
+        "Indian semiconductor fabs 2022-2024"
+      ],
+      "research_questions": [
+        "What was the market size in 2022, 2023, and 2024?",
+        "What is the CAGR over the last three years?",
+        "What are the major growth factors driving the market?",
+        "expected_evidence",
+        ":",
+        "industry market reports",
+        "priority",
+        ":",
+        "high"
+      ],
+      "expected_evidence": null,
+      "priority": "medium"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Demand & Adoption",
+      "search_queries": [
+        "Indian automotive semiconductor demand 2023",
+        "India electronics semiconductor usage 2024",
+        "Indian telecom semiconductor consumption trends"
+      ],
+      "research_questions": [
+        "Which sectors are the largest consumers of semiconductors in India?",
+        "What are the adoption rates and growth trends in key sectors?",
+        "What factors are driving demand in these sectors?",
+        "expected_evidence",
+        ":",
+        "sectoral industry analysis",
+        "priority",
+        ":",
+        "high"
+      ],
+      "expected_evidence": null,
+      "priority": "medium"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Regulatory & Policy Landscape",
+      "search_queries": [
+        "Indian semiconductor policy 2023",
+        "India government incentives for semiconductor manufacturing 2024",
+        "Indian FDI semiconductor sector regulations 2022"
+      ],
+      "research_questions": [
+        "What policies and incentives exist to support semiconductor manufacturing?",
+        "What regulatory barriers or restrictions are present?",
+        "How have recent policy changes impacted the industry?",
+        "expected_evidence",
+        ":",
+        "government policy documents",
+        "priority",
+        ":",
+        "high"
+      ],
+      "expected_evidence": null,
+      "priority": "medium"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Competitive Landscape",
+      "search_queries": [
+        "Indian semiconductor fabs operating 2023",
+        "companies building semiconductor plants in India 2024",
+        "leading semiconductor manufacturers in India"
+      ],
+      "research_questions": [
+        "Who are the major players operating semiconductor fabs in India?",
+        "What facilities have they established?",
+        "Which customer segments do they target?",
+        "expected_evidence",
+        ":",
+        "company filings and independent industry reports",
+        "priority",
+        ":",
+        "high"
+      ],
+      "expected_evidence": null,
+      "priority": "medium"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Technology & Supply Chain Readiness",
+      "search_queries": [
+        "India semiconductor supply chain 2023",
+        "foundry technology in India 2024",
+        "equipment availability semiconductor manufacturing India"
+      ],
+      "research_questions": [
+        "What is the current technology level of Indian fabs?",
+        "How mature is the supply chain for semiconductor manufacturing?",
+        "What are the critical bottlenecks or gaps?",
+        "expected_evidence",
+        ":",
+        "industry whitepapers and supply chain reports",
+        "priority",
+        ":",
+        "medium"
+      ],
+      "expected_evidence": null,
+      "priority": "medium"
+    },
+    {
+      "task_id": "t6",
+      "task_name": "Risks & Challenges",
+      "search_queries": [
+        "risks in Indian semiconductor manufacturing 2023",
+        "challenges for semiconductor fabs in India 2024",
+        "India semiconductor supply chain disruptions"
+      ],
+      "research_questions": [
+        "What are the primary risks facing semiconductor manufacturing in India?",
+        "How are these risks being mitigated?",
+        "What potential future challenges could arise?",
+        "expected_evidence",
+        ":",
+        "risk assessment reports and analyst commentary",
+        "priority",
+        ":",
+        "medium"
+      ],
+      "expected_evidence": null,
+      "priority": "medium"
+    }
+  ],
+  "industry": "semiconductor",
+  "geography": "India",
+  "timeframe": "Last 3 Years",
+  "assumptions": [
+    "Assumes focus on fab manufacturing rather than design services",
+    "Assumes availability of up-to-date market and regulatory data for 2024",
+    "Assumes that key players and policies are publicly reported",
+    "Assumes that demand trends are reflected in sectoral consumption data"
+  ]
+}

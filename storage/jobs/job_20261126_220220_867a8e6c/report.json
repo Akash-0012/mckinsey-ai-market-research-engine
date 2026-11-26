@@ -1,0 +1,427 @@
+{
+  "job_id": "job_20261126_220220_867a8e6c",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "India's smart home market is valued at about USD 6.71 billion in 2026 [E1][E2]. It is expanding at a 27.6% compound annual growth rate, the highest among major Asian peers [E3]. Security and Access Controls dominate the product mix, accounting for roughly 45% of market demand in 2025 [E4][E5]. Urban apartments contributed 41.8% of revenue in 2025, highlighting a strong opportunity in multi‑unit housing [E6].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The market reached USD 6.71 billion in 2026 and has been growing at a 27.6% CAGR over recent years, outpacing peers such as China, Japan and South Korea [E1][E2][E3]. This expansion suggests a sizable addressable base for smart‑home solutions in India. Security and Access Controls were the largest product category in 2025, with Home Security & Safety representing 45.10% of demand and Security and Surveillance Devices contributing 36.02% of revenue that year [E4][E5][E7]. Wi‑Fi connectivity alone accounted for 63.80% of the market size in 2025 [E8]. Adoption is further supported by the rollout of 4.69 crore smart meters out of 20.33 crore sanctioned meters by March 2026 and the deployment of over 84,000 CCTV cameras across Smart Cities in March 2025, indicating expanding IoT infrastructure [E9][E10]. Urban apartments generated 41.80% of smart‑home revenue in 2025, underscoring the importance of multi‑unit residential segments [E6].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E6"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "The accepted evidence does not identify enough verified companies providing products or services in the smart home market to support a company-level competitor comparison. Funding and investor activity may provide market context, but do not establish that an organisation is a competitor.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Smart meter installations reached 4.69 crore (≈46.9 million) of the 20.33 crore (≈203.3 million) sanctioned meters by March 2026, indicating room for further IoT rollout [E9].\n• The Bureau of Indian Standards (BIS) adopted the IS/ISO/IEC 27400:2022 standard, giving clear IoT security and privacy guidance that could increase consumer trust (verify the current status) [E11].\n• Urban apartments contributed 41.8% of smart‑home revenue in 2025, showing a strong opportunity to target multi‑unit housing [E6].\nRisks:\n• The Digital Personal Data Protection (DPDP) Act, 2023 does not impose IoT‑specific obligations, standards or protection against automated profiling, creating a regulatory gap (verify the current status) [E12].\n• The DPDP Act’s consent‑based framework requires clear affirmative consent for data collection, which may be difficult to obtain consistently for many smart‑home devices (verify the current status) [E13].",
+      "citations": [
+        "E9",
+        "E11",
+        "E6",
+        "E12",
+        "E13"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Focus product development and marketing on security and access control solutions for urban apartment complexes, because this segment captured 45.10% of demand and 41.80% of revenue in 2025, indicating strong consumer interest [E5][E6].\n• Obtain certification to the BIS IS/ISO/IEC 27400:2022 IoT security and privacy standard to build consumer trust, as the standard provides clear guidance and could mitigate adoption barriers (verify the current status) [E11].\n• Implement robust consent‑management mechanisms aligned with the DPDP Act’s requirement for clear affirmative consent, to address regulatory risk stemming from the Act’s consent‑based framework (verify the current status) [E12][E13].",
+      "citations": [
+        "E5",
+        "E6",
+        "E11",
+        "E12",
+        "E13"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• India smart home market size in 2025 was USD 5.20 billion [E14] (disagrees with another source).\n• India smart home market projected to reach USD 24.1 billion by 2031 [E15] (publication date unknown).\n• India's smart home market size was USD 7,609 million in 2025 [E16] (disagrees with another source).\n• The Information Technology Act, 2000 does not provide any obligations to the IoT sector, interoperability standards, or sector-wide protection against automated decision-making and profiling [E17] (the figure may be out of date).\n• The India Smart Home Market expanded from an estimated USD 3,000 million in 2020 to USD 7,609 million in 2025, a historical CAGR of 20.46% [E18] (missing reference to India Smart Home Market).\n• The DPDP Act, 2023 is the first law in India to create national privacy respecting consent, user rights, and data protection norms [E19] (the wording goes beyond the quoted text).\n• Alexa usage spans 99% of Indian pin codes [E20] (publication date unknown).\n• Energy and Climate Control is growing at 29.85% CAGR [E21] (publication date unknown).",
+      "citations": [
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 34 accepted, 25 need review (the 8 most relevant are listed in the review section) and 14 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nAbout 94% of the accepted facts come from market-research seller pages. These often repeat one another's figures, so two of them agreeing is weaker proof than it looks.\nMarket-size estimates from accepted evidence are cited with their sources and shown side by side rather than averaged.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- CAGR: The year‑over‑year growth rate expressed as a percentage, assuming steady growth each year.\n- IoT: A network of physical devices that collect and exchange data over the internet.\n- BIS: The Bureau of Indian Standards, the national body that creates and enforces Indian standards.\n- IS/ISO/IEC 27400:2022: A security and privacy standard for IoT devices published jointly by Indian, international, and engineering organizations.\n- DPDP Act: India’s Digital Personal Data Protection Act of 2023, which sets rules for how personal data must be handled.\n- Smart Meter: An electricity meter that records usage digitally and can communicate that information remotely.\n- CCTV: Closed‑circuit television cameras used for video surveillance.\n- Wi‑Fi: Wireless networking technology that allows devices to connect to the internet without cables.\n- Smart Home: A residence equipped with connected devices that can be monitored or controlled remotely.\n- Security and Access Controls: Products such as locks, alarms, and authentication systems that protect a home and manage entry.\n- Multi‑unit Housing: Residential buildings that contain multiple separate living units, like apartments or condos.\n- Smart Cities: Urban areas that use digital technologies and data to improve services and infrastructure.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_e05a4890_e1",
+      "claim": "India smart home market size in 2026 is estimated at USD 6.71 billion",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_e05a4890_e31",
+      "claim": "The India smart home market size is valued at USD 6.71 billion in 2026.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_bf77b4f2_e14",
+      "claim": "India's comparable 27.6% CAGR exceeds China's 24.3%, Japan's 22.3% and South Korea's 24.6%, positioning India as the highest‑growth market among these four larger Asian peers.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_bf77b4f2_e23",
+      "claim": "Security & Access Controls represented the largest product category in the broad market in India in 2025.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_e05a4890_e6",
+      "claim": "Home Security and Safety accounted for a 45.10% share of the India smart home market size in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_e05a4890_e7",
+      "claim": "Urban Apartments led with 41.80% revenue share in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_e05a4890_e4",
+      "claim": "Security and Surveillance Devices held 36.02% revenue share in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_e05a4890_e5",
+      "claim": "Wi-Fi commanded 63.80% of the India smart home market size in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_bf77b4f2_e28",
+      "claim": "RDSS installed 4.69 crore smart meters out of 20.33 crore sanctioned meters in India in March 2026.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_bf77b4f2_e20",
+      "claim": "More than 84,000 CCTV surveillance cameras had been deployed across Smart Cities in March 2025 in India.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_bf77b4f2_e21",
+      "claim": "BIS adopted IS/ISO/IEC 27400:2022 in India, providing IoT security and privacy guidance.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_0d64c975_e8",
+      "claim": "The Digital Personal Data Protection Act, 2023 does not provide any obligations to the IoT sector, interoperability standards, or sector-wide protection against automated decision-making and profiling.",
+      "source": "lawjournals.org",
+      "source_url": "https://www.lawjournals.org/assets/archives/2026/vol12issue2/12131.pdf",
+      "date": "",
+      "confidence": 0.7,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_0d64c975_e1",
+      "claim": "The Digital Personal Data Protection (DPDP) Act, 2023 proposes a consent-based framework, where the company must receive clear and affirmative consent to collect personal data.",
+      "source": "lawjournals.org",
+      "source_url": "https://www.lawjournals.org/assets/archives/2026/vol12issue2/12131.pdf",
+      "date": "",
+      "confidence": 0.67,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_e05a4890_e2",
+      "claim": "India smart home market size in 2025 was USD 5.20 billion",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.693,
+      "status": "needs_review"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_e05a4890_e3",
+      "claim": "India smart home market projected to reach USD 24.1 billion by 2031",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_bf77b4f2_e12",
+      "claim": "India's smart home market size was USD 7,609 million in 2025.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.648,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_0d64c975_e7",
+      "claim": "The Information Technology Act, 2000 does not provide any obligations to the IoT sector, interoperability standards, or sector-wide protection against automated decision-making and profiling.",
+      "source": "lawjournals.org",
+      "source_url": "https://www.lawjournals.org/assets/archives/2026/vol12issue2/12131.pdf",
+      "date": "",
+      "confidence": 0.6,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_bf77b4f2_e4",
+      "claim": "The India Smart Home Market expanded from an estimated USD 3,000 million in 2020 to USD 7,609 million in 2025, a historical CAGR of 20.46%.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.59,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_0d64c975_e5",
+      "claim": "The DPDP Act, 2023 is the first law in India to create national privacy respecting consent, user rights, and data protection norms.",
+      "source": "lawjournals.org",
+      "source_url": "https://www.lawjournals.org/assets/archives/2026/vol12issue2/12131.pdf",
+      "date": "",
+      "confidence": 0.52,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_e05a4890_e9",
+      "claim": "Alexa usage spans 99% of Indian pin codes",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_e05a4890_e12",
+      "claim": "Energy and Climate Control is growing at 29.85% CAGR",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.667,
+      "status": "needs_review"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_bf77b4f2_e6",
+      "claim": "Ken Research projects the market at USD 43,335 million by 2032, implying a 28.21% CAGR for 2025‑2032.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_e05a4890_e11",
+      "claim": "Security and Surveillance Devices contributed 36.02% revenue in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_bf77b4f2_e19",
+      "claim": "All 100 Smart Cities had operational ICCCs in March 2025 in India.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_e05a4890_e18",
+      "claim": "Home Security and Safety represented 45.10% of demand in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_e05a4890_e30",
+      "claim": "Havells launched the first Made-in-India energy-efficient heat-pump water heater offering 75% savings.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_bf77b4f2_e2",
+      "claim": "All 100 Smart Cities had operational Integrated Command and Control Centres by March 2025.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_bf77b4f2_e7",
+      "claim": "Nationwide 5G availability reached 99.8% of districts as of June 2025.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_bf77b4f2_e22",
+      "claim": "A connected base exceeding 1 billion non-M2M broadband subscriptions existed in India in June 2026.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "date": "2026-08-10",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_e05a4890_e14",
+      "claim": "Wi-Fi held a 63.80% share in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_e05a4890_e21",
+      "claim": "Urban Apartments delivered 41.80% revenue in 2025",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_e05a4890_e24",
+      "claim": "NRIs forecast to supply 25% of residential investment by 2025.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.738,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_e05a4890_e29",
+      "claim": "PM Surya Ghar crossed 1 million solar homes, saving INR 1,619 crore annually.",
+      "source": "mordorintelligence.com",
+      "source_url": "https://www.mordorintelligence.com/industry-reports/india-smart-home-market",
+      "date": "",
+      "confidence": 0.738,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261126_220220_867a8e6c.pdf",
+  "warnings": []
+}

@@ -1,0 +1,24 @@
+{
+  "job_id": "job_20261125_200314_a4027aac",
+  "question": "Electric vehicle charging infrastructure market in Europe",
+  "created_at": "2026-11-25T20:15:56.086324",
+  "status": "completed",
+  "statistics": {
+    "tasks": 5,
+    "sources": 76,
+    "extracted_evidence": 99,
+    "validated_evidence": 99,
+    "accepted": 37,
+    "needs_review": 53,
+    "rejected": 9
+  },
+  "outputs": {
+    "report_json": "storage\\jobs\\job_20261125_200314_a4027aac\\report.json",
+    "validated_evidence": "storage\\jobs\\job_20261125_200314_a4027aac\\validated_evidence.json",
+    "plan_json": "storage\\jobs\\job_20261125_200314_a4027aac\\plan.json",
+    "pdf": null
+  },
+  "warnings": [
+    "PDF generation did not return a file path. The report data is available as JSON."
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "job_id": "job_20261125_173240_d4024781",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "India's artificial intelligence market was valued at USD 10,200 million in 2025 and is projected to grow to USD 38,910 million by 2031, a 25% CAGR [E1][E2]. Another forecast estimates a market volume of USD 22.88bn by 2032, indicating a range of growth expectations [E3]. High adoption is evident, with 87% of surveyed enterprises reporting active AI use in 2025, yet a skills gap remains, as 45% of organisations cite AI skills as their biggest workforce constraint and an 82.9% GenAI skills gap is projected [E4][E5][E6]. These dynamics create opportunities for firms that can address talent shortages, comply with emerging AI regulations, and deliver application‑layer solutions that meet the demand of a maturing market (verify the current status) [E7][E8].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The Indian AI market was valued at USD 10,200 million in 2025 and is expected to expand to USD 38,910 million by 2031, representing a 25% forecast CAGR [E1][E2]. An alternative projection estimates a market volume of USD 22.88bn by 2032, reflecting differing assumptions among analysts [E3].\nAdoption is high, with 87% of surveyed enterprises reporting active AI use in 2025 [E4], and 26% of enterprises having reached AI maturity at scale [E9]. However, workforce constraints are: 45% of organisations identify AI skills as their largest constraint, and a projected 82.9% GenAI skills gap exists alongside a shortage of more than 1.4 million AI professionals by 2026 [E5][E6][E10].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E9",
+        "E5",
+        "E6",
+        "E10"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "Preliminary company landscape (not a ranking): Cynoteck Technology Solutions is an AI-driven software development company integrating AI into enterprise solutions, CRM, and automation systems [E11]. 7EDGE offers AI-powered cloud solutions and enhanced cybersecurity [E12]. These are company/product leads from accepted evidence; independently corroborate them before comparing competitors or market position.",
+      "citations": [
+        "E11",
+        "E12"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• Over 1,200 AI startups in India, representing 75.4% of all Indian AI startups, are building at the application layer [E8].\n• The Indian Artificial Intelligence market is projected to expand from USD 10,200 million in 2025 to USD 38,910 million by 2031, representing a 25.00% forecast CAGR [E2].\n• India has its first set of binding, AI‑specific obligations from 20 February 2026, indicating a regulatory framework that could support responsible AI deployment (verify the current status) [E7].\nRisks:\n• An 82.9% GenAI skills gap exists despite India having a 920,000‑strong national AI talent pool, and a shortage of more than 1.4 million AI professionals by 2026 [E6][E10].\n• The Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Amendment Rules, 2026 introduce a dedicated due diligence regime for intermediaries in relation to synthetically generated information, adding compliance complexity (verify the current status) [E13].\n• Growing use of autonomous agents requires stronger systems for security, governance, cost control and monitoring, posing operational risk (verify the current status) [E14].",
+      "citations": [
+        "E8",
+        "E2",
+        "E7",
+        "E6",
+        "E10",
+        "E13",
+        "E14"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• Develop and implement targeted AI upskilling programs for employees to close the 45% workforce constraint and the 82.9% GenAI skills gap, thereby enabling higher adoption and reducing talent shortages [E5][E6][E10]\n• Leverage the new binding AI‑specific obligations introduced in February 2026 to position the firm as a responsible AI provider, ensuring compliance and gaining trust among regulated sectors (verify the current status) [E7][E15]\n• Focus product development on the application layer, where over 75% of Indian AI startups are active, to capture early market demand and differentiate from infrastructure‑only offerings [E8]",
+      "citations": [
+        "E5",
+        "E6",
+        "E10",
+        "E7",
+        "E15",
+        "E8"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "These 8 statements could not be fully confirmed, so they are not used in the findings above. The reason for each is shown in brackets. Please check them before using them.\n• Data from the Statista Consumer Insights Global survey is weighted for representativeness [E16] (a worldwide figure, not specific to the research region).\n• Global investment in AI reached $800 billion in 2025, with venture capital accounting for $226 billion [E17] (a worldwide figure, not specific to the research region).\n• Indian IT companies generated revenues exceeding USD 280 billion in FY 2024‑25, with AI and generative AI services accounting for nearly 15‑20% of the business, amounting to over USD 40 billion in AI‑driven revenues [E18] (from a page written by a user).\n• AI‑driven IT exports valued at about USD 40 billion represent roughly 12‑14% of India’s total services exports in the same period [E19] (from a page written by a user).\n• India currently has ~416,000 AI & Data professionals, projected to reach 4.2 lakh by mid-2025 [E20] (from a page written by a user).\n• Indian professionals rank #1 globally in AI skill penetration on LinkedIn, nearly three times the world average [E21] (from a page written by a user).\n• The Artificial Intelligence market in India is expected to reach a value of US$8.45bn by 2026 [E22] (disagrees with another source).\n• Codewave Global is recognized for award-winning AI design and development [E23] (a worldwide figure, not specific to the research region).",
+      "citations": [
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 74 accepted, 111 need review (the 8 most relevant are listed in the review section) and 20 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nFor 48 confirmed facts the final wording check could not be run, so their wording was not double-checked against the quoted text.\nAbout 38% of the accepted facts come from market-research seller pages. These often repeat one another's figures, so two of them agreeing is weaker proof than it looks.\nNo market-size estimate was confirmed from accepted evidence.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- CAGR: Compound Annual Growth Rate is the yearly growth rate over a period.\n- GenAI: Generative Artificial Intelligence is AI that creates new content.\n- Application layer: The application layer is the software layer that provides end-user functionality in a system.\n- Autonomous agents: Autonomous agents are software programs that act independently to achieve goals.\n- AI maturity at scale: AI maturity at scale is the level where an organization fully integrates AI across its operations.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_50892ace_e4",
+      "claim": "The India Artificial Intelligence (AI) Market expanded from USD 2,860 million in 2020 to USD 10,200 million in 2025.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-ai-market",
+      "date": "2026-08-06",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_50892ace_e5",
+      "claim": "The India Artificial Intelligence (AI) Market is projected to expand from USD 10,200 million in 2025 to USD 38,910 million by 2031, representing a 25.00% forecast CAGR.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-ai-market",
+      "date": "2026-08-06",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_31b12c3d_e2",
+      "claim": "The Indian Artificial Intelligence market is projected to generate a market volume of US$22.88bn by 2032.",
+      "source": "statista.com",
+      "source_url": "https://www.statista.com/outlook/tmo/artificial-intelligence/india",
+      "date": "2026-11-18",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_50892ace_e1",
+      "claim": "87% of surveyed Indian enterprises reported active AI use in 2025.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-ai-market",
+      "date": "2026-08-06",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_add103e9_e2",
+      "claim": "Nearly 45% of Indian organisations identify AI, digital, and data skills as their single largest workforce constraint.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_add103e9_e4",
+      "claim": "An 82.9% GenAI skills gap exists despite India having a 920,000-strong national AI talent pool.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_42985b2e_e1",
+      "claim": "India has its first set of binding, AI-specific obligations from 20 February 2026.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_80ddbd25_e2",
+      "claim": "Over 1,200 AI startups in India, representing 75.4% of all Indian AI startups, are building at the application layer.",
+      "source": "businesstoday.in",
+      "source_url": "https://www.businesstoday.in/amp/technology/story/not-ai-models-ai-applications-are-quietly-driving-indias-revenue-streams-report-524654-2026-04-08",
+      "date": "2026-04-08",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_50892ace_e19",
+      "claim": "26% of enterprises in India have reached AI maturity at scale.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-ai-market",
+      "date": "2026-08-06",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_add103e9_e5",
+      "claim": "India could face a shortage of more than 1.4 million AI professionals by 2026.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_9a01cc76_e5",
+      "claim": "Cynoteck Technology Solutions is an AI-driven software development company integrating AI into enterprise solutions, CRM, and automation systems.",
+      "source": "dev.to",
+      "source_url": "https://dev.to/anthony_simms/top-10-ai-software-development-companies-in-india-for-2025-1fo",
+      "date": "2025-04-04",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_9a01cc76_e9",
+      "claim": "7EDGE offers AI-powered cloud solutions and enhanced cybersecurity.",
+      "source": "dev.to",
+      "source_url": "https://dev.to/anthony_simms/top-10-ai-software-development-companies-in-india-for-2025-1fo",
+      "date": "2025-04-04",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_42985b2e_e2",
+      "claim": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Amendment Rules, 2026 introduce a dedicated due diligence regime for intermediaries in relation to synthetically generated information.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_fa354c22_e8",
+      "claim": "Growing use of autonomous agents requires stronger systems for security, governance, cost control and monitoring.",
+      "source": "enterpriseai.economictimes.indiatimes.com",
+      "source_url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/indian-firms-moving-ai-from-pilots-towards-deployment-salesforce/134368119",
+      "date": "2026-09-20",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_42985b2e_e10",
+      "claim": "Reserve Bank of India published a framework for responsible AI use.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_31b12c3d_e6",
+      "claim": "Data from the Statista Consumer Insights Global survey is weighted for representativeness.",
+      "source": "statista.com",
+      "source_url": "https://www.statista.com/outlook/tmo/artificial-intelligence/india",
+      "date": "2026-11-18",
+      "confidence": 0.73,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_80ddbd25_e1",
+      "claim": "Global investment in AI reached $800 billion in 2025, with venture capital accounting for $226 billion.",
+      "source": "businesstoday.in",
+      "source_url": "https://www.businesstoday.in/amp/technology/story/not-ai-models-ai-applications-are-quietly-driving-indias-revenue-streams-report-524654-2026-04-08",
+      "date": "2026-04-08",
+      "confidence": 0.73,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_50d59a32_e1",
+      "claim": "Indian IT companies generated revenues exceeding USD 280 billion in FY 2024‑25, with AI and generative AI services accounting for nearly 15‑20% of the business, amounting to over USD 40 billion in AI‑driven revenues.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/how-indian-powering-global-ai-deployments-case-studies-lele-dxelf",
+      "date": "2025-11-27",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_50d59a32_e2",
+      "claim": "AI‑driven IT exports valued at about USD 40 billion represent roughly 12‑14% of India’s total services exports in the same period.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/pulse/how-indian-powering-global-ai-deployments-case-studies-lele-dxelf",
+      "date": "2025-11-27",
+      "confidence": 0.718,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_6adbd200_e1",
+      "claim": "India currently has ~416,000 AI & Data professionals, projected to reach 4.2 lakh by mid-2025.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E21",
+      "evidence_id": "s_6adbd200_e10",
+      "claim": "Indian professionals rank #1 globally in AI skill penetration on LinkedIn, nearly three times the world average",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E22",
+      "evidence_id": "s_31b12c3d_e1",
+      "claim": "The Artificial Intelligence market in India is expected to reach a value of US$8.45bn by 2026.",
+      "source": "statista.com",
+      "source_url": "https://www.statista.com/outlook/tmo/artificial-intelligence/india",
+      "date": "2026-11-18",
+      "confidence": 0.705,
+      "status": "needs_review"
+    },
+    {
+      "id": "E23",
+      "evidence_id": "s_9a01cc76_e11",
+      "claim": "Codewave Global is recognized for award-winning AI design and development.",
+      "source": "dev.to",
+      "source_url": "https://dev.to/anthony_simms/top-10-ai-software-development-companies-in-india-for-2025-1fo",
+      "date": "2025-04-04",
+      "confidence": 0.704,
+      "status": "needs_review"
+    },
+    {
+      "id": "E24",
+      "evidence_id": "s_31b12c3d_e5",
+      "claim": "The market for AI technologies is projected to be around 255 billion U.S. dollars in 2025 and over 1,218 billion U.S. dollars by 2030.",
+      "source": "statista.com",
+      "source_url": "https://www.statista.com/outlook/tmo/artificial-intelligence/india",
+      "date": "2026-11-18",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E25",
+      "evidence_id": "s_fa354c22_e1",
+      "claim": "Salesforce sees India entering a phase of wider enterprise AI adoption.",
+      "source": "enterpriseai.economictimes.indiatimes.com",
+      "source_url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/indian-firms-moving-ai-from-pilots-towards-deployment-salesforce/134368119",
+      "date": "2026-09-20",
+      "confidence": 0.843,
+      "status": "accepted"
+    },
+    {
+      "id": "E26",
+      "evidence_id": "s_50892ace_e20",
+      "claim": "Industrial, automotive, consumer, retail, BFSI, and healthcare sectors contribute about 60% of AI value in India.",
+      "source": "kenresearch.com",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-ai-market",
+      "date": "2026-08-06",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E27",
+      "evidence_id": "s_42985b2e_e11",
+      "claim": "Competition Commission of India published a report on AI and competition, recommending enterprises to self-audit AI systems for competition compliance and adopt transparency measures.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E28",
+      "evidence_id": "s_add103e9_e9",
+      "claim": "AI, data analytics, cloud computing and cybersecurity are among the most in-demand skills across sectors such as technology, BFSI and healthcare.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E29",
+      "evidence_id": "s_9a01cc76_e12",
+      "claim": "India ranks third globally in terms of AI adoption.",
+      "source": "dev.to",
+      "source_url": "https://dev.to/anthony_simms/top-10-ai-software-development-companies-in-india-for-2025-1fo",
+      "date": "2025-04-04",
+      "confidence": 0.754,
+      "status": "accepted"
+    },
+    {
+      "id": "E30",
+      "evidence_id": "s_80ddbd25_e3",
+      "claim": "Over 80% of all AI funding in India is centred around applications and tooling.",
+      "source": "businesstoday.in",
+      "source_url": "https://www.businesstoday.in/amp/technology/story/not-ai-models-ai-applications-are-quietly-driving-indias-revenue-streams-report-524654-2026-04-08",
+      "date": "2026-04-08",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E31",
+      "evidence_id": "s_add103e9_e10",
+      "claim": "India’s AI talent shortage is more than a temporary hiring slowdown.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E32",
+      "evidence_id": "s_add103e9_e11",
+      "claim": "SHRM reports gaps in training, practical readiness and the alignment between skills and evolving AI requirements.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    },
+    {
+      "id": "E33",
+      "evidence_id": "s_add103e9_e15",
+      "claim": "Technology sector is experiencing strong demand for AI-related skills.",
+      "source": "onlineaju.ac.in",
+      "source_url": "https://onlineaju.ac.in/india-ai-talent-shortage-2026",
+      "date": "2026-08-26",
+      "confidence": 0.892,
+      "status": "accepted"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261125_173240_d4024781.pdf",
+  "warnings": [
+    "The final wording check could not be run for 48 confirmed facts."
+  ]
+}

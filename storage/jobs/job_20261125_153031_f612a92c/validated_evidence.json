@@ -1,0 +1,3376 @@
+[
+  {
+    "claim": "Digital India was launched in 2015",
+    "entity": "Digital India",
+    "topic": "policy",
+    "excerpt": "Launched in 2015, Digital India aims at transforming India into a digitally empowered society.",
+    "source_id": "s_ef07a1a7",
+    "date": "2026-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_ef07a1a7_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2015,
+    "status": "needs_review",
+    "reason": "Figure is about 11 years old",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "NITI Aayog released its National AI Strategy in 2018",
+    "entity": "NITI Aayog",
+    "topic": "policy",
+    "excerpt": "1. NITI Aayog’s National AI Strategy (2018): NITI Aayog identified AI as the pivotal lever for economic growth.",
+    "source_id": "s_ef07a1a7",
+    "date": "2026-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_ef07a1a7_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2018,
+    "status": "needs_review",
+    "reason": "Figure is about 8 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Indian government highlighted five priority sectors for AI: healthcare, agriculture, education, smart mobility, and smart cities",
+    "entity": "Indian government",
+    "topic": "policy",
+    "excerpt": "The Indian government specifically highlighted five priority sectors: healthcare, agriculture, education, smart mobility, and smart cities.",
+    "source_id": "s_ef07a1a7",
+    "date": "2026-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_ef07a1a7_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Government launched the AI portal INDIAai to provide centralized information about AI initiatives, startups, research papers and training programs",
+    "entity": "Government",
+    "topic": "policy",
+    "excerpt": "The Government launched INDIAai, an AI portal, to provide centralized information about AI initiatives, startups, research papers and training programs.",
+    "source_id": "s_ef07a1a7",
+    "date": "2026-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_ef07a1a7_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India’s Ministry of Electronics & IT (MeitY) has highly prioritized AI policy and guidelines, encouraging ethical usage, safety, accountability, and fairness in AI technology deployment",
+    "entity": "MeitY",
+    "topic": "policy",
+    "excerpt": "MeitY's AI Governance: India’s Ministry of Electronics & IT (MeitY) has highly prioritized AI policy and guidelines, encouraging ethical usage, safety, accountability, and fairness in AI technology deployment.",
+    "source_id": "s_ef07a1a7",
+    "date": "2026-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_ef07a1a7_e5",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AI-driven disease prediction, advanced diagnostics, and improved patient engagement are being used in Indian healthcare",
+    "entity": "AI",
+    "topic": "technology",
+    "excerpt": "🏥 Healthcare: AI-driven disease prediction, advanced diagnostics, and improved patient engagement.",
+    "source_id": "s_ef07a1a7",
+    "date": "2026-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_ef07a1a7_e6",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: excerpt does not explicitly state usage in Indian healthcare",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AI-powered precision farming is boosting crop yields and improving monitoring in Indian agriculture",
+    "entity": "AI",
+    "topic": "technology",
+    "excerpt": "🌾 Agriculture: Precision farming, boosting crop yields and monitoring efficiently.",
+    "source_id": "s_ef07a1a7",
+    "date": "2026-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_ef07a1a7_e7",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AI-based systems are improving city management in Indian smart cities",
+    "entity": "AI",
+    "topic": "technology",
+    "excerpt": "🏙 Smart Cities: Improved city management through integrated, AI-based systems.",
+    "source_id": "s_ef07a1a7",
+    "date": "2026-06-01",
+    "excerpt_found": true,
+    "evidence_id": "s_ef07a1a7_e8",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: excerpt does not explicitly state Indian smart cities",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "15 to 20% of India’s workforce is AI skilled today",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "Only 15 to 20% of India’s workforce is AI skilled today",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India’s AI sector is projected to generate over 2.3 million jobs by 2027",
+    "entity": "India",
+    "topic": "growth",
+    "excerpt": "According to Bain & Company, India’s AI sector is projected to generate over 2.3 million jobs by 2027",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2027,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Generative AI has the potential to automate 60–70% of routine business activities",
+    "entity": "McKinsey",
+    "topic": "technology",
+    "excerpt": "According to a recent McKinsey study, generative AI has the potential to automate 60–70% of routine business activities, giving leaders more time for high value work",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India just dropped the biggest AI-upskilling move of 2025, and 90% of teams are not ready for what comes next",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "🚨 BREAKING: India just dropped the biggest AI-upskilling move of 2025… and 90% of teams are not ready for what comes next",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Government of India launched YUVA – AI for ALL in less than 48 hours, and this initiative will reshape hiring pipelines, team productivity, and competitive landscape",
+    "entity": "Government of India",
+    "topic": "policy",
+    "excerpt": "In less than 48 hours, the Government of India launched YUVA – AI for ALL, and this single initiative will reshape your hiring pipeline, team productivity, and competitive landscape faster than most people realise",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "MEITY and IndiaAI Mission backed the official policy-level AI skilling initiative",
+    "entity": "MEITY",
+    "topic": "policy",
+    "excerpt": "MEITY + IndiaAI Mission backed → this is official policy-level skilling",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "71.6 million registered MSMEs.",
+    "entity": "MSMEs",
+    "topic": "market size",
+    "excerpt": "71.6 million registered MSMEs.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "2 million active registered companies.",
+    "entity": "registered companies",
+    "topic": "market size",
+    "excerpt": "2 million active registered companies.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "260 million people employed across these businesses.",
+    "entity": "people",
+    "topic": "market size",
+    "excerpt": "260 million people employed across these businesses.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "If just 1 in 10 of those businesses needs a dedicated AI Officer, that is 7 million roles.",
+    "entity": "roles",
+    "topic": "market size",
+    "excerpt": "If just 1 in 10 of those businesses needs a dedicated AI Officer, that is 7 million roles.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India currently has zero certified AI Officers.",
+    "entity": "AI Officers",
+    "topic": "other",
+    "excerpt": "India currently has zero certified AI Officers.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Mark Cuban says 33 million US companies have no AI budget and no AI team.",
+    "entity": "US companies",
+    "topic": "other",
+    "excerpt": "Mark Cuban says 33 million US companies have no AI budget and no AI team.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India has 73 million businesses.",
+    "entity": "businesses",
+    "topic": "market size",
+    "excerpt": "India has 73 million businesses.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India has 4.3 million software engineers.",
+    "entity": "software engineers",
+    "topic": "market size",
+    "excerpt": "India has 4.3 million software engineers.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The BPO wave made India indispensable to the world. 5.4 million people trained to serve companies in America, Europe, Australia.",
+    "entity": "people",
+    "topic": "market size",
+    "excerpt": "The BPO wave made India indispensable to the world. 5.4 million people trained to serve companies in America, Europe, Australia.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "I have seen 70% of digital transformations fail and it has nothing to do with the software.",
+    "entity": "digital transformations",
+    "topic": "other",
+    "excerpt": "I have seen 70% of digital transformations fail and it has nothing to do with the software.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e16",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In many MSMEs, 30–50% of productive time is lost due to disconnected data, unclear follow up ownership, sales and marketing tracking different numbers, and repeated work caused by the absence of a single source of truth.",
+    "entity": "MSMEs",
+    "topic": "other",
+    "excerpt": "In many MSMEs, 30–50% of productive time is lost due to disconnected data, unclear follow up ownership, sales and marketing tracking different numbers, and repeated work caused by the absence of a single source of truth.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e17",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The outcome was a 20-25% improvement in operational cost efficiency, faster conversions, lower leakage across the funnel and higher team morale.",
+    "entity": "MSMEs",
+    "topic": "other",
+    "excerpt": "The outcome was a 20-25% improvement in operational cost efficiency, faster conversions, lower leakage across the funnel and higher team morale.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e18",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); user-generated source",
+    "confidence": 0.487,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The same team started delivering more with less friction because clarity replaced chaos.",
+    "entity": "MSMEs",
+    "topic": "other",
+    "excerpt": "The same team started delivering more with less friction because clarity replaced chaos.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e19",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); user-generated source",
+    "confidence": 0.487,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Without adding headcount or letting anyone go, effort was simply redirected to the right priorities.",
+    "entity": "MSMEs",
+    "topic": "other",
+    "excerpt": "Without adding headcount or letting anyone go, effort was simply redirected to the right priorities.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e20",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); user-generated source",
+    "confidence": 0.487,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Nifty IT down over 20% in one month.",
+    "entity": "Nifty IT",
+    "topic": "market share",
+    "excerpt": "Nifty IT down over 20% in one month.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e21",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Rs 2 lakh crore wiped out.",
+    "entity": "Rs 2 lakh crore",
+    "topic": "other",
+    "excerpt": "Rs 2 lakh crore wiped out.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e22",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Because investors realised AI can now do what lakhs of Indian engineers do.",
+    "entity": "AI",
+    "topic": "technology",
+    "excerpt": "Because investors realised AI can now do what lakhs of Indian engineers do.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e23",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Legacy code modernisation, contract reviews, and compliance tracking are now automatable.",
+    "entity": "Legacy code modernisation",
+    "topic": "technology",
+    "excerpt": "Legacy code modernisation. Contract reviews. Compliance tracking. The bread and butter of Indian IT outsourcing. Now automatable.",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e24",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The automation-led intervention helped one of my clients scale from ₹70K/month to ₹8L/month in 6 months.",
+    "entity": "automation-led intervention",
+    "topic": "growth",
+    "excerpt": "When I explained how a similar automation-led intervention helped one of my clients scale from ₹70K/month to ₹8L/month in 6 months, his reaction was:",
+    "source_id": "s_2aea3918",
+    "date": "2026-01-15",
+    "excerpt_found": true,
+    "evidence_id": "s_2aea3918_e25",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The National Strategy for Artificial Intelligence was formulated by NITI Aayog in 2018.",
+    "entity": "NITI Aayog",
+    "topic": "policy",
+    "excerpt": "National Strategy for Artificial Intelligence (2018): A Guiding Framework: This comprehensive strategy, formulated by NITI Aayog (India's national policy think tank), serves as a roadmap for AI development in India.",
+    "source_id": "s_6b72df12",
+    "date": "2024-03-07",
+    "excerpt_found": true,
+    "evidence_id": "s_6b72df12_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2018,
+    "status": "needs_review",
+    "reason": "User-generated source; figure is about 8 years old",
+    "confidence": 0.507,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The strategy focuses on five key sectors: healthcare, agriculture, education, smart cities, and smart mobility.",
+    "entity": "National Strategy for Artificial Intelligence",
+    "topic": "policy",
+    "excerpt": "This comprehensive strategy, formulated by NITI Aayog (India's national policy think tank), serves as a roadmap for AI development in India. It focuses on five key sectors – healthcare, agriculture, education, smart cities, and smart mobility – where AI can create significant societal impact.",
+    "source_id": "s_6b72df12",
+    "date": "2024-03-07",
+    "excerpt_found": true,
+    "evidence_id": "s_6b72df12_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); user-generated source",
+    "confidence": 0.419,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 0.656,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Indian government has allocated significant funding for AI research through programs such as Mission Indradhanush.",
+    "entity": "Mission Indradhanush",
+    "topic": "policy",
+    "excerpt": "Funding and Research Support: The government has allocated significant funding for AI research and development. Programs like Mission Indradhanush (Rainbow Mission) focus on research grants and nurturing public‑private partnerships in AI.",
+    "source_id": "s_6b72df12",
+    "date": "2024-03-07",
+    "excerpt_found": false,
+    "evidence_id": "s_6b72df12_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.349,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.656,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The FutureSkills PRIME program aims to reskill and upskill the workforce in AI.",
+    "entity": "FutureSkills PRIME",
+    "topic": "other",
+    "excerpt": "Promoting Skill Development: Initiatives like the \"FutureSkills PRIME\" program aim to reskill and upskill the workforce in emerging technologies like AI.",
+    "source_id": "s_6b72df12",
+    "date": "2024-03-07",
+    "excerpt_found": true,
+    "evidence_id": "s_6b72df12_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.649,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.656,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Indian AI market is projected to reach $88.3 billion by 2028.",
+    "entity": "Indian AI market",
+    "topic": "market size",
+    "excerpt": "Market Growth: The Indian AI market is projected to reach a staggering $88.3 billion by 2028.",
+    "source_id": "s_6b72df12",
+    "date": "2024-03-07",
+    "excerpt_found": true,
+    "evidence_id": "s_6b72df12_e5",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2028,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.649,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.656,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The government's focus on a robust regulatory framework is a crucial step in addressing these concerns.",
+    "entity": "government",
+    "topic": "policy",
+    "excerpt": "The government's focus on a robust regulatory framework is a crucial step in addressing these concerns.",
+    "source_id": "s_6b72df12",
+    "date": "2024-03-07",
+    "excerpt_found": true,
+    "evidence_id": "s_6b72df12_e6",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.649,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.656,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India has emerged as a major IT and AI hub",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "India has emerged as a major IT and AI hub, but the absence of clear regulations is creating uncertainty.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e1",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.691,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The US is a global competitor that maintains its lead in AI innovation",
+    "entity": "US",
+    "topic": "competitors",
+    "excerpt": "This lack of clarity could slow technological progress, allowing global competitors like the US, China, and the EU to maintain their lead in AI innovation.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e2",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source; global figure, but the research scope is India",
+    "confidence": 0.641,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "China is a global competitor that maintains its lead in AI innovation",
+    "entity": "China",
+    "topic": "competitors",
+    "excerpt": "This lack of clarity could slow technological progress, allowing global competitors like the US, China, and the EU to maintain their lead in AI innovation.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e3",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_4aebefd2_e2",
+    "confidence": 0.641,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_4aebefd2_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "The EU is a global competitor that maintains its lead in AI innovation",
+    "entity": "EU",
+    "topic": "competitors",
+    "excerpt": "This lack of clarity could slow technological progress, allowing global competitors like the US, China, and the EU to maintain their lead in AI innovation.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e4",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_4aebefd2_e2",
+    "confidence": 0.641,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_4aebefd2_e2",
+    "conflict_with": []
+  },
+  {
+    "claim": "The EU, with its AI Act, offers investors a clear compliance roadmap",
+    "entity": "EU",
+    "topic": "policy",
+    "excerpt": "Countries with well-structured AI regulations, such as the EU with its AI Act, offer investors a clear compliance roadmap, ensuring that AI businesses operate within set ethical, legal, and safety parameters.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e5",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.661,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India risks losing potential investments to jurisdictions with greater regulatory stability",
+    "entity": "India",
+    "topic": "market share",
+    "excerpt": "Without comparable regulations, India risks losing potential investments to jurisdictions with greater regulatory stability, thereby slowing down AI development and economic growth in the sector.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e6",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.691,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The US is actively formulating AI governance laws to ensure responsible development and deployment of AI technologies.",
+    "entity": "US",
+    "topic": "policy",
+    "excerpt": "Countries like the US and the EU are actively formulating AI governance laws to ensure responsible development and deployment of AI technologies.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e7",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.691,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The EU is actively formulating AI governance laws to ensure responsible development and deployment of AI technologies.",
+    "entity": "EU",
+    "topic": "policy",
+    "excerpt": "Countries like the US and the EU are actively formulating AI governance laws to ensure responsible development and deployment of AI technologies.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e8",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_4aebefd2_e7",
+    "confidence": 0.691,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_4aebefd2_e7",
+    "conflict_with": []
+  },
+  {
+    "claim": "If India delays enacting its own AI regulations, Indian businesses may struggle to align with evolving international compliance standards.",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "If India delays enacting its own AI regulations, Indian businesses may struggle to align with evolving international compliance standards.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e9",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.691,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The absence of AI-specific laws could lead to non‑compliance with existing regulations such as the Digital Personal Data Protection Act (DPDPA).",
+    "entity": "Digital Personal Data Protection Act",
+    "topic": "policy",
+    "excerpt": "The absence of AI-specific laws could lead to non-compliance with existing regulations such as the Digital Personal Data Protection Act (DPDPA).",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e10",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.661,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "If India does not establish proactive strategies for workforce reskilling, the impact of AI-driven automation could lead to widespread unemployment in certain sectors.",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "If India does not establish proactive strategies for workforce reskilling, the impact of AI-driven automation could lead to widespread unemployment in certain sectors.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e11",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.691,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "If India does not implement AI-specific cybersecurity regulations, the country could become a target for state-sponsored cyber warfare and digital espionage.",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "If India does not implement AI-specific cybersecurity regulations, the country could become a target for state-sponsored cyber warfare and digital espionage.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e12",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.691,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The delay in enacting AI regulatory laws in India poses substantial risks across economic, legal, ethical, and national security domains.",
+    "entity": "India",
+    "topic": "policy",
+    "excerpt": "The delay in enacting AI regulatory laws in India poses substantial risks across economic, legal, ethical, and national security domains.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e13",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.691,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AI-powered cyberattacks are becoming increasingly sophisticated, making them a serious threat to national security.",
+    "entity": "AI",
+    "topic": "technology",
+    "excerpt": "AI-powered cyberattacks are becoming increasingly sophisticated, making them a serious threat to national security.",
+    "source_id": "s_4aebefd2",
+    "date": "2025-03-25",
+    "excerpt_found": true,
+    "evidence_id": "s_4aebefd2_e14",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.661,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.866,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The 2025 State of Enterprise Technology Survey was unveiled by CIOandLeader",
+    "entity": "CIOandLeader",
+    "topic": "other",
+    "excerpt": "The 2025 State of Enterprise Technology Survey, unveiled by CIOandLeader, paints a clear picture: Indian enterprises are no longer experimenting with AI; they're operationalizing it.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.677,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "100% of enterprises cite better decision-making as their top AI goal",
+    "entity": "enterprises",
+    "topic": "technology",
+    "excerpt": "AI is now business-critical: 👉 100% of enterprises cite better decision-making as their top AI goal.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.707,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "93.5% of enterprises plan to increase AI & analytics spending",
+    "entity": "enterprises",
+    "topic": "growth",
+    "excerpt": "Budgets reflect confidence: 👉 93.5% plan to increase AI & analytics spending, with over 53% projecting significant growth.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.662,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Over 53% of enterprises are projecting significant growth in AI & analytics spending",
+    "entity": "enterprises",
+    "topic": "growth",
+    "excerpt": "Budgets reflect confidence: 👉 93.5% plan to increase AI & analytics spending, with over 53% projecting significant growth.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.662,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IT operations are leading AI deployments",
+    "entity": "IT operations",
+    "topic": "technology",
+    "excerpt": "Adoption patterns are telling: 👉 IT operations, cybersecurity, and CX are leading AI deployments, while HR & marketing lag behind.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.677,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Cybersecurity is leading AI deployments",
+    "entity": "cybersecurity",
+    "topic": "technology",
+    "excerpt": "Adoption patterns are telling: 👉 IT operations, cybersecurity, and CX are leading AI deployments, while HR & marketing lag behind.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_877fd495_e5",
+    "confidence": 0.677,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_877fd495_e5",
+    "conflict_with": []
+  },
+  {
+    "claim": "CX is leading AI deployments",
+    "entity": "CX",
+    "topic": "technology",
+    "excerpt": "Adoption patterns are telling: 👉 IT operations, cybersecurity, and CX are leading AI deployments, while HR & marketing lag behind.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e7",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_877fd495_e5",
+    "confidence": 0.677,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_877fd495_e5",
+    "conflict_with": []
+  },
+  {
+    "claim": "91% of enterprises cite data privacy risks as a barrier to AI scaling",
+    "entity": "enterprises",
+    "topic": "technology",
+    "excerpt": "Barriers aren’t technical, they’re structural: 👉 91% cite data privacy risks, 90% face data quality issues, and 87% struggle with change management.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e8",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.662,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "90% of enterprises face data quality issues",
+    "entity": "enterprises",
+    "topic": "technology",
+    "excerpt": "Barriers aren’t technical, they’re structural: 👉 91% cite data privacy risks, 90% face data quality issues, and 87% struggle with change management.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e9",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.632,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.85,
+      "relevance": 0.5,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "87% of enterprises struggle with change management",
+    "entity": "enterprises",
+    "topic": "technology",
+    "excerpt": "Barriers aren’t technical, they’re structural: 👉 91% cite data privacy risks, 90% face data quality issues, and 87% struggle with change management.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e10",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.632,
+    "scores": {
+      "credibility": 0.25,
+      "support": 0.85,
+      "relevance": 0.5,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "100% of respondents say AI literacy is essential",
+    "entity": "respondents",
+    "topic": "technology",
+    "excerpt": "Culture drives outcomes: 👉 100% of respondents say AI literacy is essential, while leadership sponsorship and cross-functional collaboration are critical enablers.",
+    "source_id": "s_877fd495",
+    "date": "2025-08-18",
+    "excerpt_found": true,
+    "evidence_id": "s_877fd495_e11",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.677,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.946,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "According to ManpowerGroup’s 2026 Talent Shortage Survey, 82% of employers in India report difficulty filling roles, compared with a 72% global average, with AI skills emerging as one of the most difficult capabilities to source.",
+    "entity": "ManpowerGroup",
+    "topic": "other",
+    "excerpt": "According to ManpowerGroup’s 2026 Talent Shortage Survey, 82% of employers in India report difficulty filling roles, compared with a 72% global average, with AI skills emerging as one of the most difficult capabilities to source.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The SHRM India Skill Intelligence Report 2026 found that nearly 45% of Indian organisations identify AI, digital, and data skills as their single largest workforce constraint.",
+    "entity": "SHRM India",
+    "topic": "other",
+    "excerpt": "The SHRM India Skill Intelligence Report 2026 found that nearly 45% of Indian organisations identify AI, digital, and data skills as their single largest workforce constraint.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India formally trains just 2.3% of its workforce, compared with 68% in the UK and 75% in Germany.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "India formally trains just 2.3% of its workforce, compared with 68% in the UK and 75% in Germany.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Quess Corp’s India AI Workforce Analysis 2026, based on 350,000 AI-related job postings from the past 90 days, found an 82.9% GenAI skills gap despite India having a 920,000-strong national AI talent pool.",
+    "entity": "Quess Corp",
+    "topic": "other",
+    "excerpt": "Quess Corp’s India AI Workforce Analysis 2026, based on 350,000 AI-related job postings from the past 90 days, found an 82.9% GenAI skills gap despite India having a 920,000-strong national AI talent pool.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A NASSCOM-McKinsey study projects India could face a shortage of more than 1.4 million AI professionals by 2026 unless large-scale reskilling accelerates.",
+    "entity": "NASSCOM-McKinsey",
+    "topic": "other",
+    "excerpt": "A NASSCOM-McKinsey study projects India could face a shortage of more than 1.4 million AI professionals by 2026 unless large-scale reskilling accelerates.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India currently holds about 16% of the global AI talent pool, expected to reach 1.25 million professionals by 2027.",
+    "entity": "India",
+    "topic": "other",
+    "excerpt": "India currently holds about 16% of the global AI talent pool, expected to reach 1.25 million professionals by 2027.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": false,
+    "evidence_id": "s_add103e9_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2027,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.593,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Mercer-Mettl India Graduate Skill Index 2025 reported employability for AI and machine learning roles at 46%.",
+    "entity": "Mercer-Mettl",
+    "topic": "other",
+    "excerpt": "The Mercer-Mettl India Graduate Skill Index 2025 reported employability for AI and machine learning roles at 46%.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": false,
+    "evidence_id": "s_add103e9_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.593,
+    "scores": {
+      "credibility": 0.95,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Kyndryl People Readiness Report 2026 found that only 25% of Indian organisations believe their workforce is adequately prepared to use AI effectively, down 12 percentage points from 2025.",
+    "entity": "Kyndryl",
+    "topic": "other",
+    "excerpt": "The Kyndryl People Readiness Report 2026 found that only 25% of Indian organisations believe their workforce is adequately prepared to use AI effectively, down 12 percentage points from 2025.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SHRM reports gaps in training, practical readiness and alignment between skills and evolving AI requirements.",
+    "entity": "SHRM",
+    "topic": "other",
+    "excerpt": "Reports from organisations including SHRM, ManpowerGroup, Quess Corp and NASSCOM point to gaps in training, practical readiness and the alignment between skills and evolving AI requirements.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ManpowerGroup reports gaps in training, practical readiness and alignment between skills and evolving AI requirements.",
+    "entity": "ManpowerGroup",
+    "topic": "other",
+    "excerpt": "Reports from organisations including SHRM, ManpowerGroup, Quess Corp and NASSCOM point to gaps in training, practical readiness and the alignment between skills and evolving AI requirements.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_add103e9_e9",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_add103e9_e9",
+    "conflict_with": []
+  },
+  {
+    "claim": "Quess Corp reports gaps in training, practical readiness and alignment between skills and evolving AI requirements.",
+    "entity": "Quess Corp",
+    "topic": "other",
+    "excerpt": "Reports from organisations including SHRM, ManpowerGroup, Quess Corp and NASSCOM point to gaps in training, practical readiness and the alignment between skills and evolving AI requirements.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_add103e9_e9",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_add103e9_e9",
+    "conflict_with": []
+  },
+  {
+    "claim": "NASSCOM reports gaps in training, practical readiness and alignment between skills and evolving AI requirements.",
+    "entity": "NASSCOM",
+    "topic": "other",
+    "excerpt": "Reports from organisations including SHRM, ManpowerGroup, Quess Corp and NASSCOM point to gaps in training, practical readiness and the alignment between skills and evolving AI requirements.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_add103e9_e9",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_add103e9_e9",
+    "conflict_with": []
+  },
+  {
+    "claim": "BFSI is among the sectors experiencing strong demand for AI-related skills in India.",
+    "entity": "BFSI",
+    "topic": "other",
+    "excerpt": "Technology and BFSI are among the sectors experiencing strong demand for AI-related skills, while the need is also expanding into areas such as healthcare and manufacturing.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; official or institutional source; excerpt supports the claim (checked)",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Healthcare is among the sectors experiencing strong demand for AI-related skills in India.",
+    "entity": "healthcare",
+    "topic": "other",
+    "excerpt": "Technology and BFSI are among the sectors experiencing strong demand for AI-related skills, while the need is also expanding into areas such as healthcare and manufacturing.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_add103e9_e13",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_add103e9_e13",
+    "conflict_with": []
+  },
+  {
+    "claim": "Manufacturing is among the sectors experiencing strong demand for AI-related skills in India.",
+    "entity": "manufacturing",
+    "topic": "other",
+    "excerpt": "Technology and BFSI are among the sectors experiencing strong demand for AI-related skills, while the need is also expanding into areas such as healthcare and manufacturing.",
+    "source_id": "s_add103e9",
+    "date": "2026-08-26",
+    "excerpt_found": true,
+    "evidence_id": "s_add103e9_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_add103e9_e13",
+    "confidence": 0.892,
+    "scores": {
+      "credibility": 0.95,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_add103e9_e13",
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2025, Artificial Intelligence transitioned from being a speculative technology to a fundamental pillar of business execution across Indian organizations.",
+    "entity": "Artificial Intelligence",
+    "topic": "technology",
+    "excerpt": "In 2025, Artificial Intelligence transitioned from being a speculative technology to a fundamental pillar of business execution across Indian organizations.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e1",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The move towards AI integration yielded significant benefits, including enhanced customer engagement, faster turnaround times, reduction in operational errors, optimized supply chains, and accelerated innovation cycles.",
+    "entity": "AI integration",
+    "topic": "growth",
+    "excerpt": "The move towards AI integration yielded significant benefits. Organizations reported enhanced customer engagement, faster turnaround times, a reduction in operational errors, optimized supply chains, and accelerated innovation cycles.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e2",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Google announced significant expansions of its AI infrastructure in India, enabling local training and deployment of advanced models like Gemini to meet data residency and sovereignty needs.",
+    "entity": "Google",
+    "topic": "infrastructure",
+    "excerpt": "Google announced significant expansions of its AI infrastructure in India, enabling local training and deployment of advanced models like Gemini to meet data residency and sovereignty needs.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e3",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SAP launched sovereign cloud capabilities within India, facilitating local data storage and processing for enterprises.",
+    "entity": "SAP",
+    "topic": "infrastructure",
+    "excerpt": "German software giant SAP launched sovereign cloud capabilities within India, facilitating local data storage and processing for enterprises.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e4",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Cyient Semiconductors introduced ARKA GKT-1, a custom system-on-chip designed for edge intelligence in the energy and utilities sector, in partnership with Azimuth AI.",
+    "entity": "Cyient Semiconductors",
+    "topic": "technology",
+    "excerpt": "Homegrown innovation also surged, with Hyderabad-based Cyient Semiconductors, in partnership with Azimuth AI, introducing ARKA GKT-1, a custom system-on-chip designed for edge intelligence in the energy and utilities sector.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e5",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; confirmed by 2 independent sources; excerpt supports the claim (checked)",
+    "confidence": 0.855,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 1.0,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Azimuth AI partnered with Cyient Semiconductors to introduce ARKA GKT-1, a custom system-on-chip for edge intelligence in the energy and utilities sector.",
+    "entity": "Azimuth AI",
+    "topic": "technology",
+    "excerpt": "Homegrown innovation also surged, with Hyderabad-based Cyient Semiconductors, in partnership with Azimuth AI, introducing ARKA GKT-1, a custom system-on-chip designed for edge intelligence in the energy and utilities sector.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e6",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_fd32bab6_e5",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fd32bab6_e5",
+    "conflict_with": []
+  },
+  {
+    "claim": "GenAI tools are being deployed across core operational functions such as revenue, risk, compliance, customer operations, and finance in 2025.",
+    "entity": "GenAI tools",
+    "topic": "technology",
+    "excerpt": "While 2023 and 2024 focused on exploration, 2025 emphasized integration. GenAI tools are now being deployed across core operational functions such as revenue, risk, compliance, customer operations, and finance.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e7",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "2025 was the year Indian businesses moved from a stance of curiosity and experimentation to conviction and serious commitment.",
+    "entity": "Indian businesses",
+    "topic": "other",
+    "excerpt": "Industry experts highlighted that 2025 was the year Indian businesses moved from a stance of curiosity and experimentation to one of conviction and serious commitment.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e8",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AI adoption in India's corporate landscape could lead to productivity gains, cost efficiencies, and competitive advantage",
+    "entity": "India",
+    "topic": "growth",
+    "excerpt": "The widespread adoption and integration of AI in India's corporate landscape signify a potential for significant productivity gains, cost efficiencies, and competitive advantage for businesses that successfully navigate this transition.",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e9",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Impact Rating is 8/10",
+    "entity": "Impact Rating",
+    "topic": "other",
+    "excerpt": "Impact Rating: 8/10",
+    "source_id": "s_fd32bab6",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_fd32bab6_e10",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "47% of organisations have multiple AI deployments in operation, 10% are scaling use cases at an enterprise level, and close to 50% have moved GenAI proof-of-concepts into production.",
+    "entity": "EY",
+    "topic": "growth",
+    "excerpt": "According to an EY report, 47% of organisations now have multiple AI deployments in operation, 10% are scaling use cases at an enterprise level, and close to 50% say that a good portion of their GenAI proof-of-concepts have moved into production.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Google expanded its AI infrastructure in India to allow organisations to train and deploy advanced Gemini models locally.",
+    "entity": "Google",
+    "topic": "infrastructure",
+    "excerpt": "Earlier this month, Google announced an expansion of its AI infrastructure in India. The move will let organisations train and deploy advanced Gemini models entirely within the country, addressing critical data residency and sovereignty requirements.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SAP launched sovereign cloud capabilities in India, enabling enterprises to store and process data locally.",
+    "entity": "SAP",
+    "topic": "infrastructure",
+    "excerpt": "Earlier this year, German software giant SAP launched sovereign cloud capabilities in India, enabling enterprises to store and process data locally.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Cyient Semiconductors introduced ARKA GKT-1, a custom system-on-chip for edge intelligence in the energy and utilities sector.",
+    "entity": "Cyient Semiconductors",
+    "topic": "technology",
+    "excerpt": "Hyderabad-based Cyient Semiconductors, in partnership with Azimuth AI, recently introduced ARKA GKT-1, a custom system-on-chip built specifically for edge intelligence in the energy and utilities sector.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_fd32bab6_e5",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fd32bab6_e5",
+    "conflict_with": []
+  },
+  {
+    "claim": "Azimuth AI partnered with Cyient Semiconductors to introduce ARKA GKT-1, a custom system-on-chip for edge intelligence in the energy and utilities sector.",
+    "entity": "Azimuth AI",
+    "topic": "technology",
+    "excerpt": "Hyderabad-based Cyient Semiconductors, in partnership with Azimuth AI, recently introduced ARKA GKT-1, a custom system-on-chip built specifically for edge intelligence in the energy and utilities sector.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_fd32bab6_e5",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fd32bab6_e5",
+    "conflict_with": []
+  },
+  {
+    "claim": "GenAI is expensive and can hallucinate",
+    "entity": "GenAI",
+    "topic": "technology",
+    "excerpt": "GenAI is powerful, but it’s expensive and it can hallucinate.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Agentic AI use has matured in 2025",
+    "entity": "Agentic AI",
+    "topic": "technology",
+    "excerpt": "While gen AI use has matured in 2025, agentic AI has emerged as the next buzzword, where interest is high, but adoption is still uneven.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e7",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Excerpt does not support the claim: excerpt says agentic AI has emerged, not matured",
+    "confidence": 0.39,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "At least half of all departments in large companies are experimenting with some form of AI in daily workflows",
+    "entity": "large companies",
+    "topic": "other",
+    "excerpt": "At least half of all departments in large companies are experimenting with some form of AI in daily workflows.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e8",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "On the enterprise level, everyone is using ChatGPT",
+    "entity": "ChatGPT",
+    "topic": "technology",
+    "excerpt": "On the enterprise level, everyone is using ChatGPT.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e9",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Once teams are properly trained and workflows are redesigned around AI, adoption accelerates rapidly",
+    "entity": "GreyLabs AI",
+    "topic": "growth",
+    "excerpt": "GreyLabs AI’s Goel also added that once teams are properly trained and workflows are redesigned around AI, adoption accelerates rapidly.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e10",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The hesitation to adopt agentic AI is not technological, but psychological and structural",
+    "entity": "Gnani.ai",
+    "topic": "policy",
+    "excerpt": "According to Gnani.ai’s Gopalan, this hesitation is not technological, but psychological and structural.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e11",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: excerpt does not specify agentic AI",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AI adoption is widening across Indian enterprises, risk exposure is expanding as well, often faster than governance frameworks can keep pace.",
+    "entity": "Indian enterprises",
+    "topic": "policy",
+    "excerpt": "AI Risks Are Rising Too As AI adoption widens across Indian enterprises, risk exposure is expanding as well, often faster than governance frameworks can keep pace.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e12",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "According to Gopalan, the real challenge is not the absence of policy documents but it is the lack of organisational internalisation.",
+    "entity": "Gopalan",
+    "topic": "policy",
+    "excerpt": "According to Gopalan, the real challenge is not the absence of policy documents but it is the lack of organisational internalisation.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e13",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Goel explained that one strategy being adopted is strict model confinement.",
+    "entity": "Goel",
+    "topic": "technology",
+    "excerpt": "Goel explained that one strategy being adopted is strict model confinement.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e14",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ChatGPT is designed for massive, global use cases.",
+    "entity": "ChatGPT",
+    "topic": "technology",
+    "excerpt": "The open models you use, like ChatGPT or Gemini, are designed for massive, global use cases.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e15",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is India",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Gemini is designed for massive, global use cases.",
+    "entity": "Gemini",
+    "topic": "technology",
+    "excerpt": "The open models you use, like ChatGPT or Gemini, are designed for massive, global use cases.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e16",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_5cfa53e8_e15",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_5cfa53e8_e15",
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2025, companies that truly benefitted from AI are those that have combined bold experimentation with strong control, treating governance not as a hurdle but as a strategic advantage.",
+    "entity": "companies",
+    "topic": "policy",
+    "excerpt": "In 2025, the companies that truly benefitted from AI are those that have combined bold experimentation with strong control, treating governance not as a hurdle but as a strategic advantage.",
+    "source_id": "s_5cfa53e8",
+    "date": "2025-12-15",
+    "excerpt_found": true,
+    "evidence_id": "s_5cfa53e8_e17",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India recognised more than 55,000 startups in FY26, the highest annual increase since Startup India began.",
+    "entity": "India",
+    "topic": "market size",
+    "excerpt": "According to recent government data, India recognised more than 55,000 startups in FY26 alone — the highest annual increase since Startup India began.",
+    "source_id": "s_d5138259",
+    "date": "2026-05-06",
+    "excerpt_found": true,
+    "evidence_id": "s_d5138259_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Government initiatives like Fund of Funds 2.0 are expected to support deep‑tech and innovation‑led startups.",
+    "entity": "Fund of Funds 2.0",
+    "topic": "policy",
+    "excerpt": "Government initiatives like Fund of Funds 2.0 are also expected to support deep-tech and innovation-led startups.",
+    "source_id": "s_d5138259",
+    "date": "2026-05-06",
+    "excerpt_found": true,
+    "evidence_id": "s_d5138259_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Indian consumers today want authenticity, cultural relevance, trust and regional connection.",
+    "entity": "Indian consumers",
+    "topic": "other",
+    "excerpt": "Indian consumers today want:\n          \n      authenticity,\n      cultural relevance,\n      trust,\n      and regional connection.",
+    "source_id": "s_d5138259",
+    "date": "2026-05-06",
+    "excerpt_found": true,
+    "evidence_id": "s_d5138259_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "More young Indians today are willing to take risks, build independently, solve problems and create opportunities instead of waiting for them.",
+    "entity": "young Indians",
+    "topic": "other",
+    "excerpt": "More young Indians today are willing to:\n          \n      take risks,\n      build independently,\n      solve problems,\n      and create opportunities instead of waiting for them.",
+    "source_id": "s_d5138259",
+    "date": "2026-05-06",
+    "excerpt_found": true,
+    "evidence_id": "s_d5138259_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.688,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Incubators, startup communities, innovation missions and founder networks are helping accelerate the cultural shift in India's startup ecosystem.",
+    "entity": "Incubators",
+    "topic": "infrastructure",
+    "excerpt": "Incubators, startup communities, innovation missions, and founder networks are helping accelerate this cultural shift.",
+    "source_id": "s_d5138259",
+    "date": "2026-05-06",
+    "excerpt_found": true,
+    "evidence_id": "s_d5138259_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "User-generated source",
+    "confidence": 0.718,
+    "scores": {
+      "credibility": 0.25,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India’s GenAI startup ecosystem has seen an extraordinary 3.7X surge in startup formation over the last year.",
+    "entity": "India",
+    "topic": "growth",
+    "excerpt": "Over the last year, the ecosystem has seen an extraordinary 3.7X surge in startup formation",
+    "source_id": "s_28a24c18",
+    "date": "2025-04-08",
+    "excerpt_found": true,
+    "evidence_id": "s_28a24c18_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: excerpt lacks India and GenAI context",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 0.874,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "India’s GenAI startup landscape has witnessed 3.7X growth in cumulative startups, reaching 890+ by H1 CY2025.",
+    "entity": "India",
+    "topic": "market size",
+    "excerpt": "India’s GenAI startup landscape has witnessed 3.7X growth in cumulative startups, reaching 890+ by H1 CY2025",
+    "source_id": "s_28a24c18",
+    "date": "2025-04-08",
+    "excerpt_found": true,
+    "evidence_id": "s_28a24c18_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.755,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.874,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Cumulative funding in Indian GenAI startups grew by 30% Y-o-Y, touching $990 Mn by H1 CY2025.",
+    "entity": "Indian GenAI startups",
+    "topic": "market size",
+    "excerpt": "Cumulative funding in Indian GenAI startups grew by 30% Y-o-Y, touching $990 Mn by H1 CY2025",
+    "source_id": "s_28a24c18",
+    "date": "2025-04-08",
+    "excerpt_found": true,
+    "evidence_id": "s_28a24c18_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.755,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.874,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "63% of Indian GenAI startups pivoted their model or focus in the past year, largely toward vertical SaaS and application‑focused models.",
+    "entity": "Indian GenAI startups",
+    "topic": "other",
+    "excerpt": "Pivoting is a defining trend, with 63% of Indian GenAI startups pivoting their model or focus in the past year, largely toward vertical SaaS and application-focused models.",
+    "source_id": "s_28a24c18",
+    "date": "2025-04-08",
+    "excerpt_found": true,
+    "evidence_id": "s_28a24c18_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.755,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.874,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

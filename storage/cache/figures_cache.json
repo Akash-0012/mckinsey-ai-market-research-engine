@@ -1,0 +1,569 @@
+{
+  "e2c715a3d92bc99fb7257331591e2a616d6b348a2063f12034d5ada5c4f5c4bd": {
+    "measure": "new fully electric vehicles added to European roads",
+    "measure_type": "other",
+    "value": 2.5,
+    "unit": "million",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "ce35faa0dc4bdfa47ccd205bf7f815b7e7ea755b1325b66bacb7d3b9e2b3382f": {
+    "measure": "public chargers",
+    "measure_type": "other",
+    "value": 3.0,
+    "unit": "million",
+    "currency": "",
+    "year": 2030,
+    "kind": "forecast"
+  },
+  "5df7f99a49a8d368708d10b90bac11f3b3d747790bf9890b06e286a1bcb49019": {
+    "measure": "charging power required by EU truck fleet",
+    "measure_type": "other",
+    "value": 22.0,
+    "unit": "other",
+    "currency": "",
+    "year": 2030,
+    "kind": "forecast"
+  },
+  "674c08e75b4ed3a47e66d1c2003172a9524c8452edb6a25c0e7a744359684986": {
+    "measure": "cybersecurity professionals shortfall",
+    "measure_type": "other",
+    "value": 4.8,
+    "unit": "million",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "c409462c6c047e6ebe84ab1b07773d70a6abf5279656800af59fda7647fc0e2f": {
+    "measure": "mid-level cybersecurity workers shortfall",
+    "measure_type": "other",
+    "value": 225000.0,
+    "unit": "count",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "cf8af114c526a5f9233fa0201804237a7fcae49e01336218854ca2838a6ffee6": {
+    "measure": "Cybersecurity Solutions Market value",
+    "measure_type": "market_size",
+    "value": 255.0,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "3f2455c509cc1a7e168dcccea0261a841c262f4d157e1b770cb386ed926791dc": {
+    "measure": "North America Cybersecurity Market size",
+    "measure_type": "market_size",
+    "value": 95.75,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "13a7ac7853bbf12b7c5715e43b71aafd6deee33f9434d5744df17baedaad8848": {
+    "measure": "Canada domestic cybersecurity market",
+    "measure_type": "market_size",
+    "value": 13.74,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "0fe276a9b652eb0be61155f04173d29a460d8b3b2fe381113ffe1b911ce91c18": {
+    "measure": "public charging capacity per electric LDV",
+    "measure_type": "other",
+    "value": 3.0,
+    "unit": "other",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "3321ae31c0eac9ad04e44e645ee99f430641d5ca3d787399ef367305ec7e08ca": {
+    "measure": "public charging capacity per electric LDV",
+    "measure_type": "other",
+    "value": 1.5,
+    "unit": "other",
+    "currency": "",
+    "year": 2024,
+    "kind": "actual"
+  },
+  "512c247055a931df233f03e35db215c39c1bf555e3e67f6212bd188ecc1da8aa": {
+    "measure": "share of ultra-fast chargers delivering 350 kW or above in the European Union",
+    "measure_type": "other",
+    "value": 20.0,
+    "unit": "percent",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "070467febda66f993b737dda32920870b4fa14f786ac362a7b5a51a00037f0e1": {
+    "measure": "Europe residential EV charger market value",
+    "measure_type": "market_size",
+    "value": 4.2,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "515cc0210f7a407ddb7cc0f1823ef58d100554a1d453e6fb7b136d7910516c8c": {
+    "measure": "Europe residential EV charger market value",
+    "measure_type": "market_size",
+    "value": 13.5,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2030,
+    "kind": "forecast"
+  },
+  "6f9a891f74c4b12949221c48fbdcf7800f7e4cf00aac2b4c9fed32c8c0f78126": {
+    "measure": "battery-only electric passenger cars in the EU",
+    "measure_type": "other",
+    "value": 5.8,
+    "unit": "million",
+    "currency": "",
+    "year": 2024,
+    "kind": "actual"
+  },
+  "bc8c79204434dde1bad277cb51b01038e966daa4773e10dbbe909784fc7abca9": {
+    "measure": "new BEV registrations in the EU",
+    "measure_type": "other",
+    "value": 1880370.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "4e29c0ebb08a061e82473d8e540a21db1d4e760d60b57fd2add3ebf5f3f8f7ba": {
+    "measure": "share of new cars registered as BEVs in the UK",
+    "measure_type": "other",
+    "value": 23.4,
+    "unit": "percent",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "14bf5e75e6b4c4c3c245db5f4f2b8ca3fe407404b5613731792183d087e92e6a": {
+    "measure": "BEV market share in Ireland",
+    "measure_type": "other",
+    "value": 18.9,
+    "unit": "percent",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "09e977a06a00850a5120f188d31b6d204869aca629b056a7d0c2c6416a74816f": {
+    "measure": "home charging points in Germany single-family detached-home smart wallbox market",
+    "measure_type": "other",
+    "value": 900000.0,
+    "unit": "count",
+    "currency": "",
+    "year": null,
+    "kind": "other"
+  },
+  "a1421b5d5172a285037bb7765f064738acce70f5821f1c1870014e1f398de009": {
+    "measure": "home charging points in the Netherlands single-family detached-home smart wallbox market",
+    "measure_type": "other",
+    "value": 680000.0,
+    "unit": "count",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "d682dae03424419c91040bbb285e1e157f9d4c1afedc867b1345ea5953eef5c4": {
+    "measure": "new BEV registrations in the EU",
+    "measure_type": "other",
+    "value": 1880370.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "0ac8f1169c990d9029e23ff4ac4b05c8937ac5eddb2d34dc45d54da0f0b535e0": {
+    "measure": "installed fleet of BEVs in the EU",
+    "measure_type": "other",
+    "value": 5.8,
+    "unit": "million",
+    "currency": "",
+    "year": 2024,
+    "kind": "actual"
+  },
+  "b7f66745abcbab452fc454d7d01a5eaf624cd15e3c2a274999aacf1f93ff91dc": {
+    "measure": "revenue from charging point manufacturing in Spain",
+    "measure_type": "market_size",
+    "value": 332.0,
+    "unit": "million",
+    "currency": "EUR",
+    "year": 2024,
+    "kind": "actual"
+  },
+  "76e4e3bc7ff9f6aa1085d49cf27a23764ea2db287a319a0206084785c854c0b0": {
+    "measure": "AC charger units produced in Spain",
+    "measure_type": "other",
+    "value": 305000.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2024,
+    "kind": "actual"
+  },
+  "01512cb53bcc61294e0e8bacb30034c41f3a25688c16b924878ff9c6a70da414": {
+    "measure": "German households with parking suitable for home charging",
+    "measure_type": "other",
+    "value": 43.0,
+    "unit": "percent",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "053dc7393680aa6b2ba8169c13e4d47fb493827d6a27f2a7eed9054930f608d0": {
+    "measure": "German EV charging events occurring at home",
+    "measure_type": "other",
+    "value": 54.0,
+    "unit": "percent",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "7eda63aaadfae3092972574afa83e6bcf97613bc639b8a44a7e6944e9c22b0ea": {
+    "measure": "home charging points installed in the Netherlands",
+    "measure_type": "other",
+    "value": 680000.0,
+    "unit": "count",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "9214792877a1b1a65f60009b32cd5a23c4e2dba76a3df3034987f99e04b4f35c": {
+    "measure": "new fully electric vehicles added to European roads",
+    "measure_type": "other",
+    "value": 2.5,
+    "unit": "million",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "ce1d3df4574526a4a762a4e17588ed2c0e8505980dfc0b6d1ffba87ace7f7d85": {
+    "measure": "share of cars sold that were electric",
+    "measure_type": "other",
+    "value": 18.0,
+    "unit": "percent",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "02799036abea2f881d3485876ebc261ea645008bdae67bc32bb98676ed89a93a": {
+    "measure": "public truck charging points",
+    "measure_type": "other",
+    "value": 1700.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2027,
+    "kind": "forecast"
+  },
+  "44e90bfa66484ed6a0a4e7a8d67e8b76c783022fa1d5fe0e889aaf316ae67350": {
+    "measure": "charging power required for EU truck fleet",
+    "measure_type": "infrastructure",
+    "value": null,
+    "unit": "other",
+    "currency": "",
+    "year": 2030,
+    "kind": "forecast"
+  },
+  "a70a9ea98ccb7b618462157711b37c00759f7dbd8247b4b77d80c46a21225e63": {
+    "measure": "megawatt‑class chargers needed",
+    "measure_type": "infrastructure",
+    "value": null,
+    "unit": "count",
+    "currency": "",
+    "year": null,
+    "kind": "forecast"
+  },
+  "41962fb06958f16cc573924b522662b7f2f0d931d67c21f222be834128cb4788": {
+    "measure": "ultra‑fast chargers installed",
+    "measure_type": "infrastructure",
+    "value": null,
+    "unit": "count",
+    "currency": "",
+    "year": 2026,
+    "kind": "forecast"
+  },
+  "36d5ea9a08e1e1fe6339af53150af35dec2f7e18f9ff3890a2b3a8ae402e9ebc": {
+    "measure": "market value",
+    "measure_type": "market_size",
+    "value": null,
+    "unit": "billion",
+    "currency": "USD",
+    "year": null,
+    "kind": "actual"
+  },
+  "30b2abd9d3f25087d2fe3ba75125e015e32c04f6de2a316f4d7e7d9407cadc65": {
+    "measure": "funding",
+    "measure_type": "funding",
+    "value": 1.0,
+    "unit": "billion",
+    "currency": "USD",
+    "year": null,
+    "kind": "actual"
+  },
+  "cc42ef81027e1e9b33cd8ac95947147ebae2ad8f491fcb0694f662a678f1decf": {
+    "measure": "cybersecurity market",
+    "measure_type": "market_size",
+    "value": 47.3,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "8e2a741d05c237c8edcf270f9423111cc425a5d7e5ca96e99eea160f3eda1dfc": {
+    "measure": "Remote Patient Monitoring market size",
+    "measure_type": "market_size",
+    "value": 55.24,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "717fd9ec878091e261fa78318ca63867fa28e3e26909df91cd5de1f0ad98d855": {
+    "measure": "largest region in remote patient monitoring market",
+    "measure_type": "other",
+    "value": null,
+    "unit": "other",
+    "currency": "",
+    "year": 2025,
+    "kind": "other"
+  },
+  "72d9cf8a66c1e701812e6b3e49b4fbf2c9f09980f137db55b31d730024b582d1": {
+    "measure": "FDA coordinating hub components",
+    "measure_type": "other",
+    "value": null,
+    "unit": "other",
+    "currency": "",
+    "year": 2026,
+    "kind": "other"
+  },
+  "e776ee9c985dfe3dfb963a2b83a713fda851fc28b338e237b36d8bd05bf394ef": {
+    "measure": "gross revenue per fully enrolled RPM patient",
+    "measure_type": "other",
+    "value": null,
+    "unit": "other",
+    "currency": "USD",
+    "year": null,
+    "kind": "other"
+  },
+  "80d3ee560978b063a7b1a2d099e272a6b1547e6636067349b83f461527641499": {
+    "measure": "Zero Trust security market size",
+    "measure_type": "market_size",
+    "value": 1615.8,
+    "unit": "million",
+    "currency": "USD",
+    "year": 2024,
+    "kind": "actual"
+  },
+  "110e3b374bf2db023a4c8afbc6bf12a53d30868225c721211f192a62123934f0": {
+    "measure": "public charging points",
+    "measure_type": "other",
+    "value": 210000.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2025,
+    "kind": "forecast"
+  },
+  "e55a24ffda076e5db067838001bebaad6c6ff1c6d7fa8450541b1c4deff1232e": {
+    "measure": "public charging points",
+    "measure_type": "other",
+    "value": 196000.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2025,
+    "kind": "forecast"
+  },
+  "e401fe5f8e76849e8511332c5619e33d1ce717cbf5192cd4158b0f335b3aaf36": {
+    "measure": "public charging points",
+    "measure_type": "other",
+    "value": 185000.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2025,
+    "kind": "forecast"
+  },
+  "bb03f010a0d3fe0a689a7ed90e9a020c46d874d82068a31e45c22dd3c385f2fe": {
+    "measure": "",
+    "measure_type": "other",
+    "value": null,
+    "unit": "other",
+    "currency": "",
+    "year": null,
+    "kind": "other"
+  },
+  "eaede5ab3d9f309cc8d36a78d9a626cb4483253d3bea23343fbb4fe1102369bf": {
+    "measure": "drivers surveyed",
+    "measure_type": "other",
+    "value": 2000.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "7b6778b069172496dc6cd30cddb60ad9805f14acfcc2abe689205a052a30725a": {
+    "measure": "EV charging infrastructure market size",
+    "measure_type": "market_size",
+    "value": 20.6,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2030,
+    "kind": "forecast"
+  },
+  "bde38e3aa9baf0c34e6d17c5db5a0aae1cff4d692e57ddb9db0a0b3213b04c9b": {
+    "measure": "public chargers",
+    "measure_type": "other",
+    "value": 1.0,
+    "unit": "million",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "1302231f6046fcc90304feade490a1574538dd653da0caccd82093083f1738de": {
+    "measure": "India Commercial Drone Market",
+    "measure_type": "market_size",
+    "value": 38.5,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2032,
+    "kind": "forecast"
+  },
+  "b3dd73e8512bb760d8d1c093ac8f9b5fb6cd1dd5baa8f58f01ee37120d1ff7c4": {
+    "measure": "",
+    "measure_type": "other",
+    "value": null,
+    "unit": "other",
+    "currency": "",
+    "year": null,
+    "kind": "other"
+  },
+  "3c770aaf3df8b9efe53957367f281dda536923e761f26ac160d558d445b45224": {
+    "measure": "",
+    "measure_type": "other",
+    "value": null,
+    "unit": "other",
+    "currency": "",
+    "year": null,
+    "kind": "other"
+  },
+  "7f980ec7adfc563a59fb6b18916fe3d129805a575d5b099d4d0d3fcee6e50d3e": {
+    "measure": "",
+    "measure_type": "other",
+    "value": null,
+    "unit": "other",
+    "currency": "",
+    "year": null,
+    "kind": "other"
+  },
+  "60a85bda452b6fbe7ed90c2240908470aa795d42baef4ec6c7df0278e7eb4d08": {
+    "measure": "semiconductor market size",
+    "measure_type": "market_size",
+    "value": 34.3,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2023,
+    "kind": "forecast"
+  },
+  "25f242d60a461caebff52eae34d820c37c6671b5fa9496f7882faef44cbac0dd": {
+    "measure": "semiconductor market size",
+    "measure_type": "market_size",
+    "value": 100.2,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2032,
+    "kind": "forecast"
+  },
+  "56726fbd5653b8ea74920eaffa0f812454d7c5912607a30e441c748cd64c0c5a": {
+    "measure": "",
+    "measure_type": "other",
+    "value": null,
+    "unit": "other",
+    "currency": "",
+    "year": null,
+    "kind": "other"
+  },
+  "a37746e8bc58a23a4d694ef344a68a6288269734f07c806a09083a3dd67b56ae": {
+    "measure": "revenue",
+    "measure_type": "market_size",
+    "value": 10040.0,
+    "unit": "million",
+    "currency": "USD",
+    "year": 2026,
+    "kind": "actual"
+  },
+  "fd61c417362f96c36718cccfd3fc734b5d2d688ae15aa31162bcb73a65703890": {
+    "measure": "market",
+    "measure_type": "market_size",
+    "value": 43335.0,
+    "unit": "million",
+    "currency": "USD",
+    "year": 2032,
+    "kind": "forecast"
+  },
+  "2c00334e0937e75e639cc824800f1740de5a1a856fc779734d3685e08499265f": {
+    "measure": "CCTV surveillance cameras deployed",
+    "measure_type": "other",
+    "value": 84000.0,
+    "unit": "count",
+    "currency": "",
+    "year": 2025,
+    "kind": "actual"
+  },
+  "697a3e80bc97fafed6d7b688e83cee3864208902bb1ad1649ee20cc54ce1305e": {
+    "measure": "non-M2M broadband subscriptions",
+    "measure_type": "other",
+    "value": 1.0,
+    "unit": "billion",
+    "currency": "",
+    "year": 2026,
+    "kind": "actual"
+  },
+  "a5414cfac5765081878acc3b456a1b84f578161058c7dd19422ae737580bb861": {
+    "measure": "smart meters installed",
+    "measure_type": "other",
+    "value": 4.69,
+    "unit": "crore",
+    "currency": "",
+    "year": 2026,
+    "kind": "actual"
+  },
+  "8cfa4ad5a5947f2b9d0a53c8745094b72c810a0870dd16357806a31b43bfe7ba": {
+    "measure": "smart home market size",
+    "measure_type": "market_size",
+    "value": 6.71,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2026,
+    "kind": "forecast"
+  },
+  "5821e19573f99f74474d105034321154a882b0c42c122535a92cba7280c05bd8": {
+    "measure": "5G subscribers",
+    "measure_type": "other",
+    "value": 270.0,
+    "unit": "million",
+    "currency": "",
+    "year": 2024,
+    "kind": "actual"
+  },
+  "5e1c06f78537bc1cf2d57c538778a1750ab5bb135b550637c7d63372601c499f": {
+    "measure": "solar homes",
+    "measure_type": "other",
+    "value": 1.0,
+    "unit": "million",
+    "currency": "",
+    "year": null,
+    "kind": "actual"
+  },
+  "0c725ce8034f204bd32cc10e1713ae9ad2dc31b970e9f81f2926059334b595ec": {
+    "measure": "smart home market size",
+    "measure_type": "market_size",
+    "value": 6.71,
+    "unit": "billion",
+    "currency": "USD",
+    "year": 2026,
+    "kind": "actual"
+  }
+}

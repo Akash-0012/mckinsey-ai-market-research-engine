@@ -1,0 +1,105 @@
+{
+  "research_objectives": [
+    "Assess the current market size and forecast growth of warehouse automation and industrial robotics in Europe through 2030",
+    "Identify the key drivers and adoption trends influencing market uptake",
+    "Evaluate the regulatory and policy environment affecting deployment",
+    "Map the competitive landscape and major players in the European market",
+    "Identify the principal risks and barriers to adoption"
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market size and growth forecast",
+      "search_queries": [
+        "Europe warehouse automation market size 2026 2030",
+        "industrial robotics market Europe forecast 2026-2030",
+        "European e-commerce warehousing automation growth projection",
+        "market revenue industrial automation warehouses Europe 2026"
+      ],
+      "research_questions": [
+        "What is the current market size (2026) of warehouse automation and industrial robotics in Europe?",
+        "What is the projected compound annual growth rate (CAGR) for 2026-2030?",
+        "What are the total expected revenues and unit shipments by 2030?"
+      ],
+      "expected_evidence": "industry reports",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Adoption drivers and demand trends",
+      "search_queries": [
+        "drivers of warehouse automation adoption Europe 2026",
+        "e-commerce growth impact on industrial robotics Europe",
+        "labor shortage warehouse automation Europe trends",
+        "technology adoption rates industrial robots European logistics"
+      ],
+      "research_questions": [
+        "What are the primary factors driving adoption of warehouse automation in Europe?",
+        "How is e‑commerce growth influencing demand for industrial robots?",
+        "What labor market conditions are accelerating automation investments?"
+      ],
+      "expected_evidence": "market analyses and trade association studies",
+      "priority": "high"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Regulatory and policy landscape",
+      "search_queries": [
+        "EU safety standards for industrial robots 2026",
+        "European Union regulations warehouse automation compliance",
+        "EU funding programs for logistics automation 2026-2030",
+        "government incentives industrial robotics Europe"
+      ],
+      "research_questions": [
+        "What EU directives or standards govern the deployment of industrial robots in warehouses?",
+        "What funding or subsidy programs are available to support automation projects?",
+        "How do compliance requirements affect adoption timelines?"
+      ],
+      "expected_evidence": "regulatory documents and government program briefs",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Competitive landscape",
+      "search_queries": [
+        "leading warehouse automation providers Europe 2026",
+        "industrial robotics companies market share Europe logistics",
+        "commercial warehouse robot product portfolio Europe",
+        "case studies of European warehouses using automation solutions"
+      ],
+      "research_questions": [
+        "Who are the major vendors offering warehouse automation and robotics solutions in Europe?",
+        "What are their flagship products and target customer segments?",
+        "How do their market shares and growth strategies compare?"
+      ],
+      "expected_evidence": "company filings and independent industry analyst reports",
+      "priority": "high"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Risks and barriers",
+      "search_queries": [
+        "cybersecurity risks industrial robots Europe",
+        "ROI challenges warehouse automation Europe",
+        "supply chain constraints for robotics components Europe",
+        "labor resistance to warehouse automation Europe"
+      ],
+      "research_questions": [
+        "What cybersecurity concerns are associated with deploying industrial robots in warehouses?",
+        "What are the main financial and ROI barriers for European firms?",
+        "How do supply chain issues affect availability of robotic components?"
+      ],
+      "expected_evidence": "risk assessment reports and consultancy white papers",
+      "priority": "medium"
+    }
+  ],
+  "industry": "Industrial Automation",
+  "geography": "Europe",
+  "timeframe": "2026-2030",
+  "assumptions": [
+    "The market includes both hardware (robots, conveyors) and software (WMS integration, AI) components",
+    "Publicly available industry reports and government sources contain up‑to‑date data through 2030",
+    "No specific companies or products are pre‑selected; the search will identify leading providers generically",
+    "Regulatory information pertains to EU‑wide directives and national implementations within Europe"
+  ]
+}

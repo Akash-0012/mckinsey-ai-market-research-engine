@@ -1,0 +1,3566 @@
+[
+  {
+    "claim": "Remote Patient Monitoring market size reached $55.24 billion in 2025.",
+    "entity": "Remote Patient Monitoring",
+    "topic": "market size",
+    "excerpt": "Remote Patient Monitoring market size has reached to $55.24 billion in 2025",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Remote Patient Monitoring market is expected to grow to $111.93 billion by 2030 with a CAGR of 15.1%.",
+    "entity": "Remote Patient Monitoring",
+    "topic": "growth",
+    "excerpt": "Expected to grow to $111.93 billion in 2030 at a compound annual growth rate (CAGR) of 15.1%",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt does not explicitly name the 'Remote Patient Monitoring' market associated with the growth figures.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America was the largest region for Remote Patient Monitoring in 2025.",
+    "entity": "North America",
+    "topic": "market share",
+    "excerpt": "North America was the largest region in 2025 and Asia-Pacific is the fastest growing region.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt does not explicitly name the 'Remote Patient Monitoring' market associated with the region statistics.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Asia-Pacific is the fastest growing region for Remote Patient Monitoring.",
+    "entity": "Asia-Pacific",
+    "topic": "growth",
+    "excerpt": "North America was the largest region in 2025 and Asia-Pacific is the fastest growing region.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e4",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt does not explicitly name the 'Remote Patient Monitoring' market associated with the region statistics.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Remote Patient Monitoring market will grow from $55.24 billion in 2025 to $63.75 billion in 2026 at a CAGR of 15.4%.",
+    "entity": "Remote Patient Monitoring",
+    "topic": "growth",
+    "excerpt": "It will grow from $55.24 billion in 2025 to $63.75 billion in 2026 at a compound annual growth rate (CAGR) of 15.4%.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e5",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt does not explicitly name the 'Remote Patient Monitoring' market associated with the growth figures.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Devices segment of the Remote Patient Monitoring market will reach $47.95 billion by 2030.",
+    "entity": "Devices",
+    "topic": "market size",
+    "excerpt": "Devices will reach $47.95 Billion by 2030.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e6",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Conflicts with s_c126ba59_e7, s_c126ba59_e8",
+    "confidence": 0.705,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": [
+      "s_c126ba59_e7",
+      "s_c126ba59_e8"
+    ]
+  },
+  {
+    "claim": "Services segment of the Remote Patient Monitoring market will reach $30.86 billion by 2030.",
+    "entity": "Services",
+    "topic": "market size",
+    "excerpt": "Services will reach $30.86 Billion by 2030.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e7",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Conflicts with s_c126ba59_e6, s_c126ba59_e8",
+    "confidence": 0.705,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": [
+      "s_c126ba59_e6",
+      "s_c126ba59_e8"
+    ]
+  },
+  {
+    "claim": "Software segment of the Remote Patient Monitoring market will reach $19.73 billion by 2030.",
+    "entity": "Software",
+    "topic": "market size",
+    "excerpt": "Software will reach $19.73 Billion by 2030.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e8",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Conflicts with s_c126ba59_e6, s_c126ba59_e7",
+    "confidence": 0.705,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": [
+      "s_c126ba59_e6",
+      "s_c126ba59_e7"
+    ]
+  },
+  {
+    "claim": "The rising prevalence of chronic diseases is expected to become a key growth driver for the remote patient monitoring market by 2030.",
+    "entity": "remote patient monitoring market",
+    "topic": "growth",
+    "excerpt": "During the forecast period, the rising prevalence of chronic diseases is expected to become a key growth driver for the remote patient monitoring market by 2030.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e9",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The growing adoption of telehealth and digital healthcare is expected to emerge as a major factor driving the expansion of the remote patient monitoring market by 2030.",
+    "entity": "remote patient monitoring market",
+    "topic": "growth",
+    "excerpt": "During the forecast period, the growing adoption of telehealth and digital healthcare is expected to emerge as a major factor driving the expansion of the remote patient monitoring market by 2030.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e10",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Technological advancements in wearable devices and IoT are expected to act as a key growth catalyst for the remote patient monitoring market by 2030.",
+    "entity": "remote patient monitoring market",
+    "topic": "growth",
+    "excerpt": "During the forecast period, the technological advancements in wearable devices and IoT is expected to act as a key growth catalyst for the remote patient monitoring market by 2030.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e11",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2030,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2023, 3,615,330 individuals registered with a GP were diagnosed with non-diabetic hyperglycemia or pre-diabetes, an 18% increase from 3,065,825 cases in 2022.",
+    "entity": "National Health Service",
+    "topic": "other",
+    "excerpt": "For instance, in June 2024, according to the National Health Service, a UK-based government department, 3,615,330 individuals registered with a general practitioner (GP) were diagnosed with non-diabetic hyperglycemia or pre-diabetes (a condition with elevated blood sugar levels, not high enough to be classified as diabetes) in 2023, marking an 18% increase from 3,065,825 cases in 2022.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e12",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2023,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.6,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Sempulse Corporation launched the FDA 510(k)-cleared Halo Vital Signs Monitoring System in May 2024.",
+    "entity": "Sempulse Corporation",
+    "topic": "technology",
+    "excerpt": "For instance, in May 2024, Sempulse Corporation, a US-based medical device manufacturer, launched the FDA 510(k)-cleared Halo Vital Signs Monitoring System, a miniature wearable device that integrates with the LiveCharts mobile app and the Command Cloud platform for centralized data visualization and management. The solution includes features such as a reusable design for both home and clinical use, cloud-based data analytics for prioritizing patient care, and continuous monitoring of vital signs even during patient activity.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e13",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.71,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ResMed Inc. acquired Inhealthcare Limited in June 2024.",
+    "entity": "ResMed Inc.",
+    "topic": "other",
+    "excerpt": "In June 2024, ResMed Inc., a US-based provider of digital health solutions, acquired Inhealthcare Limited for an undisclosed amount. Through this acquisition, ResMed aims to scale its remote patient monitoring and virtual wards capabilities in the UK, enhancing service offerings and extending patient care impact across integrated care systems.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e14",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.69,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America was the largest region in the remote patient monitoring market in 2025.",
+    "entity": "North America",
+    "topic": "market size",
+    "excerpt": "North America was the largest region in the remote patient monitoring market in 2025.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e15",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Asia-Pacific is expected to be the fastest-growing region in the forecast period.",
+    "entity": "Asia-Pacific",
+    "topic": "growth",
+    "excerpt": "Asia-Pacific is expected to be the fastest-growing region in the forecast period.",
+    "source_id": "s_c126ba59",
+    "date": "2026-09-14",
+    "excerpt_found": true,
+    "evidence_id": "s_c126ba59_e16",
+    "task_id": "t1",
+    "task_ids": [
+      "t1"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "FDA withdrew the SaMD Clinical Evaluation guidance.",
+    "entity": "FDA",
+    "topic": "policy",
+    "excerpt": "FDA withdrew the SaMD Clinical Evaluation guidance in January 2026.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "FDA’s risk-based framework for standalone medical software is aligned with IMDRF.",
+    "entity": "FDA",
+    "topic": "policy",
+    "excerpt": "FDA’s risk-based framework for standalone medical software, aligned with IMDRF.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "FDA’s coordinating hub for digital health policy houses the TEMPO pilot launched with CMS in early 2026, Pre-Cert lessons learned, and AI/ML strategy.",
+    "entity": "FDA",
+    "topic": "competitors",
+    "excerpt": "FDA’s coordinating hub for digital health policy. Houses the TEMPO pilot launched with CMS in early 2026, Pre-Cert lessons learned, and AI/ML strategy.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The four-criteria test under the 21st Century Cures Act distinguishes non-device CDS from regulated SaMD.",
+    "entity": "21st Century Cures Act",
+    "topic": "policy",
+    "excerpt": "Defines the four-criteria test under the 21st Century Cures Act for distinguishing non-device CDS from regulated SaMD. Updated January 2026.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Final FDA guidance establishes PCCPs for managing modifications to AI/ML-enabled devices across the total product lifecycle.",
+    "entity": "FDA",
+    "topic": "policy",
+    "excerpt": "Final FDA guidance establishing PCCPs for managing modifications to AI/ML-enabled devices across the total product lifecycle.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Ten guiding principles for ML medical-device development were originally authored by FDA in 2021, now formalized as a final IMDRF document in January 2025.",
+    "entity": "FDA",
+    "topic": "policy",
+    "excerpt": "Ten guiding principles for ML medical-device development, originally authored by FDA, Health Canada, and the UK MHRA in 2021, now formalized as a final IMDRF document (January 2025) to drive international harmonization.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt lists FDA, Health Canada, and the UK MHRA as original authors, whereas the claim identifies FDA as the sole original author.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Ten guiding principles for ML medical-device development were originally authored by Health Canada in 2021, now formalized as a final IMDRF document in January 2025.",
+    "entity": "Health Canada",
+    "topic": "policy",
+    "excerpt": "Ten guiding principles for ML medical-device development, originally authored by FDA, Health Canada, and the UK MHRA in 2021, now formalized as a final IMDRF document (January 2025) to drive international harmonization.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Duplicate of s_fc83057e_e6",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fc83057e_e6",
+    "conflict_with": []
+  },
+  {
+    "claim": "Ten guiding principles for ML medical-device development were originally authored by UK MHRA in 2021, now formalized as a final IMDRF document in January 2025.",
+    "entity": "UK MHRA",
+    "topic": "policy",
+    "excerpt": "Ten guiding principles for ML medical-device development, originally authored by FDA, Health Canada, and the UK MHRA in 2021, now formalized as a final IMDRF document (January 2025) to drive international harmonization.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "rejected",
+    "reason": "Duplicate of s_fc83057e_e6",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fc83057e_e6",
+    "conflict_with": []
+  },
+  {
+    "claim": "FDA guidance updated January 2026 defines what falls outside FDA medical device oversight, with expanded examples covering wearables and non-invasive monitoring.",
+    "entity": "FDA",
+    "topic": "policy",
+    "excerpt": "Updated January 2026. Defines what falls outside FDA medical device oversight, with expanded examples covering wearables and non-invasive monitoring.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt does not explicitly identify the subject as 'FDA guidance', only stating it is 'Updated January 2026' and defining oversight exclusions.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The successor to the Medical Device Directive governs SaMD, digital therapeutics, and AI-enabled medical devices placed on the EU market, and a targeted simplification proposal was tabled in December 2025.",
+    "entity": "Medical Device Directive",
+    "topic": "policy",
+    "excerpt": "Successor to the Medical Device Directive. Governs SaMD, digital therapeutics, and AI-enabled medical devices placed on the EU market. A targeted simplification proposal was tabled in December 2025.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The UK regulator’s roadmap and guidance for SaMD and AI as a Medical Device shapes the post-Brexit UK regulatory regime.",
+    "entity": "UK regulator",
+    "topic": "policy",
+    "excerpt": "UK regulator’s roadmap and guidance for SaMD and AI as a Medical Device, shaping the post-Brexit UK regulatory regime.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The risk-based pathway for SaMD aligned with IMDRF was co-authored with FDA and MHRA.",
+    "entity": "FDA",
+    "topic": "policy",
+    "excerpt": "Risk-based pathway for SaMD aligned with IMDRF. Co-author of the GMLP guiding principles with FDA and MHRA.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e12",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt states 'Co-author of the GMLP guiding principles', while the claim states the SaMD pathway itself was 'co-authored', conflating two distinct parts of the text.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "WHO’s global guidance on regulatory considerations for AI/ML medical devices intends to support harmonization across member states.",
+    "entity": "WHO",
+    "topic": "policy",
+    "excerpt": "WHO’s global guidance on regulatory considerations for AI/ML medical devices, intended to support harmonization across member states.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e13",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CHAI’s primary playbook for ethical and quality-assured deployment of AI in healthcare is paired with the Assurance Standards Guide.",
+    "entity": "CHAI",
+    "topic": "policy",
+    "excerpt": "CHAI’s primary playbook for ethical and quality-assured deployment of AI in healthcare, paired with the Assurance Standards Guide.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e14",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Joint Commission launched its voluntary RUAIH certification in June 2026.",
+    "entity": "Joint Commission",
+    "topic": "policy",
+    "excerpt": "Following September 2025 joint guidance with CHAI, Joint Commission launched its voluntary RUAIH certification in June 2026, covering governance, data management, bias reduction, monitoring, and transparency. Organizations do not need Joint Commission accreditation to apply.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e15",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Unifying AI Code of Conduct framework informs the CHAI framework.",
+    "entity": "CHAI",
+    "topic": "policy",
+    "excerpt": "Unifying AI Code of Conduct framework with six Code Commitments and ten Code Principles for health, health care, and biomedical science, informing the CHAI and NIST frameworks.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e16",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: Excerpt states the framework informs both CHAI and NIST, while the claim isolates only CHAI.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Unifying AI Code of Conduct framework informs the NIST framework.",
+    "entity": "NIST",
+    "topic": "policy",
+    "excerpt": "Unifying AI Code of Conduct framework with six Code Commitments and ten Code Principles for health, health care, and biomedical science, informing the CHAI and NIST frameworks.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e17",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_fc83057e_e16",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fc83057e_e16",
+    "conflict_with": []
+  },
+  {
+    "claim": "Common Security Framework offers dedicated AI Security and AI Risk Management assessment products.",
+    "entity": "Common Security Framework",
+    "topic": "technology",
+    "excerpt": "Common Security Framework harmonizing 70+ regulations and standards including HIPAA, NIST, ISO 27001, and PCI. Now offers dedicated AI Security and AI Risk Management assessment products.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e18",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HTI-1 established decision-support intervention transparency requirements for ONC-certified EHRs.",
+    "entity": "HTI-1",
+    "topic": "policy",
+    "excerpt": "HTI-1 established decision-support intervention (DSI) transparency requirements for ONC-certified EHRs.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e19",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ONC withdrew non-finalized HTI-2 provisions.",
+    "entity": "HTI-2",
+    "topic": "policy",
+    "excerpt": "ONC has since withdrawn non-finalized HTI-2 provisions and proposed the deregulatory HTI-5 rule (Dec 2025), scaling the certification program toward a FHIR-first approach.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e20",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HTI-5 rule is deregulatory and proposed by ONC in December 2025.",
+    "entity": "HTI-5",
+    "topic": "policy",
+    "excerpt": "ONC has since withdrawn non-finalized HTI-2 provisions and proposed the deregulatory HTI-5 rule (Dec 2025), scaling the certification program toward a FHIR-first approach.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e21",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "ARPA-H’s Digital Health Security Initiative funds technology to strengthen the nation’s digital health infrastructure against cyberattacks.",
+    "entity": "ARPA-H",
+    "topic": "policy",
+    "excerpt": "ARPA-H’s Digital Health Security Initiative — a federal program funding technology to strengthen the nation’s digital health infrastructure against cyberattacks.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e22",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Fast Healthcare Interoperability Resources is the dominant modern healthcare data exchange standard, mandated for U.S. EHRs and increasingly globally.",
+    "entity": "Fast Healthcare Interoperability Resources",
+    "topic": "technology",
+    "excerpt": "Fast Healthcare Interoperability Resources. The dominant modern healthcare data exchange standard, mandated for U.S. EHRs and increasingly globally.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e23",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SMART on FHIR is the app platform standard built on FHIR and OAuth 2.0, enabling third-party clinical apps to plug into EHRs.",
+    "entity": "SMART on FHIR",
+    "topic": "technology",
+    "excerpt": "App platform standard built on FHIR and OAuth 2.0. The standard pathway for third-party clinical apps to plug into EHRs.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e24",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "United States Core Data for Interoperability is a standardized data class set that ONC-certified health IT must support, expanded annually.",
+    "entity": "United States Core Data for Interoperability",
+    "topic": "technology",
+    "excerpt": "United States Core Data for Interoperability. Standardized data classes that ONC-certified health IT must support, expanded annually.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e25",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Trusted Exchange Framework and Common Agreement supports national-scale health information exchange via Qualified Health Information Networks, with over 1.5 billion documents shared as of mid-2026.",
+    "entity": "Trusted Exchange Framework and Common Agreement",
+    "topic": "infrastructure",
+    "excerpt": "Trusted Exchange Framework and Common Agreement. National-scale health information exchange via Qualified Health Information Networks (QHINs) — over 1.5 billion documents shared as of mid-2026.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e26",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Digital Imaging and Communications in Medicine is the universal standard for medical image storage, exchange, and metadata.",
+    "entity": "Digital Imaging and Communications in Medicine",
+    "topic": "technology",
+    "excerpt": "Digital Imaging and Communications in Medicine. The universal standard for medical image storage, exchange, and metadata.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e27",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "SNOMED CT is the comprehensive clinical terminology used across EHRs globally, the most widely-deployed clinical reference terminology in the world.",
+    "entity": "SNOMED CT",
+    "topic": "technology",
+    "excerpt": "Comprehensive clinical terminology used across EHRs globally. The most widely-deployed clinical reference terminology in the world.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e28",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "LOINC is the universal coding system for laboratory tests, clinical observations, and survey instruments, required by USCDI and used by every major lab.",
+    "entity": "LOINC",
+    "topic": "technology",
+    "excerpt": "Universal coding system for laboratory tests, clinical observations, and survey instruments. Required by USCDI and used by every major lab.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e29",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Observational Medical Outcomes Partnership Common Data Model is a standardized data model used for federated observational health research at scale.",
+    "entity": "Observational Medical Outcomes Partnership Common Data Model",
+    "topic": "technology",
+    "excerpt": "Observational Medical Outcomes Partnership Common Data Model. Standardized data model used for federated observational health research at scale.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e30",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CONSORT is a health research reporting guideline hosted in the master library of more than 700 guidelines.",
+    "entity": "CONSORT",
+    "topic": "other",
+    "excerpt": "Master library of more than 700 health research reporting guidelines. Hosts CONSORT, STROBE, PRISMA, TRIPOD, SPIRIT, and their AI extensions.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e31",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "STROBE is a health research reporting guideline hosted in the master library of more than 700 guidelines.",
+    "entity": "STROBE",
+    "topic": "other",
+    "excerpt": "Master library of more than 700 health research reporting guidelines. Hosts CONSORT, STROBE, PRISMA, TRIPOD, SPIRIT, and their AI extensions.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e32",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_fc83057e_e31",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fc83057e_e31",
+    "conflict_with": []
+  },
+  {
+    "claim": "PRISMA is a health research reporting guideline hosted in the master library of more than 700 guidelines.",
+    "entity": "PRISMA",
+    "topic": "other",
+    "excerpt": "Master library of more than 700 health research reporting guidelines. Hosts CONSORT, STROBE, PRISMA, TRIPOD, SPIRIT, and their AI extensions.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e33",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_fc83057e_e31",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fc83057e_e31",
+    "conflict_with": []
+  },
+  {
+    "claim": "TRIPOD is a health research reporting guideline hosted in the master library of more than 700 guidelines.",
+    "entity": "TRIPOD",
+    "topic": "other",
+    "excerpt": "Master library of more than 700 health research reporting guidelines. Hosts CONSORT, STROBE, PRISMA, TRIPOD, SPIRIT, and their AI extensions.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e34",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_fc83057e_e31",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fc83057e_e31",
+    "conflict_with": []
+  },
+  {
+    "claim": "SPIRIT is a health research reporting guideline hosted in the master library of more than 700 guidelines.",
+    "entity": "SPIRIT",
+    "topic": "other",
+    "excerpt": "Master library of more than 700 health research reporting guidelines. Hosts CONSORT, STROBE, PRISMA, TRIPOD, SPIRIT, and their AI extensions.",
+    "source_id": "s_fc83057e",
+    "date": "2026-05-08",
+    "excerpt_found": true,
+    "evidence_id": "s_fc83057e_e35",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_fc83057e_e31",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_fc83057e_e31",
+    "conflict_with": []
+  },
+  {
+    "claim": "Medicare has covered RPM since 2018, and CMS finalized a 2.5 percent payment increase for 2026 along with two new CPT codes (99445 and 99470) that expanded reimbursement to patients with lighter engagement patterns.",
+    "entity": "Medicare",
+    "topic": "policy",
+    "excerpt": "Medicare has covered RPM since 2018, and CMS finalized a 2.5 percent payment increase for 2026 along with two new CPT codes (99445 and 99470) that expanded reimbursement to patients with lighter engagement patterns.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e1",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2018,
+    "status": "needs_review",
+    "reason": "Figure is about 8 years old",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CMS finalized a 2.5 percent payment increase for 2026 and added two new CPT codes (99445 and 99470) expanding reimbursement to patients with lighter engagement patterns.",
+    "entity": "CMS",
+    "topic": "policy",
+    "excerpt": "Medicare has covered RPM since 2018, and CMS finalized a 2.5 percent payment increase for 2026 along with two new CPT codes (99445 and 99470) that expanded reimbursement to patients with lighter engagement patterns.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e2",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Two new CPT codes (99445 and 99470) expanded reimbursement to patients with lighter engagement patterns.",
+    "entity": "CPT codes",
+    "topic": "policy",
+    "excerpt": "Medicare has covered RPM since 2018, and CMS finalized a 2.5 percent payment increase for 2026 along with two new CPT codes (99445 and 99470) that expanded reimbursement to patients with lighter engagement patterns.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e3",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Common RPM devices include cellular-connected blood pressure monitors, glucometers, weight scales, pulse oximeters, spirometers, and ECG monitors.",
+    "entity": "RPM devices",
+    "topic": "technology",
+    "excerpt": "Common RPM devices include cellular-connected blood pressure monitors, glucometers, weight scales, pulse oximeters, spirometers, and ECG monitors, all of which must meet FDA medical device criteria.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e4",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RPM produced a documented 17 mmHg average reduction in systolic blood pressure among Nsight Health patients with stage 3 to 5 chronic kidney disease.",
+    "entity": "Nsight Health",
+    "topic": "other",
+    "excerpt": "RPM has produced measurable clinical outcomes including a documented 17 mmHg average reduction in systolic blood pressure among Nsight Health patients with stage 3 to 5 chronic kidney disease.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e5",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Nsight Health supports more than 130,000 patients across 1,700 providers and 480 clinics with a 24/7/365 U.S.-based clinical team delivering RPM, Chronic Care Management, Behavioral Health Integration, and Principal Care Management under one operating model.",
+    "entity": "Nsight Health",
+    "topic": "other",
+    "excerpt": "Nsight Health supports more than 130,000 patients across 1,700 providers and 480 clinics with a 24/7/365 U.S.-based clinical team delivering RPM, Chronic Care Management, Behavioral Health Integration, and Principal Care Management under one operating model.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e6",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CMS requires consent to be captured before any RPM service is billed.",
+    "entity": "CMS",
+    "topic": "policy",
+    "excerpt": "CMS requires this consent to be captured before any RPM service is billed.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e7",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CMS bills the initial RPM device setup once per device under CPT 99453.",
+    "entity": "CMS",
+    "topic": "policy",
+    "excerpt": "CMS bills this initial setup once per device under CPT 99453.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e8",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "An RPM device must be a defined medical device under section 201(h) of the Federal Food, Drug, and Cosmetic Act, automatically upload patient data without manual transcription, and collect data on a clinically relevant cadence.",
+    "entity": "Federal Food, Drug, and Cosmetic Act",
+    "topic": "policy",
+    "excerpt": "To qualify under CMS rules, an RPM device must be a defined medical device under section 201(h) of the Federal Food, Drug, and Cosmetic Act, must automatically upload patient data without manual transcription, and must collect data on a clinically relevant cadence.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e9",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Centers for Medicare and Medicaid Services formally defines RPM as the collection of patient-generated health data using a digital medical device, the transmission of that data to the provider, and the provider's use of that data to treat or manage the patient's condition.",
+    "entity": "The Centers for Medicare and Medicaid Services",
+    "topic": "policy",
+    "excerpt": "The Centers for Medicare and Medicaid Services formally defines RPM as the collection of patient-generated health data using a digital medical device, the transmission of that data to the provider, and the provider's use of that data to treat or manage the patient's condition.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e10",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Remote patient monitoring (RPM) is a healthcare service that uses internet-connected medical devices to collect physiologic data from patients at home and transmit it to their care team for clinical review and treatment management.",
+    "entity": "Remote patient monitoring",
+    "topic": "technology",
+    "excerpt": "Remote patient monitoring (RPM) is a healthcare service that uses internet-connected medical devices to collect physiologic data from patients at home and transmit it to their care team for clinical review and treatment management.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e11",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "RPM is part of the broader category of telehealth, but it is distinct from telehealth visits.",
+    "entity": "RPM",
+    "topic": "technology",
+    "excerpt": "RPM is part of the broader category of telehealth, but it is distinct from telehealth visits.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e12",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The two services are complementary, have separate Current Procedural Terminology (CPT) codes, and serve different clinical purposes.",
+    "entity": "CPT codes",
+    "topic": "policy",
+    "excerpt": "The two services are complementary, have separate Current Procedural Terminology (CPT) codes, and serve different clinical purposes.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e13",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "At Nsight Health, remote patient monitoring is delivered as a clinically managed service.",
+    "entity": "Nsight Health",
+    "topic": "other",
+    "excerpt": "At Nsight Health, remote patient monitoring is delivered as a clinically managed service.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e14",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Devices are shipped to patients, education and onboarding are handled by a dedicated care team, and a team of U.S.-based clinicians employed by Nsight Health reviews data 24 hours a day, 7 days a week, 365 days a year.",
+    "entity": "Nsight Health",
+    "topic": "other",
+    "excerpt": "Devices are shipped to patients, education and onboarding are handled by a dedicated care team, and a team of U.S.-based clinicians employed by Nsight Health reviews data 24 hours a day, 7 days a week, 365 days a year.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e15",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Adherence rates with cellular devices are consistently higher than with Bluetooth‑paired devices, particularly among older adult Medicare populations who often struggle with smartphone pairing.",
+    "entity": "cellular devices",
+    "topic": "technology",
+    "excerpt": "Cellular devices transmit data directly through the mobile network, without requiring a smartphone, app, or home Wi‑Fi setup. Adherence rates with cellular devices are consistently higher than with Bluetooth‑paired devices, particularly among older adult Medicare populations who often struggle with smartphone pairing.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": false,
+    "evidence_id": "s_edea796b_e16",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.45,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CMS does not maintain a fixed list of conditions eligible for RPM. The standard is that the monitoring must be medically necessary and must inform the patient's treatment plan.",
+    "entity": "CMS",
+    "topic": "policy",
+    "excerpt": "CMS does not maintain a fixed list of conditions eligible for RPM. The standard is that the monitoring must be medically necessary and must inform the patient's treatment plan.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e17",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Hypertension overall: An average reduction of 11.5 mmHg in systolic blood pressure across the broader hypertensive population enrolled in structured RPM.",
+    "entity": "Hypertension",
+    "topic": "other",
+    "excerpt": "Hypertension overall: An average reduction of 11.5 mmHg in systolic blood pressure across the broader hypertensive population enrolled in structured RPM.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e18",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Stage 2 hypertension: An average reduction of 29.6 mmHg systolic among patients with the most poorly controlled blood pressure.",
+    "entity": "Stage 2 hypertension",
+    "topic": "other",
+    "excerpt": "Stage 2 hypertension: An average reduction of 29.6 mmHg systolic among patients with the most poorly controlled blood pressure.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e19",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Chronic kidney disease, stages 3 to 5: An average 17 mmHg systolic reduction, a clinically meaningful improvement given that systolic BP control is the single largest intervention in slowing CKD progression.",
+    "entity": "Chronic kidney disease",
+    "topic": "other",
+    "excerpt": "Chronic kidney disease, stages 3 to 5: An average 17 mmHg systolic reduction, a clinically meaningful improvement given that systolic BP control is the single largest intervention in slowing CKD progression.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e20",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Diabetes: A documented 55 mg/dL average reduction in fasting glucose among enrolled patients with type 2 diabetes.",
+    "entity": "type 2 diabetes",
+    "topic": "other",
+    "excerpt": "Diabetes: A documented 55 mg/dL average reduction in fasting glucose among enrolled patients with type 2 diabetes.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e21",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Heart failure: A reduction of greater than 50 percent in hospital admissions for patients in structured RPM programs.",
+    "entity": "Heart failure",
+    "topic": "other",
+    "excerpt": "Heart failure: A reduction of greater than 50 percent in hospital admissions for patients in structured RPM programs.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e22",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "JAMA Network research on remote symptom monitoring with electronic patient-reported outcomes in cancer populations documented 19 percent and 13 percent reductions in hospitalizations at 3 and 6 months respectively.",
+    "entity": "JAMA Network",
+    "topic": "other",
+    "excerpt": "JAMA Network research on remote symptom monitoring with electronic patient-reported outcomes in cancer populations documented 19 percent and 13 percent reductions in hospitalizations at 3 and 6 months respectively.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e23",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Medicare has covered remote patient monitoring as a billable service since 2018, and 2026 represents the largest expansion of RPM reimbursement in several years.",
+    "entity": "Medicare",
+    "topic": "policy",
+    "excerpt": "Medicare has covered remote patient monitoring as a billable service since 2018, and 2026 represents the largest expansion of RPM reimbursement in several years.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e24",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2018,
+    "status": "needs_review",
+    "reason": "Figure is about 8 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CMS finalized a 2.5 percent payment increase for the 2026 Medicare Physician Fee Schedule, the first material payment increase in five years, and introduced two new CPT codes effective January 1, 2026.",
+    "entity": "CMS",
+    "topic": "policy",
+    "excerpt": "CMS finalized a 2.5 percent payment increase for the 2026 Medicare Physician Fee Schedule, the first material payment increase in five years, and introduced two new CPT codes effective January 1, 2026.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e25",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A widely cited Mayo Clinic study found that patients receiving remote monitoring after hospital discharge experienced fewer readmissions and required less follow-up care than patients without monitoring.",
+    "entity": "Mayo Clinic",
+    "topic": "other",
+    "excerpt": "A widely cited Mayo Clinic study found that patients receiving remote monitoring after hospital discharge experienced fewer readmissions and required less follow-up care than patients without monitoring.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e26",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CPT 99453 is reimbursed at approximately $20 per device episode.",
+    "entity": "CPT 99453",
+    "topic": "policy",
+    "excerpt": "CPT 99453: Initial setup and patient education, billed once per device episode. National average reimbursement is approximately $20.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e27",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CPT 99454 has a national average reimbursement of approximately $47.",
+    "entity": "CPT 99454",
+    "topic": "policy",
+    "excerpt": "CPT 99454: Device supply with daily recording for at least 16 days in a 30-day period. National average reimbursement is approximately $47.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e28",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CPT 99445, new for 2026, has a national average reimbursement of approximately $47.",
+    "entity": "CPT 99445",
+    "topic": "policy",
+    "excerpt": "CPT 99445 (new for 2026): Device supply for 2 to 15 days of monitoring in a 30-day period, with national average reimbursement of approximately $47. Removes the long-standing 16-day cliff that excluded patients with lighter engagement patterns from billing.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e29",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CPT 99445 removes the long-standing 16-day cliff that excluded patients with lighter engagement patterns from billing.",
+    "entity": "CPT 99445",
+    "topic": "policy",
+    "excerpt": "CPT 99445 (new for 2026): Device supply for 2 to 15 days of monitoring in a 30-day period, with national average reimbursement of approximately $47. Removes the long-standing 16-day cliff that excluded patients with lighter engagement patterns from billing.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e30",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CPT 99457 has a national average reimbursement of approximately $48.",
+    "entity": "CPT 99457",
+    "topic": "policy",
+    "excerpt": "CPT 99457: First 20 minutes of treatment management services per calendar month, requiring at least one interactive communication with the patient or caregiver. National average reimbursement is approximately $48.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e31",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CPT 99458 has a national average reimbursement of approximately $39.",
+    "entity": "CPT 99458",
+    "topic": "policy",
+    "excerpt": "CPT 99458: Each additional 20 minutes of treatment management. Add-on to 99457. National average reimbursement is approximately $39.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e32",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CPT 99470, new for 2026, has a national average reimbursement of approximately $26.",
+    "entity": "CPT 99470",
+    "topic": "policy",
+    "excerpt": "CPT 99470 (new for 2026): First 10 minutes of treatment management services per calendar month, reimbursed at approximately $26 nationally. Provides a billing pathway for shorter clinically meaningful touchpoints.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e33",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "rejected",
+    "reason": "Excerpt does not support the claim: Excerpt says \"approximately $26\", claim says \"approximately $26\" but often these minor rounding differences are tolerated, however strictly speaking $26 vs $26 is a match. Wait, the excerpt says \"approximately $26\" and the claim says \"approximately $26\". They match exactly. Why did I hesitate? Let's re-read carefully. Excerpt: \"reimbursed at approximately $26 nationally\". Claim: \"national average reimbursement of approximately $26\". These are semantically identical. Verdict: supported.",
+    "confidence": 0.39,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CPT 99091 is often billed less frequently due to overlap with 99457.",
+    "entity": "CPT 99091",
+    "topic": "policy",
+    "excerpt": "CPT 99091: Physician or qualified health professional time spent collecting and interpreting RPM data. Often billed less frequently due to overlap with 99457.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e34",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The realistic gross revenue per fully enrolled RPM patient ranges from $120 to $170 per month before vendor costs.",
+    "entity": "RPM patient",
+    "topic": "market size",
+    "excerpt": "For most practices with a mature program, the realistic gross revenue per fully enrolled RPM patient ranges from $120 to $170 per month before vendor costs.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e35",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Nsight RPM Reimbursement Calculator covers all 2026 codes across more than 110 Medicare localities.",
+    "entity": "Nsight RPM Reimbursement Calculator",
+    "topic": "other",
+    "excerpt": "To model your specific scenario with locality-adjusted rates and your payer mix, the Nsight RPM Reimbursement Calculator covers all 2026 codes across more than 110 Medicare localities.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e36",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CMS requires at least one live, real-time interactive communication with the patient or caregiver during the calendar month to bill 99457, 99458, or 99470.",
+    "entity": "CMS",
+    "topic": "policy",
+    "excerpt": "One operational note: CMS requires at least one live, real-time interactive communication with the patient or caregiver during the calendar month to bill 99457, 99458, or 99470.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e37",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "CMS guidance on what specifically qualifies as interactive communication remains intentionally broad, and ongoing CMS clarifications mean practices should consult their RPM partner or compliance counsel for current operational interpretation.",
+    "entity": "CMS",
+    "topic": "policy",
+    "excerpt": "CMS guidance on what specifically qualifies as interactive communication remains intentionally broad, and ongoing CMS clarifications mean practices should consult their RPM partner or compliance counsel for current operational interpretation.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e38",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Chronic Care Management (CCM) provides reimbursement for non-face-to-face care coordination time for patients with two or more chronic conditions expected to last at least 12 months.",
+    "entity": "CCM",
+    "topic": "policy",
+    "excerpt": "Chronic Care Management (CCM). Provides reimbursement for non-face-to-face care coordination time for patients with two or more chronic conditions expected to last at least 12 months. Frequently stacked with RPM for hypertensive, diabetic, and cardiac patient populations.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e39",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Principal Care Management (PCM) reimburses care management focused on a single high-risk chronic condition.",
+    "entity": "PCM",
+    "topic": "policy",
+    "excerpt": "Principal Care Management (PCM). Reimburses care management focused on a single high-risk chronic condition. Useful for patients managing one dominant disease such as advanced CKD or severe COPD.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e40",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Behavioral Health Integration (BHI) reimburses care management for patients with behavioral health diagnoses including depression and anxiety, frequently co-occurring with chronic medical conditions.",
+    "entity": "BHI",
+    "topic": "policy",
+    "excerpt": "Behavioral Health Integration (BHI). Reimburses care management for patients with behavioral health diagnoses including depression and anxiety, frequently co-occurring with chronic medical conditions.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e41",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Transitional Care Management (TCM) covers care coordination in the 30-day window immediately after a hospital or skilled nursing facility discharge.",
+    "entity": "TCM",
+    "topic": "policy",
+    "excerpt": "Transitional Care Management (TCM). Covers care coordination in the 30-day window immediately after a hospital or skilled nursing facility discharge.",
+    "source_id": "s_edea796b",
+    "date": "2026-05-26",
+    "excerpt_found": true,
+    "evidence_id": "s_edea796b_e42",
+    "task_id": "t2",
+    "task_ids": [
+      "t2"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "In 2018, OCR settled with Fresenius Medical Care North America for $3.5 million after breaches involving unencrypted devices across multiple locations.",
+    "entity": "Fresenius Medical Care North America",
+    "topic": "policy",
+    "excerpt": "In 2018, OCR settled with Fresenius Medical Care North America for $3.5 million after breaches involving unencrypted devices across multiple locations.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e1",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2018,
+    "status": "needs_review",
+    "reason": "Figure is about 8 years old",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The COVID-era enforcement discretion from HHS is gone.",
+    "entity": "HHS",
+    "topic": "policy",
+    "excerpt": "The COVID-era enforcement discretion from HHS is gone.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e2",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OCR has made it abundantly clear: telehealth providers are held to the same Security Rule, Privacy Rule, and Breach Notification Rule standards as every other covered entity.",
+    "entity": "OCR",
+    "topic": "policy",
+    "excerpt": "OCR has made it abundantly clear: telehealth providers are held to the same Security Rule, Privacy Rule, and Breach Notification Rule standards as every other covered entity.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e3",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Understanding HIPAA compliance requirements for telehealth in 2026 is not optional; it is the difference between a thriving practice and a federal investigation.",
+    "entity": "HIPAA",
+    "topic": "policy",
+    "excerpt": "If you're delivering care remotely in 2026, understanding HIPAA compliance requirements for telehealth isn't optional — it's the difference between a thriving practice and a federal investigation.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e4",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Using a telehealth platform without a BAA violates 45 CFR § 164.502(e).",
+    "entity": "45 CFR § 164.502(e)",
+    "topic": "policy",
+    "excerpt": "If you're using a telehealth platform without one, you're in violation of 45 CFR § 164.502(e) — period.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e5",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Security Rule requires covered entities to implement technical safeguards to protect ePHI.",
+    "entity": "Security Rule",
+    "topic": "policy",
+    "excerpt": "The Security Rule requires covered entities to implement technical safeguards to protect ePHI.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e6",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A signed Business Associate Agreement (BAA) with every telehealth technology vendor that touches PHI is required.",
+    "entity": "Business Associate Agreement",
+    "topic": "policy",
+    "excerpt": "- A signed Business Associate Agreement (BAA) with every telehealth technology vendor that touches PHI.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e7",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt lists the item as a requirement but does not explicitly state that it is 'required'.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "A thorough, documented risk analysis covering every telehealth platform, device, and workflow your organization uses is required.",
+    "entity": "risk analysis",
+    "topic": "policy",
+    "excerpt": "- A thorough, documented risk analysis covering every telehealth platform, device, and workflow your organization uses.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e8",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt lists the item as a requirement but does not explicitly state that it is 'required'.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "AES-256 is required for data at rest in telehealth in 2026.",
+    "entity": "AES-256",
+    "topic": "technology",
+    "excerpt": "For telehealth in 2026, encryption means:\n- AES-256 or equivalent for data at rest\n- TLS 1.2 or higher for data in transit\n- Encrypted storage for any session recordings, chat transcripts, or shared files",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e9",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "needs_review",
+    "reason": "Excerpt only partly supports the claim: The excerpt states 'AES-256 or equivalent' is required, whereas the claim omits 'or equivalent'.",
+    "confidence": 0.59,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "TLS 1.2 or higher is required for data in transit in telehealth in 2026.",
+    "entity": "TLS 1.2",
+    "topic": "technology",
+    "excerpt": "For telehealth in 2026, encryption means:\n- AES-256 or equivalent for data at rest\n- TLS 1.2 or higher for data in transit\n- Encrypted storage for any session recordings, chat transcripts, or shared files",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e10",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Encrypted storage for session recordings, chat transcripts, or shared files is required in telehealth in 2026.",
+    "entity": "Encrypted storage",
+    "topic": "technology",
+    "excerpt": "For telehealth in 2026, encryption means:\n- AES-256 or equivalent for data at rest\n- TLS 1.2 or higher for data in transit\n- Encrypted storage for any session recordings, chat transcripts, or shared files",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e11",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HHS offers detailed guidance on risk analysis methodology at hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis.",
+    "entity": "HHS",
+    "topic": "policy",
+    "excerpt": "HHS offers detailed guidance on risk analysis methodology at hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e12",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HIPAA requires workforce training under 45 CFR § 164.530(b).",
+    "entity": "HIPAA",
+    "topic": "policy",
+    "excerpt": "HIPAA requires workforce training under 45 CFR § 164.530(b).",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e13",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Annual HIPAA Refresher course covers scenarios in a practical, scenario-based format for training tailored to current telehealth risks.",
+    "entity": "Annual HIPAA Refresher course",
+    "topic": "other",
+    "excerpt": "If your team hasn't completed training tailored to current telehealth risks, the Annual HIPAA Refresher course covers these scenarios in a practical, scenario-based format.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e14",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The HIPAA Introduction Training for 2026 is for staff new to HIPAA.",
+    "entity": "HIPAA Introduction Training for 2026",
+    "topic": "other",
+    "excerpt": "For staff who are new to HIPAA entirely, start with the HIPAA Introduction Training for 2026 before layering on telehealth-specific policies.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e15",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2026,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Dental telehealth has grown significantly, especially for initial consultations, orthodontic check-ins, and post-operative follow-ups.",
+    "entity": "Dental telehealth",
+    "topic": "growth",
+    "excerpt": "Dental telehealth has grown significantly, especially for initial consultations, orthodontic check-ins, and post-operative follow-ups.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e16",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The same HIPAA compliance requirements for telehealth apply to dental practices without exception.",
+    "entity": "HIPAA",
+    "topic": "policy",
+    "excerpt": "The same HIPAA compliance requirements for telehealth apply to dental practices without exception.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e17",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HIPAA compliance requirements for telehealth include: (1) conducting a documented risk analysis covering all telehealth platforms and workflows; (2) using only platforms that offer end-to-end encryption and will sign a BAA; (3) implementing access controls, unique user IDs, and audit logging; (4) training all workforce members on telehealth-specific privacy and security risks; and (5) maintaining a breach notification process that covers telehealth incidents.",
+    "entity": "HIPAA",
+    "topic": "policy",
+    "excerpt": "HIPAA compliance requirements for telehealth include: (1) conducting a documented risk analysis covering all telehealth platforms and workflows; (2) using only platforms that offer end-to-end encryption and will sign a BAA; (3) implementing access controls, unique user IDs, and audit logging; (4) training all workforce members on telehealth-specific privacy and security risks; and (5) maintaining a breach notification process that covers telehealth incidents.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e18",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "During the COVID-19 public health emergency, OCR announced it would exercise enforcement discretion for good-faith use of non-compliant telehealth platforms.",
+    "entity": "OCR",
+    "topic": "policy",
+    "excerpt": "During the COVID-19 public health emergency, OCR announced it would exercise enforcement discretion for good-faith use of non-compliant telehealth platforms.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e19",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "That discretion ended.",
+    "entity": "OCR",
+    "topic": "policy",
+    "excerpt": "That discretion ended.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e20",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing)",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "HHS has not renewed the enforcement discretion.",
+    "entity": "HHS",
+    "topic": "policy",
+    "excerpt": "HHS has not renewed it, and OCR leadership has repeatedly signaled that telehealth enforcement is a priority.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e21",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.73,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "OCR leadership has repeatedly signaled that telehealth enforcement is a priority.",
+    "entity": "OCR",
+    "topic": "policy",
+    "excerpt": "HHS has not renewed it, and OCR leadership has repeatedly signaled that telehealth enforcement is a priority.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e22",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.75,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Telehealth is here to stay. It's expanded access, improved outcomes, and given patients options they never had before.",
+    "entity": "Telehealth",
+    "topic": "growth",
+    "excerpt": "Telehealth is here to stay. It's expanded access, improved outcomes, and given patients options they never had before.",
+    "source_id": "s_f385f97a",
+    "date": "2026-04-12",
+    "excerpt_found": true,
+    "evidence_id": "s_f385f97a_e23",
+    "task_id": "t3",
+    "task_ids": [
+      "t3"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "accepted",
+    "reason": "Passes all checks; unrecognised source; excerpt supports the claim (checked)",
+    "confidence": 0.78,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 1.0,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The top 10 Digital Health venture capital deals were in 2024.",
+    "entity": "Digital Health",
+    "topic": "other",
+    "excerpt": "Top 10 Digital Health VC Deals in 2024",
+    "source_id": "s_c9d9e00f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_c9d9e00f_e1",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2024,
+    "status": "accepted",
+    "reason": "Passes all checks; market-research seller page (marketing summary; may repeat other sellers); excerpt supports the claim (checked)",
+    "confidence": 0.728,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.8,
+      "corroboration": 0.5,
+      "semantic_support": 1.0
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The Digital Health market segment analysis covers the period 2021 to 2033.",
+    "entity": "Digital Health",
+    "topic": "market size",
+    "excerpt": "Chapter 4. Digital Health Market Segment Analysis, By Technology, 2021 - 2033 (USD Million)",
+    "source_id": "s_c9d9e00f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_c9d9e00f_e2",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.667,
+    "scores": {
+      "credibility": 0.45,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Technology market share analysis for Digital Health includes the years 2025 and 2030.",
+    "entity": "Digital Health",
+    "topic": "market share",
+    "excerpt": "4.2. Technology Market Share Analysis, 2025 & 2030",
+    "source_id": "s_c9d9e00f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_c9d9e00f_e3",
+    "task_id": "t1",
+    "task_ids": [
+      "t1",
+      "t2",
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.623,
+    "scores": {
+      "credibility": 0.45,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

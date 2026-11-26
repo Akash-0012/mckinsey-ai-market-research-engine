@@ -1,0 +1,107 @@
+{
+  "research_objectives": [
+    "Estimate the current market size and projected growth of zero‑trust cybersecurity solutions for the Indian banking sector",
+    "Identify key drivers and adoption rates of zero‑trust architectures among Indian banks",
+    "Analyze regulatory requirements and policy initiatives influencing zero‑trust implementation in Indian banking",
+    "Map the competitive landscape of vendors providing zero‑trust solutions to Indian banks",
+    "Assess technology infrastructure challenges and risk considerations associated with zero‑trust deployment in Indian banking"
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market size and growth",
+      "search_queries": [
+        "India banking zero trust market size 2023",
+        "enterprise cybersecurity spending Indian banks 2022-2024",
+        "zero trust solutions market India financial sector",
+        "forecast zero trust adoption Indian banking 2025"
+      ],
+      "research_questions": [
+        "What is the estimated market size of zero‑trust solutions for Indian banks?",
+        "What is the projected compound annual growth rate for the next five years?",
+        "Which segments (software, services, managed) drive the growth?"
+      ],
+      "expected_evidence": "industry market research reports",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Adoption drivers and rates",
+      "search_queries": [
+        "zero trust adoption rate Indian banks 2022",
+        "drivers of zero trust implementation banking India",
+        "case studies zero trust architecture Indian financial institutions",
+        "survey enterprise cybersecurity maturity Indian banks"
+      ],
+      "research_questions": [
+        "What percentage of Indian banks have implemented zero‑trust architectures?",
+        "What are the primary motivators such as threat landscape or compliance pressures?",
+        "What barriers or challenges hinder broader adoption?"
+      ],
+      "expected_evidence": "industry surveys and banking association reports",
+      "priority": "high"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Regulatory and policy environment",
+      "search_queries": [
+        "Indian banking cyber security guidelines zero trust",
+        "reserve bank of india cybersecurity framework 2023",
+        "data protection and zero trust regulations India",
+        "government initiatives for secure banking networks India"
+      ],
+      "research_questions": [
+        "Which regulatory mandates require or encourage zero‑trust controls in banks?",
+        "How do RBI guidelines influence adoption timelines and technical specifications?",
+        "What upcoming policies or standards may affect zero‑trust deployment?"
+      ],
+      "expected_evidence": "regulatory documents and RBI circulars",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Competitive landscape",
+      "search_queries": [
+        "zero trust solution providers for Indian banks",
+        "leading cybersecurity vendors zero trust banking India",
+        "case study zero trust implementation by Indian banks vendor",
+        "independent review of zero trust products financial sector India"
+      ],
+      "research_questions": [
+        "Which vendors offer zero‑trust solutions specifically for Indian banks?",
+        "What products or services do they provide and what are key features?",
+        "How do offerings compare on pricing, integration ease, and support?",
+        "What recent contracts, pilots or deployments exist with Indian banks?"
+      ],
+      "expected_evidence": "company filings, analyst reports and independent market reviews",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Technology infrastructure and risk assessment",
+      "search_queries": [
+        "zero trust architecture challenges Indian banking IT",
+        "network segmentation legacy systems banks India",
+        "risk assessment zero trust deployment banking",
+        "integration of IAM and MFA in Indian banks zero trust"
+      ],
+      "research_questions": [
+        "What technical challenges such as legacy systems and integration impede rollout?",
+        "What risk mitigation strategies are recommended for zero‑trust implementations?",
+        "How are identity and access management functions being re‑engineered?",
+        "What are common failure points or security gaps observed?"
+      ],
+      "expected_evidence": "technical whitepapers and cybersecurity consultancy assessments",
+      "priority": "low"
+    }
+  ],
+  "industry": "cybersecurity",
+  "geography": "India",
+  "timeframe": "Last 3 Years",
+  "assumptions": [
+    "No specific banks are named; analysis assumes a generic Indian banking sector",
+    "Zero‑trust is interpreted according to widely‑adopted industry frameworks (e.g., NIST, Gartner)",
+    "Regulatory focus is on RBI guidelines as the primary authority for Indian banks",
+    "Data availability is assumed for the period 2021‑2024"
+  ]
+}

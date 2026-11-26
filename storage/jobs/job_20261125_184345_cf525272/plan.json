@@ -1,0 +1,99 @@
+{
+  "research_objectives": [
+    "Estimate the overall market size and growth trajectory of EV charging infrastructure in Europe from 2025 to 2030",
+    "Assess consumer adoption and demand drivers for EV charging across European markets",
+    "Identify the regulatory frameworks, incentives and policy drivers shaping the charging infrastructure market in Europe",
+    "Analyze emerging charging technologies, infrastructure trends and interoperability standards",
+    "Map the competitive landscape, including key commercial providers, their offerings and target customer segments"
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market Size & Growth Projection",
+      "search_queries": [
+        "electric vehicle charging infrastructure market Europe 2026 forecast",
+        "EV charging station market size Europe 2027 projection",
+        "Europe EV charging infrastructure investment 2025-2030"
+      ],
+      "research_questions": [
+        "What is the projected market size of EV charging infrastructure in Europe for 2025-2030?",
+        "What is the expected CAGR of the market during this period?",
+        "Which segments (public, private, commercial) are expected to drive growth?"
+      ],
+      "expected_evidence": "industry market reports from reputable research firms",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Adoption Demand & Consumer Behavior",
+      "search_queries": [
+        "electric vehicle charging adoption trends Europe 2026",
+        "consumer willingness to use public charging in Europe 2025",
+        "penetration of EV charging usage in European cities 2024-2026"
+      ],
+      "research_questions": [
+        "What is the current adoption rate of EV charging usage among European drivers?",
+        "What factors influence consumer preference for charging location?",
+        "How is demand projected to evolve through 2030?"
+      ],
+      "expected_evidence": "consumer surveys, mobility studies, academic papers",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Regulatory & Incentive Landscape",
+      "search_queries": [
+        "European regulations on electric vehicle charging infrastructure 2025",
+        "incentives for EV charging stations in EU member states 2025-2030",
+        "policy framework for electric mobility infrastructure Europe 2025"
+      ],
+      "research_questions": [
+        "What EU-level regulations pertain to installation of EV charging stations?",
+        "What national incentive programs exist across member states?",
+        "How do regulatory changes impact market deployment?"
+      ],
+      "expected_evidence": "government regulatory documents, policy briefs",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Technology & Infrastructure Trends",
+      "search_queries": [
+        "electric vehicle charging technology developments Europe 2026",
+        "fast charging infrastructure trends Europe 2025-2030",
+        "interoperability standards for EV chargers Europe 2026"
+      ],
+      "research_questions": [
+        "What are the latest charging technologies (fast, ultra-fast, V2G) being deployed?",
+        "What infrastructure trends (e.g., networked chargers, smart grids) are emerging?",
+        "What interoperability and standardization efforts are underway?"
+      ],
+      "expected_evidence": "technical whitepapers, industry technical reports",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Competitive Landscape",
+      "search_queries": [
+        "leading EV charging infrastructure providers in Europe 2026",
+        "major competitors in European EV charging market 2025",
+        "company product offerings for EV charging stations Europe 2025-2030"
+      ],
+      "research_questions": [
+        "Who are the major commercial players operating in Europe?",
+        "What products or services do they offer?",
+        "What customer segments and use cases are they targeting?"
+      ],
+      "expected_evidence": "company websites, industry profiles, independent market analyses",
+      "priority": "high"
+    }
+  ],
+  "industry": "Electric Vehicles",
+  "geography": "Europe",
+  "timeframe": "2025-2030",
+  "assumptions": [
+    "Assume EV charging infrastructure refers to both public and private installations",
+    "Assume data for the period 2025-2030 is available and reliable",
+    "Assume no major policy or regulatory disruptions beyond typical updates"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "research_objectives": [
+    "To analyze the current market size, growth trajectory, and investment trends in green hydrogen production, infrastructure, and demand across Europe.",
+    "To evaluate the impact of recent European policy frameworks and subsidy mechanisms on the deployment of green hydrogen projects.",
+    "To identify the leading commercial players and their strategic partnerships, product offerings, and market positioning in the green hydrogen value chain.",
+    "To assess the technological maturity and cost-performance of electrolysis technologies and hydrogen distribution infrastructure as of 2026.",
+    "To investigate the key risks, regulatory barriers, and evidence gaps affecting the long-term scalability of the European green hydrogen sector."
+  ],
+  "tasks": [
+    {
+      "task_id": "t1",
+      "task_name": "Market Size and Investment Trends",
+      "search_queries": [
+        "European green hydrogen market size and growth forecast 2026",
+        "Capex investment green hydrogen projects Europe 2023-2026",
+        "Green hydrogen production capacity installed Europe latest statistics",
+        "Market report green hydrogen industry Europe 2025 2026"
+      ],
+      "research_questions": [
+        "What is the estimated market size and projected CAGR for European green hydrogen production from 2023 to 2026?",
+        "How much capital investment has been deployed into green hydrogen electrolyzers and infrastructure during the 2023-2026 period?",
+        "What are the primary drivers of demand growth for green hydrogen in industrial and transport sectors?"
+      ],
+      "expected_evidence": "Industry market reports, investment tracking databases, and economic analysis publications",
+      "priority": "high"
+    },
+    {
+      "task_id": "t2",
+      "task_name": "Regulatory Framework and Policy Impact",
+      "search_queries": [
+        "EU hydrogen strategy 2026 update policy",
+        "Green hydrogen tax credits and subsidies Europe 2026",
+        "Regulatory requirements green hydrogen certification Europe",
+        "Government renewable energy subsidy scheme hydrogen impact"
+      ],
+      "research_questions": [
+        "What are the key legislative changes in Europe affecting green hydrogen production and consumption from 2023 to 2026?",
+        "How have national and EU-level subsidy schemes influenced project bankability and deployment rates?",
+        "What certification standards are currently mandated for green hydrogen in the European market?"
+      ],
+      "expected_evidence": "Regulatory documents, EU directives, and national government policy briefs",
+      "priority": "high"
+    },
+    {
+      "task_id": "t3",
+      "task_name": "Competitive Landscape and Key Players",
+      "search_queries": [
+        "Leading green hydrogen producers Europe 2026",
+        "Major electrolyzer manufacturers products and customers Europe",
+        "Green hydrogen infrastructure companies regional projects",
+        "Commercial partnerships green hydrogen value chain Europe"
+      ],
+      "research_questions": [
+        "Who are the dominant commercial organizations providing green hydrogen products or services in Europe, and what are their specific use cases?",
+        "Which electrolyzer technologies and infrastructure solutions are being deployed by key market leaders?",
+        "How are established energy companies positioning their green hydrogen portfolios against specialized new entrants?"
+      ],
+      "expected_evidence": "Company filings, product documentation, industry profiles, and independent business news reporting",
+      "priority": "high"
+    },
+    {
+      "task_id": "t4",
+      "task_name": "Technology Maturity and Infrastructure",
+      "search_queries": [
+        "Electrolysis technology efficiency costs 2026",
+        "Hydrogen pipeline network expansion Europe status 2026",
+        "Green hydrogen storage and transport technology advancements",
+        "Cost parity green hydrogen versus fossil alternatives"
+      ],
+      "research_questions": [
+        "What are the current efficiency metrics and cost-performance benchmarks for major electrolysis technologies?",
+        "What is the status of hydrogen distribution infrastructure, including repurposing natural gas pipelines and building new networks?",
+        "Have there been significant technological breakthroughs in hydrogen storage or compression in the last three years?"
+      ],
+      "expected_evidence": "Technical white papers, engineering assessments, and technological innovation reports",
+      "priority": "medium"
+    },
+    {
+      "task_id": "t5",
+      "task_name": "Risks, Challenges, and Evidence Gaps",
+      "search_queries": [
+        "Green hydrogen market risks investment challenges Europe",
+        "Barriers to green hydrogen adoption industrial sector",
+        "Uncertainty green hydrogen demand vs supply Europe",
+        "Evidence gaps renewable energy electricity hydrogen coupling"
+      ],
+      "research_questions": [
+        "What are the primary non-technical risks (e.g., market volatility, regulatory uncertainty) hindering green hydrogen growth?",
+        "Where is the evidence base thin regarding long-term durability of electrolyzers or grid integration challenges?",
+        "What supply-side constraints (e.g., renewable electricity availability) are limiting scaling?"
+      ],
+      "expected_evidence": "Risk assessment reports, academic literature, and critical industry analysis",
+      "priority": "medium"
+    }
+  ],
+  "industry": "Hydrogen",
+  "geography": "Europe",
+  "timeframe": "2023-2026",
+  "assumptions": [
+    "'Last 3 Years' is interpreted as the period from 2023 to 2026, with a focus on the most recent data available in 2026.",
+    "'Green Hydrogen Market' includes the full value chain: production (electrolysis), infrastructure (pipes, storage), and offtake (industrial, transport, power).",
+    "'Europe' refers to the European Union member states and associated European Economic Area countries where significant hydrogen policy initiatives are active.",
+    "Since no specific company names were provided in the prompt, the competitive landscape task is designed to identify current leading players generically rather than tracking specific pre-identified firms."
+  ]
+}

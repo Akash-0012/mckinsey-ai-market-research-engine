@@ -1,0 +1,1278 @@
+[
+  {
+    "claim": "green hydrogen produced through water electrolysis powered by renewable electricity results in zero carbon emissions during production",
+    "entity": "green hydrogen",
+    "topic": "technology",
+    "excerpt": "Green hydrogen represents a transformative energy carrier produced through water electrolysis powered by renewable electricity sources, resulting in zero carbon emissions during production.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e1",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "green hydrogen has existed for decades and gained significant momentum in recent years as nations and industries seek viable pathways to decarbonization, particularly for hard-to-abate sectors",
+    "entity": "green hydrogen",
+    "topic": "technology",
+    "excerpt": "Green hydrogen represents a transformative energy carrier produced through water electrolysis powered by renewable electricity sources, resulting in zero carbon emissions during production. The concept has existed for decades but has gained significant momentum in recent years as nations and industries seek viable pathways to decarbonization, particularly for hard-to-abate sectors.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e2",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "heavy industry sectors represent approximately 20% of global carbon emissions",
+    "entity": "heavy industry sectors",
+    "topic": "other",
+    "excerpt": "Heavy industry sectors—including steel production, chemical manufacturing, cement production, and high-temperature industrial processes—represent approximately 20% of global carbon emissions.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e3",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year); global figure, but the research scope is Europe",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "current production costs of green hydrogen range from $3-8 per kg, significantly higher than grey hydrogen's $1-2 per kg",
+    "entity": "green hydrogen",
+    "topic": "technology",
+    "excerpt": "Current production costs range from $3-8/kg, significantly higher than grey hydrogen's $1-2/kg.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e4",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.635,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "industry targets aim to reduce costs to under $2/kg by 2030 through technological improvements, economies of scale, and supportive policy frameworks",
+    "entity": "green hydrogen",
+    "topic": "growth",
+    "excerpt": "Industry targets aim to reduce costs to under $2/kg by 2030 through technological improvements, economies of scale, and supportive policy frameworks.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e5",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.585,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "over 520 green hydrogen projects announced globally as of 2023",
+    "entity": "green hydrogen projects",
+    "topic": "market size",
+    "excerpt": "The global trajectory indicates accelerating interest, with over 520 green hydrogen projects announced globally as of 2023, representing potential investments exceeding $500 billion.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e6",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2023,
+    "status": "needs_review",
+    "reason": "Global figure, but the research scope is Europe",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.6,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "global industrial sector accounts for approximately 24% of total greenhouse gas emissions",
+    "entity": "global industrial sector",
+    "topic": "market size",
+    "excerpt": "The global industrial sector accounts for approximately 24% of total greenhouse gas emissions.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": false,
+    "evidence_id": "s_ed90d41f_e7",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.33,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "industrial hydrogen demand currently stands at around 70 million tonnes annually, with over 95% produced from fossil fuels without carbon capture",
+    "entity": "industrial hydrogen demand",
+    "topic": "market size",
+    "excerpt": "Market analysis indicates that industrial hydrogen demand currently stands at around 70 million tonnes annually, with over 95% produced from fossil fuels without carbon capture.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e8",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "hydrogen demand could increase threefold by 2050",
+    "entity": "hydrogen demand",
+    "topic": "growth",
+    "excerpt": "Projections suggest that hydrogen demand could increase threefold by 2050, with green hydrogen potentially capturing a significant market share as decarbonization pressures intensify.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e9",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2050,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "steel industry represents one of the largest potential markets for green hydrogen",
+    "entity": "steel industry",
+    "topic": "market share",
+    "excerpt": "The steel industry represents one of the largest potential markets for green hydrogen, as hydrogen-based direct reduction of iron offers a viable pathway to eliminate coal use in steelmaking.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e10",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "chemical manufacturing, particularly ammonia and methanol production, constitutes another substantial market segment",
+    "entity": "chemical manufacturing",
+    "topic": "market share",
+    "excerpt": "Chemical manufacturing, particularly ammonia and methanol production, constitutes another substantial market segment.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e11",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "refining operations present an immediate opportunity for green hydrogen adoption",
+    "entity": "refining operations",
+    "topic": "market share",
+    "excerpt": "Refining operations present an immediate opportunity for green hydrogen adoption, as refineries already consume large quantities of hydrogen for desulfurization and hydrocracking processes.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e12",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "78% of heavy industry executives acknowledge the need to decarbonize operations, with 64% identifying hydrogen as a key technology in their long-term strategy",
+    "entity": "heavy industry executives",
+    "topic": "policy",
+    "excerpt": "Market surveys indicate that 78% of heavy industry executives acknowledge the need to decarbonize operations, with 64% identifying hydrogen as a key technology in their long-term strategy.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e13",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "only 23% of heavy industry executives report having concrete implementation plans, highlighting the gap between recognition and action",
+    "entity": "heavy industry executives",
+    "topic": "policy",
+    "excerpt": "However, only 23% report having concrete implementation plans, highlighting the gap between recognition and action.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e14",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.605,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.85,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "European Union leads in policy support through its Hydrogen Strategy and carbon pricing mechanisms",
+    "entity": "European Union",
+    "topic": "policy",
+    "excerpt": "European Union leads in policy support through its Hydrogen Strategy and carbon pricing mechanisms.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e15",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "East Asia shows strong interest driven by energy security concerns and industrial competitiveness",
+    "entity": "East Asia",
+    "topic": "policy",
+    "excerpt": "East Asia shows strong interest driven by energy security concerns and industrial competitiveness.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": false,
+    "evidence_id": "s_ed90d41f_e16",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Quoted excerpt not found in the page text",
+    "confidence": 0.38,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "North America demonstrates growing momentum through targeted incentives in recent legislation",
+    "entity": "North America",
+    "topic": "policy",
+    "excerpt": "North America demonstrates growing momentum through targeted incentives in recent legislation.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e17",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The total addressable market for green hydrogen in industrial applications is projected to reach substantial value by 2030, with compound annual growth rates exceeding 50% in optimistic scenarios.",
+    "entity": "green hydrogen",
+    "topic": "market size",
+    "excerpt": "The total addressable market for green hydrogen in industrial applications is projected to reach substantial value by 2030, with compound annual growth rates exceeding 50% in optimistic scenarios.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e18",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": 2030,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Green hydrogen production currently represents less than 0.1% of global hydrogen production.",
+    "entity": "green hydrogen production",
+    "topic": "market share",
+    "excerpt": "Green hydrogen production currently represents less than 0.1% of global hydrogen production, with the vast majority still derived from fossil fuels.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e19",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year); global figure, but the research scope is Europe",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Most existing projects are demonstration‑scale, typically producing less than 10 MW of hydrogen capacity, whereas industrial applications would require facilities in the hundreds of megawatts range.",
+    "entity": "existing projects",
+    "topic": "other",
+    "excerpt": "Most existing projects are demonstration-scale, typically producing less than 10 MW of hydrogen capacity, whereas industrial applications would require facilities in the hundreds of megawatts range.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e20",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Current electrolysis systems achieve only 60‑80% efficiency, limiting adoption of green hydrogen.",
+    "entity": "electrolysis process",
+    "topic": "technology",
+    "excerpt": "The primary technical challenge limiting adoption is the low efficiency of the electrolysis process, with current systems achieving only 60-80% efficiency.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e21",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Electrolyzer systems usually require significant maintenance after 60,000‑90,000 operating hours, far below industrial expectations of continuous operation.",
+    "entity": "electrolyzer systems",
+    "topic": "technology",
+    "excerpt": "Additionally, the durability of electrolyzer systems remains problematic, with most systems requiring significant maintenance after 60,000-90,000 operating hours, far below the industrial standard expectation of continuous operation.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e22",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The existing natural gas pipeline network cannot be fully repurposed for hydrogen without substantial modifications because hydrogen causes embrittlement in certain metals and has different flow characteristics.",
+    "entity": "natural gas pipeline network",
+    "topic": "infrastructure",
+    "excerpt": "The existing natural gas pipeline network cannot be fully repurposed for hydrogen without substantial modifications due to hydrogen's propensity to cause embrittlement in certain metals and its different flow characteristics.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e23",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Green hydrogen currently costs between $3‑8 per kilogram, compared with $1‑2 per kilogram for gray hydrogen produced from natural gas.",
+    "entity": "green hydrogen",
+    "topic": "other",
+    "excerpt": "Green hydrogen currently costs between $3-8 per kilogram, compared to $1-2 for gray hydrogen produced from natural gas.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e24",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Capital expenditure for electrolyzers remains high at approximately $800‑1,500 per kW of capacity, down from over $2,000 per kW five years ago.",
+    "entity": "electrolyzers",
+    "topic": "technology",
+    "excerpt": "The capital expenditure required for electrolyzers remains high at approximately $800-1,500 per kW of capacity, though this has decreased from over $2,000 per kW five years ago.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e25",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Regulatory frameworks across most jurisdictions lack clarity regarding hydrogen production, transport, and use.",
+    "entity": "regulatory frameworks",
+    "topic": "policy",
+    "excerpt": "Regulatory frameworks across most jurisdictions lack clarity regarding hydrogen production, transport, and use.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e26",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Sinopec's Kuqa Green Hydrogen Plant in Xinjiang is one of the world's largest green hydrogen production facilities, with 20,000 tons annual capacity using solar power for electrolysis.",
+    "entity": "Sinopec",
+    "topic": "infrastructure",
+    "excerpt": "Sinopec's Kuqa Green Hydrogen Plant in Xinjiang represents one of the world's largest green hydrogen production facilities, with 20,000 tons annual capacity using solar power for electrolysis.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e27",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.68,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Sinopec achieved efficiency improvements of approximately 10-15% compared to conventional systems in its PEM and alkaline electrolysis technologies.",
+    "entity": "Sinopec",
+    "topic": "technology",
+    "excerpt": "The company has invested significantly in proton exchange membrane (PEM) and alkaline electrolysis technologies, achieving efficiency improvements of approximately 10-15% compared to conventional systems.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e28",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); age unknown (no page date or figure year)",
+    "confidence": 0.45,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Sinopec is developing specialized high-pressure storage solutions and pipeline infrastructure to overcome transportation challenges.",
+    "entity": "Sinopec",
+    "topic": "infrastructure",
+    "excerpt": "while also developing specialized high-pressure storage solutions and pipeline infrastructure to overcome transportation challenges.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e29",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); age unknown (no page date or figure year)",
+    "confidence": 0.47,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Sinopec plans for hydrogen blending in existing natural gas networks as a transitional solution.",
+    "entity": "Sinopec",
+    "topic": "technology",
+    "excerpt": "Their technology roadmap includes plans for hydrogen blending in existing natural gas networks as a transitional solution.",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e30",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": false,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); age unknown (no page date or figure year)",
+    "confidence": 0.47,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Joi Scientific is advancing extraction and fuel cell technologies.",
+    "entity": "Joi Scientific",
+    "topic": "technology",
+    "excerpt": "Technologically, companies like Joi Scientific, X Development, and Intelligent Energy are advancing extraction and fuel cell technologies,",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e31",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Age unknown (no page date or figure year)",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "X Development is advancing extraction and fuel cell technologies.",
+    "entity": "X Development",
+    "topic": "technology",
+    "excerpt": "Technologically, companies like Joi Scientific, X Development, and Intelligent Energy are advancing extraction and fuel cell technologies,",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e32",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_ed90d41f_e31",
+    "confidence": 0.63,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_ed90d41f_e31",
+    "conflict_with": []
+  },
+  {
+    "claim": "Intelligent Energy is advancing extraction and fuel cell technologies.",
+    "entity": "Intelligent Energy",
+    "topic": "technology",
+    "excerpt": "Technologically, companies like Joi Scientific, X Development, and Intelligent Energy are advancing extraction and fuel cell technologies,",
+    "source_id": "s_ed90d41f",
+    "date": null,
+    "excerpt_found": true,
+    "evidence_id": "s_ed90d41f_e33",
+    "task_id": "t5",
+    "task_ids": [
+      "t5"
+    ],
+    "claim_supported": true,
+    "date_source": null,
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_ed90d41f_e31",
+    "confidence": 0.65,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.5,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_ed90d41f_e31",
+    "conflict_with": []
+  },
+  {
+    "claim": "HyDeal Ambition plans to produce 3.6 million tonnes of green hydrogen per year.",
+    "entity": "HyDeal Ambition",
+    "topic": "market size",
+    "excerpt": "The project, appropriately dubbed the HyDeal Ambition, plans to produce 3.6 million tonnes of green hydrogen per year for energy, industry and mobility sector end-users using gas transmission and storage networks.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e1",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Figure is about 6 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "France averages about 1.6 million barrels per day of oil usage.",
+    "entity": "France",
+    "topic": "market size",
+    "excerpt": "That amount is roughly equivalent to one-and-a-half months of oil consumption in G20 member France, which averages about 1.6 million barrels per day (bpd) of oil usage, the seventh highest petroleum consumption level in the world, according to the US Energy Information Administration (EIA).",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e2",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Figure is about 6 years old",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "McPhy Energy plans to build 93 GW of solar power plants and 67 GW of electrolysis capacity in Spain, France, and Germany before 2030.",
+    "entity": "McPhy Energy",
+    "topic": "infrastructure",
+    "excerpt": "The group of companies, including McPhy Energy, Enagás, OGE, Snam and others, plan to build 93 gigawatts (GW) of solar power plants and 67GW of electrolysis capacity in Spain, France, and Germany before 2030 – an ambitious plan given its time horizon.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e3",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Figure is about 6 years old",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Enagás plans to build 93 GW of solar power plants and 67 GW of electrolysis capacity in Spain, France, and Germany before 2030.",
+    "entity": "Enagás",
+    "topic": "infrastructure",
+    "excerpt": "The group of companies, including McPhy Energy, Enagás, OGE, Snam and others, plan to build 93 gigawatts (GW) of solar power plants and 67GW of electrolysis capacity in Spain, France, and Germany before 2030 – an ambitious plan given its time horizon.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e4",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_c25435e0_e3",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_c25435e0_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "OGE plans to build 93 GW of solar power plants and 67 GW of electrolysis capacity in Spain, France, and Germany before 2030.",
+    "entity": "OGE",
+    "topic": "infrastructure",
+    "excerpt": "The group of companies, including McPhy Energy, Enagás, OGE, Snam and others, plan to build 93 gigawatts (GW) of solar power plants and 67GW of electrolysis capacity in Spain, France, and Germany before 2030 – an ambitious plan given its time horizon.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e5",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_c25435e0_e3",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_c25435e0_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "Snam plans to build 93 GW of solar power plants and 67 GW of electrolysis capacity in Spain, France, and Germany before 2030.",
+    "entity": "Snam",
+    "topic": "infrastructure",
+    "excerpt": "The group of companies, including McPhy Energy, Enagás, OGE, Snam and others, plan to build 93 gigawatts (GW) of solar power plants and 67GW of electrolysis capacity in Spain, France, and Germany before 2030 – an ambitious plan given its time horizon.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e6",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "rejected",
+    "reason": "Duplicate of s_c25435e0_e3",
+    "confidence": 0.57,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.5,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": "s_c25435e0_e3",
+    "conflict_with": []
+  },
+  {
+    "claim": "Fuel costs are projected to be around €1.5 ($1.82) per kg, including transmission and storage.",
+    "entity": "fuel costs",
+    "topic": "other",
+    "excerpt": "Fuel costs are projected to come in around ?1.5 ($1.82) per kg, which includes transmission and storage costs.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e7",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Figure is about 6 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "The first phase of the project is scheduled for completion in 2022 and will be located in the Iberian Peninsula.",
+    "entity": "the project’s first phase",
+    "topic": "other",
+    "excerpt": "The project’s first phase, with a 2022 completion date, will be located in the Iberian Peninsula, bordering both Spain and Portugal.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e8",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": 2022,
+    "status": "needs_review",
+    "reason": "Figure is about 6 years old",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "IREA said it could take ten years for green hydrogen to compete with the cost of fossil fuel alternatives.",
+    "entity": "International Renewable Energy Agency",
+    "topic": "other",
+    "excerpt": "International Renewable Energy Agency (IREA) said in December that it could take ten years for green hydrogen to compete with the cost of fossil fuel alternatives.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e9",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Figure is about 6 years old",
+    "confidence": 0.6,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "S&P Global Platts said green hydrogen costs need to become 50% cheaper to compete with fossil fuels.",
+    "entity": "S&P Global Platts",
+    "topic": "other",
+    "excerpt": "S&P Global Platts said just a month earlier that green hydrogen costs need to become 50% cheaper to be able to compete with fossil fuels.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e10",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": true,
+    "date_source": "page_metadata",
+    "data_year": null,
+    "status": "needs_review",
+    "reason": "Figure is about 6 years old; global figure, but the research scope is Europe",
+    "confidence": 0.55,
+    "scores": {
+      "credibility": 0.5,
+      "support": 1.0,
+      "relevance": 0.3,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  },
+  {
+    "claim": "Saudi Arabia plans to build the world’s largest green hydrogen facility with 4 GW renewable electricity and 650 million tons capacity, with production slated for 2025.",
+    "entity": "Saudi Arabia",
+    "topic": "market size",
+    "excerpt": "The kingdom announced in July that it would build the world’s largest green hydrogen production facility using 4GW of Saudi renewable electricity, with a production capacity of 650 million tons. The fuel will be shipped as ammonia to global end-users then converted back to hydrogen. Production is slated to being in 2025.",
+    "source_id": "s_c25435e0",
+    "date": "2021-02-18",
+    "excerpt_found": true,
+    "evidence_id": "s_c25435e0_e11",
+    "task_id": "t4",
+    "task_ids": [
+      "t4"
+    ],
+    "claim_supported": false,
+    "date_source": "page_metadata",
+    "data_year": 2025,
+    "status": "needs_review",
+    "reason": "Claim is not fully backed by its excerpt (a number or the source name is missing); figure is about 6 years old",
+    "confidence": 0.42,
+    "scores": {
+      "credibility": 0.5,
+      "support": 0.4,
+      "relevance": 0.8,
+      "recency": 0.1,
+      "corroboration": 0.5
+    },
+    "duplicate_of": null,
+    "conflict_with": []
+  }
+]

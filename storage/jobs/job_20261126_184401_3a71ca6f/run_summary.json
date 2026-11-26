@@ -1,0 +1,22 @@
+{
+  "job_id": "job_20261126_184401_3a71ca6f",
+  "question": "Enterprise cybersecurity and zero-trust adoption in banking",
+  "created_at": "2026-11-26T18:47:39.315486",
+  "status": "completed",
+  "statistics": {
+    "tasks": 5,
+    "sources": 59,
+    "extracted_evidence": 27,
+    "validated_evidence": 27,
+    "accepted": 15,
+    "needs_review": 10,
+    "rejected": 2
+  },
+  "outputs": {
+    "report_json": "storage\\jobs\\job_20261126_184401_3a71ca6f\\report.json",
+    "validated_evidence": "storage\\jobs\\job_20261126_184401_3a71ca6f\\validated_evidence.json",
+    "plan_json": "storage\\jobs\\job_20261126_184401_3a71ca6f\\plan.json",
+    "pdf": "storage/reports\\job_20261126_184401_3a71ca6f.pdf"
+  },
+  "warnings": []
+}

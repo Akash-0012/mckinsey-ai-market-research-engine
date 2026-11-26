@@ -1,0 +1,296 @@
+{
+  "job_id": "job_20261125_161040_c4526ab6",
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "India’s AI market is projected to reach $8 billion by 2025, growing at a 40% compound annual growth rate from 2020 to 2025 [E1]. Indian AI startups raised $643 million across 100 deals in 2025, a modest 4.1% increase from the previous year [E2]. Early‑stage AI funding for Indian startups reached $273 million in 2025 [E3].",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Market Insights",
+      "content": "The AI market in India is projected to reach $8 billion by 2025, growing at 40% CAGR from 2020 to 2025 [E1]. Grand View Research projects India's AI market will reach about USD 325,344.5 million by 2033, a 38.1% CAGR from 2026 to 2033 [E4].",
+      "citations": [
+        "E1",
+        "E4"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Competitor Analysis",
+      "content": "The accepted evidence does not identify enough verified companies providing products or services in the Artificial Intelligence market to support a company-level competitor comparison. Funding and investor activity may provide market context, but do not establish that an organisation is a competitor.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Opportunities and Risks",
+      "content": "Opportunities:\n• The AI consulting services market in India is forecast to grow at a 30.2% CAGR, creating expansion opportunities for consulting firms [E5].\n• The government’s BharatGen AI Large Language Model, supported by ₹1,293 crore funding, offers a platform for local AI development and innovation [E6].\n• Reliance Industries’ construction of a 3 GW data center for AI services in Jamnagar in 2025 provides infrastructure capacity for AI deployments [E7].\nRisks:\n• New binding AI‑specific obligations will take effect on 20 February 2026, and non‑compliance can cause loss of safe harbour protection under the IT Act (verify the current status) [E8][E9].\n• India lacks a single authority or regulatory body expressly designated for AI regulation, creating uncertainty for businesses (verify the current status) [E10].\n• The Digital Personal Data Protection Act requires significant data fiduciaries to conduct algorithmic audits and data‑protection impact assessments for bias detection and mitigation, increasing compliance costs (verify the current status) [E11].",
+      "citations": [
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Recommendations",
+      "content": "• [E5]\n• [E3]\n• (verify the current status) [E6][E12]",
+      "citations": [
+        "E5",
+        "E3",
+        "E6",
+        "E12"
+      ],
+      "needs_review": false
+    },
+    {
+      "title": "Evidence Requiring Review",
+      "content": "No confirmed evidence yet for: Risks and infrastructure review.\nThese 8 statements could not be fully confirmed, so they are not used in the findings above. All of them come from pages written by individual users. Please check them before using them.\n• India currently has approximately 416,000 AI and Data professionals [E13].\n• India's AI and Data professional workforce is projected to reach 4.2 lakh by mid‑2025 [E14].\n• Job postings for AI and Data roles surged 45% year over year [E15].\n• There is a 51% demand‑supply gap across AI and Data roles [E16].\n• Companies face 6‑14+ weeks fill times for advanced AI roles and pay 10‑20% premiums to secure talent [E17].\n• Tier‑2 cities offer 20‑25% cost advantages but struggle with scarcity in AI Compliance, RiskOps, and Infrastructure roles [E18].\n• Indian professionals rank #1 globally in AI skill penetration on LinkedIn, nearly 3 times the world average [E19].\n• Bengaluru is home to nearly half of India's AI talent and is the country's undisputed AI capital [E20].",
+      "citations": [
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "needs_review": true
+    },
+    {
+      "title": "Method and Limitations",
+      "content": "AI-generated draft for consultant review. Not final client advice.\nNumbers in square brackets, such as [E3], refer to the Evidence Appendix at the end of this report.\nFacts checked: 86 accepted, 98 need review (the 8 most relevant are listed in the review section) and 19 rejected (duplicates, quotes not found on the page, or claims the quote does not support).\nAbout 10% of the accepted facts come from market-research seller pages. These often repeat one another's figures, so two of them agreeing is weaker proof than it looks.\nEstimates of the same market differ between sources. They are shown side by side, not averaged.\nDates come from page information and are approximate. Rules and schemes change, so check policy statements with the official source before relying on them.",
+      "citations": [],
+      "needs_review": false
+    },
+    {
+      "title": "Glossary",
+      "content": "Simple explanations of important terms used in this report. These definitions are explanatory notes, not research evidence.\n- CAGR: CAGR stands for compound annual growth rate, a measure of yearly investment growth over a period.\n- BharatGen: BharatGen is India’s government‑backed large language model designed for local AI development.\n- Large Language Model: A large language model is an AI system trained on massive text data to generate or understand language.\n- Safe harbour protection: Safe harbour protection shields compliant entities from certain legal liabilities under the IT Act.\n- IT Act: The IT Act is India’s Information Technology Act that governs electronic commerce and cyber law.\n- Digital Personal Data Protection Act: The Digital Personal Data Protection Act mandates data fiduciaries to protect personal data and conduct impact assessments.\n- Algorithmic audits: Algorithmic audits are systematic reviews of AI systems to detect bias and ensure fairness.\n- Data‑protection impact assessments: Data‑protection impact assessments evaluate how data processing activities affect privacy and security.\n- AI‑specific obligations: AI‑specific obligations are legal requirements that apply uniquely to artificial intelligence deployments.\n- AI consulting services market: The AI consulting services market comprises firms that advise businesses on AI strategy and implementation.",
+      "citations": [],
+      "needs_review": false
+    }
+  ],
+  "charts": [
+    {
+      "title": "AI market size: estimates by source (USD billion)",
+      "plotly_json": "{\"data\":[{\"marker\":{\"color\":\"#2F5597\"},\"name\":\"en.wikipedia.org\",\"text\":[\"8.0\",null],\"textposition\":\"outside\",\"x\":[\"2025\",\"2033\"],\"y\":[8.0,null],\"type\":\"bar\"},{\"marker\":{\"color\":\"#ED7D31\"},\"name\":\"Grand View Research\",\"text\":[null,\"325.3445\"],\"textposition\":\"outside\",\"x\":[\"2025\",\"2033\"],\"y\":[null,325.3445],\"type\":\"bar\"}],\"layout\":{\"template\":{\"data\":{\"barpolar\":[{\"marker\":{\"line\":{\"color\":\"white\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"barpolar\"}],\"bar\":[{\"error_x\":{\"color\":\"#2a3f5f\"},\"error_y\":{\"color\":\"#2a3f5f\"},\"marker\":{\"line\":{\"color\":\"white\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"bar\"}],\"carpet\":[{\"aaxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"#C8D4E3\",\"linecolor\":\"#C8D4E3\",\"minorgridcolor\":\"#C8D4E3\",\"startlinecolor\":\"#2a3f5f\"},\"baxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"#C8D4E3\",\"linecolor\":\"#C8D4E3\",\"minorgridcolor\":\"#C8D4E3\",\"startlinecolor\":\"#2a3f5f\"},\"type\":\"carpet\"}],\"choropleth\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"type\":\"choropleth\"}],\"contourcarpet\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"type\":\"contourcarpet\"}],\"contour\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"contour\"}],\"heatmap\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"heatmap\"}],\"histogram2dcontour\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"histogram2dcontour\"}],\"histogram2d\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"histogram2d\"}],\"histogram\":[{\"marker\":{\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"histogram\"}],\"mesh3d\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"type\":\"mesh3d\"}],\"parcoords\":[{\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"parcoords\"}],\"pie\":[{\"automargin\":true,\"type\":\"pie\"}],\"scatter3d\":[{\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scatter3d\"}],\"scattercarpet\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scattercarpet\"}],\"scattergeo\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scattergeo\"}],\"scattergl\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scattergl\"}],\"scattermap\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scattermap\"}],\"scatterpolargl\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scatterpolargl\"}],\"scatterpolar\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scatterpolar\"}],\"scatter\":[{\"fillpattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2},\"type\":\"scatter\"}],\"scatterternary\":[{\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"type\":\"scatterternary\"}],\"surface\":[{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"type\":\"surface\"}],\"table\":[{\"cells\":{\"fill\":{\"color\":\"#EBF0F8\"},\"line\":{\"color\":\"white\"}},\"header\":{\"fill\":{\"color\":\"#C8D4E3\"},\"line\":{\"color\":\"white\"}},\"type\":\"table\"}]},\"layout\":{\"annotationdefaults\":{\"arrowcolor\":\"#2a3f5f\",\"arrowhead\":0,\"arrowwidth\":1},\"autotypenumbers\":\"strict\",\"coloraxis\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"colorscale\":{\"diverging\":[[0,\"#8e0152\"],[0.1,\"#c51b7d\"],[0.2,\"#de77ae\"],[0.3,\"#f1b6da\"],[0.4,\"#fde0ef\"],[0.5,\"#f7f7f7\"],[0.6,\"#e6f5d0\"],[0.7,\"#b8e186\"],[0.8,\"#7fbc41\"],[0.9,\"#4d9221\"],[1,\"#276419\"]],\"sequential\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"sequentialminus\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]},\"colorway\":[\"#636efa\",\"#EF553B\",\"#00cc96\",\"#ab63fa\",\"#FFA15A\",\"#19d3f3\",\"#FF6692\",\"#B6E880\",\"#FF97FF\",\"#FECB52\"],\"font\":{\"color\":\"#2a3f5f\"},\"geo\":{\"bgcolor\":\"white\",\"lakecolor\":\"white\",\"landcolor\":\"white\",\"showlakes\":true,\"showland\":true,\"subunitcolor\":\"#C8D4E3\"},\"hoverlabel\":{\"align\":\"left\"},\"hovermode\":\"closest\",\"paper_bgcolor\":\"white\",\"plot_bgcolor\":\"white\",\"polar\":{\"angularaxis\":{\"gridcolor\":\"#EBF0F8\",\"linecolor\":\"#EBF0F8\",\"ticks\":\"\"},\"bgcolor\":\"white\",\"radialaxis\":{\"gridcolor\":\"#EBF0F8\",\"linecolor\":\"#EBF0F8\",\"ticks\":\"\"}},\"scene\":{\"xaxis\":{\"backgroundcolor\":\"white\",\"gridcolor\":\"#DFE8F3\",\"gridwidth\":2,\"linecolor\":\"#EBF0F8\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"#EBF0F8\"},\"yaxis\":{\"backgroundcolor\":\"white\",\"gridcolor\":\"#DFE8F3\",\"gridwidth\":2,\"linecolor\":\"#EBF0F8\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"#EBF0F8\"},\"zaxis\":{\"backgroundcolor\":\"white\",\"gridcolor\":\"#DFE8F3\",\"gridwidth\":2,\"linecolor\":\"#EBF0F8\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"#EBF0F8\"}},\"shapedefaults\":{\"line\":{\"color\":\"#2a3f5f\"}},\"ternary\":{\"aaxis\":{\"gridcolor\":\"#DFE8F3\",\"linecolor\":\"#A2B1C6\",\"ticks\":\"\"},\"baxis\":{\"gridcolor\":\"#DFE8F3\",\"linecolor\":\"#A2B1C6\",\"ticks\":\"\"},\"bgcolor\":\"white\",\"caxis\":{\"gridcolor\":\"#DFE8F3\",\"linecolor\":\"#A2B1C6\",\"ticks\":\"\"}},\"title\":{\"x\":0.05},\"xaxis\":{\"automargin\":true,\"gridcolor\":\"#EBF0F8\",\"linecolor\":\"#EBF0F8\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"#EBF0F8\",\"zerolinewidth\":2},\"yaxis\":{\"automargin\":true,\"gridcolor\":\"#EBF0F8\",\"linecolor\":\"#EBF0F8\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"#EBF0F8\",\"zerolinewidth\":2}}},\"title\":{\"text\":\"AI market size: estimates by source (USD billion)\"},\"xaxis\":{\"title\":{\"text\":\"Year\"}},\"yaxis\":{\"title\":{\"text\":\"USD billion\"}},\"barmode\":\"overlay\",\"showlegend\":true}}",
+      "png_path": "storage/charts\\job_20261125_161040_c4526ab6_market_size.png",
+      "name": "market_size",
+      "section": "Market Insights",
+      "description": "Estimates range from US$8.00 billion (2025) to US$325.34 billion (2033). Each year has a single estimate, so the sources cannot be compared directly. The 2025 and 2033 figures are forecasts.\nSource: en.wikipedia.org, Grand View Research, as reported in the pages listed in the Evidence Appendix. Based on 2 estimates."
+    }
+  ],
+  "evidence_appendix": [
+    {
+      "id": "E1",
+      "evidence_id": "s_cd7208f4_e1",
+      "claim": "The AI market in India is projected to reach $8 billion by 2025, growing at 40% CAGR from 2020 to 2025.",
+      "source": "en.wikipedia.org",
+      "source_url": "https://en.wikipedia.org/wiki/Artificial_intelligence_industry_in_India",
+      "date": "",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E2",
+      "evidence_id": "s_3042efb9_e1",
+      "claim": "India’s AI startups raised $643 million across 100 deals in 2025, a modest 4.1% increase from the previous year.",
+      "source": "cryptorank.io",
+      "source_url": "https://cryptorank.io/news/feed/1c675-india-startup-funding-2025-investors-selective",
+      "date": "",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E3",
+      "evidence_id": "s_3042efb9_e3",
+      "claim": "Early-stage AI funding for Indian AI startups reached $273.3 million in 2025.",
+      "source": "cryptorank.io",
+      "source_url": "https://cryptorank.io/news/feed/1c675-india-startup-funding-2025-investors-selective",
+      "date": "",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E4",
+      "evidence_id": "s_6467f7bb_e1",
+      "claim": "Grand View Research projects India's AI market will reach about USD 325,344.5 million by 2033, a 38.1% CAGR from 2026 to 2033.",
+      "source": "esparkinfo.com",
+      "source_url": "https://www.esparkinfo.com/artificial-intelligence/top-companies/india",
+      "date": "2025-09-18",
+      "confidence": 0.773,
+      "status": "accepted"
+    },
+    {
+      "id": "E5",
+      "evidence_id": "s_6467f7bb_e9",
+      "claim": "India’s AI consulting services market is forecast to grow at a 30.2% CAGR.",
+      "source": "esparkinfo.com",
+      "source_url": "https://www.esparkinfo.com/artificial-intelligence/top-companies/india",
+      "date": "2025-09-18",
+      "confidence": 0.773,
+      "status": "accepted"
+    },
+    {
+      "id": "E6",
+      "evidence_id": "s_e853c9e0_e3",
+      "claim": "BharatGen, unveiled in November 2025, is India’s first sovereign multilingual and multimodal AI Large Language Model, supported by ₹1,293 Crore government funding and covering 22+ Indian languages.",
+      "source": "imarcgroup.com",
+      "source_url": "https://www.imarcgroup.com/india-artificial-intelligence-market",
+      "date": "",
+      "confidence": 0.768,
+      "status": "accepted"
+    },
+    {
+      "id": "E7",
+      "evidence_id": "s_cd7208f4_e47",
+      "claim": "Reliance Industries announced the construction of a 3 GW data center for AI services in Jamnagar in 2025.",
+      "source": "en.wikipedia.org",
+      "source_url": "https://en.wikipedia.org/wiki/Artificial_intelligence_industry_in_India",
+      "date": "",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E8",
+      "evidence_id": "s_42985b2e_e1",
+      "claim": "India's first set of binding AI-specific obligations takes effect on 20 February 2026.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E9",
+      "evidence_id": "s_42985b2e_e6",
+      "claim": "Non‑compliance with the AI‑specific obligations can cause an intermediary to lose safe harbour protection under the IT Act.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E10",
+      "evidence_id": "s_42985b2e_e13",
+      "claim": "India does not have a singular authority or regulatory body expressly designated for AI regulation.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E11",
+      "evidence_id": "s_42985b2e_e8",
+      "claim": "The Digital Personal Data Protection Act, 2023 requires significant data fiduciaries to conduct algorithmic audits and data‑protection impact assessments for bias detection and mitigation.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E12",
+      "evidence_id": "s_42985b2e_e17",
+      "claim": "The Ministry of Electronics and Information Technology released India AI Governance Guidelines in November 2025, recommending a pro‑innovation framework with seven ethical principles and six governance pillars.",
+      "source": "cms.law",
+      "source_url": "https://cms.law/en/int/expert-guides/ai-regulation-scanner/india",
+      "date": "2026-07-21",
+      "confidence": 0.78,
+      "status": "accepted"
+    },
+    {
+      "id": "E13",
+      "evidence_id": "s_6adbd200_e1",
+      "claim": "India currently has approximately 416,000 AI and Data professionals.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E14",
+      "evidence_id": "s_6adbd200_e2",
+      "claim": "India's AI and Data professional workforce is projected to reach 4.2 lakh by mid‑2025.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E15",
+      "evidence_id": "s_6adbd200_e3",
+      "claim": "Job postings for AI and Data roles surged 45% year over year.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E16",
+      "evidence_id": "s_6adbd200_e4",
+      "claim": "There is a 51% demand‑supply gap across AI and Data roles.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E17",
+      "evidence_id": "s_6adbd200_e7",
+      "claim": "Companies face 6‑14+ weeks fill times for advanced AI roles and pay 10‑20% premiums to secure talent.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E18",
+      "evidence_id": "s_6adbd200_e14",
+      "claim": "Tier‑2 cities offer 20‑25% cost advantages but struggle with scarcity in AI Compliance, RiskOps, and Infrastructure roles.",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E19",
+      "evidence_id": "s_6adbd200_e20",
+      "claim": "Indian professionals rank #1 globally in AI skill penetration on LinkedIn, nearly 3 times the world average",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    },
+    {
+      "id": "E20",
+      "evidence_id": "s_6adbd200_e21",
+      "claim": "Bengaluru is home to nearly half of India's AI talent and is the country's undisputed AI capital",
+      "source": "linkedin.com",
+      "source_url": "https://www.linkedin.com/posts/vijaysivaram_the-ai-gap-activity-7366715079876071424-xFPl",
+      "date": "2025-08-28",
+      "confidence": 0.708,
+      "status": "needs_review"
+    }
+  ],
+  "pdf_path": "storage/reports\\job_20261125_161040_c4526ab6.pdf",
+  "warnings": []
+}

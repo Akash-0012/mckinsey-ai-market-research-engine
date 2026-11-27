@@ -133,6 +133,11 @@ document.addEventListener('DOMContentLoaded', () => {
         throw new Error(startData.detail || 'Could not start research job.');
       }
 
+      if (startData.status === 'completed' || startData.report) {
+        renderLiveReport(startData, payload, competitorsText);
+        return;
+      }
+
       const trackingId = startData.job_id;
       let elapsedSeconds = 0;
       let transientErrors = 0;
@@ -144,7 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         try {
           const statusResponse = await fetch(
-            `${API_BASE_URL}/api/research-jobs/${encodeURIComponent(trackingId)}`,
+            `${API_BASE_URL}/api/reports/${encodeURIComponent(trackingId)}`,
             { cache: 'no-store' }
           );
 

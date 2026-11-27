@@ -132,6 +132,7 @@ def list_jobs():
     return {"jobs": jobs}
 
 
+@app.get("/api/research-jobs/{job_id}")
 @app.get("/api/reports/{job_id}")
 def get_job_report(job_id: str):
     job_dir = Path("storage") / "jobs" / job_id
@@ -171,6 +172,7 @@ def get_job_report(job_id: str):
 
     return {
         "job_id": job_id,
+        "status": "completed",
         "summary": summary,
         "plan": plan,
         "validated_evidence": validated_evidence,

@@ -7,7 +7,7 @@ const API_BASE_URL = (
   window.API_BASE_URL ||
   (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
     ? window.location.origin
-    : "https://mckinsey-ai-market-research-engine-9ez9.onrender.com")
+    : "https://mckinsey-research-backend.onrender.com")
 ).replace(/\/+$/, "");
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -311,3 +311,4 @@ styleSheet.textContent = `
   }
 `;
 document.head.appendChild(styleSheet);
+

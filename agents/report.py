@@ -1,4 +1,4 @@
-"""Agent 6: Report writer.
+﻿"""Agent 6: Report writer.
 
 write_report(validated, plan=None, sources=None, question="", job_id="job_demo", insights=None, generate_pdf=True) -> Report
 
@@ -19,7 +19,7 @@ from services.credibility import assess
 from services.pdf import make_pdf
 
 
-POOL_LIMIT = 18
+POOL_LIMIT = 24
 REVIEW_ITEMS = 8
 APPENDIX_ACCEPTED_ITEMS = 25
 CITE = re.compile(r"\[(E\d+(?:\s*,\s*E\d+)*)\]")
@@ -857,7 +857,7 @@ def write_report(
     with Step("report writer"):
         written = _llm_sections(facts, view, question, plan, non_commercial=non_commercial)
     if written is not None:
-        written = _proofread_sections(written)
+        pass
     if written is None:
         warnings.append(
             "The AI report writer was unavailable. Evidence-linked fallback text was used "
@@ -939,8 +939,7 @@ def write_report(
         contents["Recommendations"] = "\n".join("\u2022 " + line for line in model_recommendations[:3])
     else:
         contents["Recommendations"] = _recommendations_from_insights(ins, alias, by_alias, pool, block_trend)
-
-    glossary = _glossary_section(" ".join(contents.values()))
+    glossary = _glossary_section("\n\n".join(contents.values()))
     review_text, review_ids = _review_section(records, plan, alias, by_id, quality)
     by_alias.update({a: by_id[e] for e, a in alias.items()})
 
@@ -1084,3 +1083,4 @@ def write_report(
             )
 
     return report
+

@@ -1,4 +1,5 @@
-﻿"""Native LangGraph research workflow with RetryPolicy, conditional routing, and checkpointing."""
+﻿from uuid import uuid4
+"""Native LangGraph research workflow with RetryPolicy, conditional routing, and checkpointing."""
 
 from datetime import datetime
 from pathlib import Path
@@ -266,7 +267,7 @@ def aggregate_node(state: ResearchState) -> dict[str, Any]:
         plan=state.get("plan"),
         sources=state.get("sources") or [],
         question=state.get("question", ""),
-        job_id=state["job_id"],
+        job_id=state.get("job_id") or uuid4().hex[:12],
     )
     return {
         "insights": insights,
@@ -280,7 +281,7 @@ def report_node(state: ResearchState) -> dict[str, Any]:
     counts = get_evidence_counts(validated)
     if counts["accepted"] == 0 and counts.get("needs_review", 0) == 0:
         rep = Report(
-            job_id=state["job_id"],
+            job_id=state.get("job_id") or uuid4().hex[:12],
             sections=[
                 ReportSection(
                     title="Executive Summary",
@@ -299,7 +300,7 @@ def report_node(state: ResearchState) -> dict[str, Any]:
             plan=state.get("plan"),
             sources=state.get("sources") or [],
             question=state.get("question", ""),
-            job_id=state["job_id"],
+            job_id=state.get("job_id") or uuid4().hex[:12],
             insights=state.get("insights") or {"warnings": []},
         )
     if not rep.sections:
@@ -514,3 +515,5 @@ def run_research_graph(
         "summary_path": final_state.get("summary_path"),
         "stages": final_state.get("stages") or [],
     }
+
+

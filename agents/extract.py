@@ -1,4 +1,4 @@
-
+﻿
 import re
 import unicodedata
 
@@ -14,7 +14,7 @@ from services.llm import ask_json
 
 
 CHUNK_SIZE = 6000
-MAX_CHUNKS = 3
+MAX_CHUNKS = 1
 
 TOPICS = [
     "market size",
@@ -90,7 +90,7 @@ class _Claims(BaseModel):
 def _clean(s: str) -> str:
     """Normalize text for comparison."""
     s = unicodedata.normalize("NFKC", s)
-    s = re.sub(r"""["'“”‘’]""", "", s)
+    s = re.sub(r"""["'â€œâ€â€˜â€™]""", "", s)
     return " ".join(s.lower().split())
 
 
@@ -419,7 +419,7 @@ def extract_many(
             if task_id in competitor_tasks and domain:
                 task_domains.setdefault(task_id, set()).add(domain)
 
-    chosen = list(selected.values())
+    chosen = list(selected.values())[:3]
     if competitor_tasks:
         print(f"[extract] competitor research reserved up to {max(per_task, 4)} diverse sources per competitor task")
     print(
@@ -433,4 +433,4 @@ def extract_many(
 
     evidence = [item for result in results for item in result]
     print(f"[extract] generated {len(evidence)} evidence records")
-    return evidence
+    return evidence[:16]

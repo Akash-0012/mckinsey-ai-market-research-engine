@@ -1,4 +1,4 @@
-"""Analysis step (aggregation): validated evidence -> Insights.
+﻿"""Analysis step (aggregation): validated evidence -> Insights.
 
 aggregate(validated, plan=None, sources=None, question="", job_id="job_demo") -> dict
 
@@ -207,7 +207,7 @@ def _figure_batch(batch: list) -> dict:
 def _currency(text: str) -> str:
     found = []
     for code, pattern in (
-        ("USD", r"\$|\bUSD\b|\bUS\$"),
+        ("USD", r"\$|\bUSD\b|\bUS$"),
         ("INR", r"\u20b9|\bINR\b|\bRs\.?(?=\s*\d)"),
         ("EUR", r"\u20ac|\bEUR\b"),
         ("GBP", r"\u00a3|\bGBP\b"),
@@ -234,10 +234,10 @@ def _label(entity: str, domain: str, geography: str) -> str:
 
 
 _UNIT_RE = r"(?:lakh\s+crore|trillion|billion|million|thousand|crore|lakh)"
-_CUR_RE = r"(?:Rs\.?|\u20b9|US\$|USD|INR|\$|\u20ac|EUR|\u00a3|GBP)"
+_CUR_RE = r"(?:Rs\.?|\u20b9|US$|USD|INR|\$|\u20ac|EUR|\u00a3|GBP)"
 _NUM_RE = r"\d[\d,]*(?:\.\d+)?"
 _RANGE_PATTERNS = (
-    re.compile(rf"(?P<a>{_NUM_RE})\s*(?:{_UNIT_RE})?\s*(?:-|–|—|\bto\b)\s*(?:{_CUR_RE})?\s*(?P<b>{_NUM_RE})", re.I),
+    re.compile(rf"(?P<a>{_NUM_RE})\s*(?:{_UNIT_RE})?\s*(?:-|â€“|â€”|\bto\b)\s*(?:{_CUR_RE})?\s*(?P<b>{_NUM_RE})", re.I),
     re.compile(rf"\bbetween\s+(?:{_CUR_RE})?\s*(?P<a>{_NUM_RE})\s*(?:{_UNIT_RE})?\s+and\s+(?:{_CUR_RE})?\s*(?P<b>{_NUM_RE})", re.I),
 )
 

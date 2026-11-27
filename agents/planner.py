@@ -1,4 +1,4 @@
-from datetime import date
+﻿from datetime import date
 from typing import Optional
 
 from dotenv import load_dotenv
@@ -93,5 +93,11 @@ Research Question:
         schema=Plan,
         attempts_per_model=2,
     )
+    if len(result.tasks) > 3:
+        result = result.model_copy(update={"tasks": result.tasks[:3]})
+    for t in result.tasks:
+        if len(t.search_queries) > 2:
+            t.search_queries = t.search_queries[:2]
     _check_plan(result)
     return result
+

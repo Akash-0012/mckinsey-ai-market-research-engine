@@ -31,9 +31,9 @@ class ResearchJobRequest(BaseModel):
     geography: Optional[str] = None
     timeframe: Optional[str] = None
     industry: Optional[str] = None
-    per_task: int = 1
-    extraction_workers: int = 1
-    support_workers: int = 1
+    per_task: int = 2
+    extraction_workers: int = 2
+    support_workers: int = 2
 
 
 class FeedbackRequest(BaseModel):

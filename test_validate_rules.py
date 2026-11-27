@@ -209,6 +209,8 @@ def broken_judge(batch):
     raise RuntimeError("model down")
 
 
+if V.SUPPORT_CACHE_PATH.exists():
+    V.SUPPORT_CACHE_PATH.unlink()
 V._judge_batch = broken_judge
 r = run([ev("s", "iea", "IEA reported 11 public charging stations in 2026.")], llm_check=True)
 check("a failed support check is visible and does not crash", r["s"].status == "accepted" and "not run" in r["s"].reason)

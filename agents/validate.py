@@ -36,7 +36,7 @@ from services.credibility import assess
 # ---- Settings -------------------------------------------------------------
 WEIGHTS = {"credibility": 0.25, "support": 0.30, "relevance": 0.10,
            "recency": 0.20, "corroboration": 0.15}
-ACCEPT_MIN = 0.60            # confidence needed to be accepted
+ACCEPT_MIN = 0.55            # confidence needed to be accepted
 REJECT_BELOW = 0.40          # confidence under this is rejected
 STALE_YEARS = 3              # a figure older than this needs review
 CONFLICT_DIFF = 0.15         # figures differing by more than 15% conflict

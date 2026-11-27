@@ -19,7 +19,7 @@ from schemas import Plan, Source, ValidatedEvidence
 from services.charts import make_chart
 from services.credibility import assess
 
-MAX_FACTS = 14
+MAX_FACTS = 22
 MAX_FIGURE_RECORDS = 120
 FIG_BATCH = 20
 FIGURE_TOPICS = ("market size", "competitors")

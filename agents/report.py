@@ -19,7 +19,7 @@ from services.credibility import assess
 from services.pdf import make_pdf
 
 
-POOL_LIMIT = 24
+POOL_LIMIT = 30
 REVIEW_ITEMS = 8
 APPENDIX_ACCEPTED_ITEMS = 25
 CITE = re.compile(r"\[(E\d+(?:\s*,\s*E\d+)*)\]")

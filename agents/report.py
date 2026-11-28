@@ -909,20 +909,20 @@ def write_report(
                     contents["Competitor Analysis"] = " ".join(
                         _sentence(r.claim, [r.evidence_id], alias) for r in comp_recs[:5]
                     )
-            else:
-                classification_failed = any(
-                    "competitor classification could not be completed" in str(w).lower()
-                    for w in warnings
-                )
-                if classification_failed:
-                    contents["Competitor Analysis"] = (
-                        "A company-level competitor comparison could not be completed because the "
-                        "evidence-classification step was unavailable. The empty table should not "
-                        "be interpreted as evidence that no competitors exist."
-                    )
                 else:
-                    market = f"the {plan.industry} market" if plan and plan.industry else "this market"
-                    contents["Competitor Analysis"] = (
+                    classification_failed = any(
+                        "competitor classification could not be completed" in str(w).lower()
+                        for w in warnings
+                    )
+                    if classification_failed:
+                        contents["Competitor Analysis"] = (
+                            "A company-level competitor comparison could not be completed because the "
+                            "evidence-classification step was unavailable. The empty table should not "
+                            "be interpreted as evidence that no competitors exist."
+                        )
+                    else:
+                        market = f"the {plan.industry} market" if plan and plan.industry else "this market"
+                        contents["Competitor Analysis"] = (
                         f"The accepted evidence does not identify enough verified companies providing "
                         f"products or services in {market} to support a company-level competitor comparison. "
                         "Funding and investor activity may provide market context, but do not establish that "

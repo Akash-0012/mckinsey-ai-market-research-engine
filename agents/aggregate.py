@@ -1062,7 +1062,7 @@ def aggregate(validated, plan: Optional[Plan] = None, sources: Optional[list] = 
             if len(num_figs) >= 2:
                 x_labels = [
                     f"{f.get('entity') or f.get('label') or f.get('evidence_id')} ({f['year']})"
-                    if f.get("year") else str(f.get("entity') or f.get('label') or f.get('evidence_id'))
+                    if f.get("year") else str(f.get("entity") or f.get("label") or f.get("evidence_id"))
                     for f in num_figs
                 ]
                 metric_name = num_figs[0].get("measure") or "Reported figure"

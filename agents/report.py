@@ -118,6 +118,9 @@ TREND = re.compile(
 def _repair_report_spacing(text: str) -> str:
     if not text:
         return text
+    text = text.replace("\u0395", "E").replace("\u03a4\u03bf support", "To support")
+    text = text.replace("?? support", "To support")
+    text = re.sub(r"\bmegawatt\b", "megawatts", text, flags=re.I)
     text = re.sub(r"(?<=[A-Za-z])(?=(?:19|20)\d{2}\b)", " ", text)
     corrections = {
         "beyondthese": "beyond these",

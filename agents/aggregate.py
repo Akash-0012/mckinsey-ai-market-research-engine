@@ -1030,61 +1030,42 @@ def aggregate(validated, plan: Optional[Plan] = None, sources: Optional[list] = 
         except Exception as e:
             print(f"[aggregate] competitors failed: {type(e).__name__}: {e}")
         if not any(c for c in charts if c):
-            num_figs = [
+            cand_figs = [
                 f for f in (figures or {}).values()
                 if isinstance(f.get("value"), (int, float)) and f.get("value") is not None
-            ][:6]
-            if len(num_figs) < 2:
-                extra_figs = []
-                for r in records:
-                    if r.status != "accepted":
-                        continue
-                    nums = _plain_numbers(r.claim)
-                    if nums:
-                        try:
-                            val = float(nums[0].replace(",", ""))
-                        except ValueError:
-                            continue
-                        extra_figs.append({
-                            "entity": r.entity or r.source_id,
-                            "label": domains.get(r.source_id, r.source_id),
-                            "year": r.data_year,
-                            "measure": r.topic or "Metric",
-                            "unit": "value",
-                            "currency": "",
-                            "value": val,
-                            "evidence_id": r.evidence_id,
-                        })
-                    if len(extra_figs) >= 6:
-                        break
-                if len(extra_figs) >= 2:
-                    num_figs = extra_figs
-            if len(num_figs) >= 2:
+            ]
+            by_unit = {}
+            for f in cand_figs:
+                cur = (f.get("currency") or "").strip().upper()
+                u = (f.get("unit") or "").strip().lower()
+                ukey = f"{cur}:{u}" if cur else u
+                if not ukey or ukey in ("other", ":other", "value", ":value"):
+                    continue
+                by_unit.setdefault(ukey, []).append(f)
+            best_group = max(by_unit.values(), key=len, default=[])[:6]
+            if len(best_group) >= 2:
+                first = best_group[0]
+                cur = (first.get("currency") or "").strip().upper()
+                u = (first.get("unit") or "").strip().lower()
+                y_unit = f"{cur} {u}".strip() if cur else u
                 x_labels = [
-                    f"{f.get('entity') or f.get('label') or f.get('evidence_id')} ({f['year']})"
-                    if f.get("year") else str(f.get("entity") or f.get("label") or f.get("evidence_id"))
-                    for f in num_figs
+                    f"{f.get('label') or f.get('entity') or f.get('evidence_id')} ({f['year']})"
+                    if f.get("year") else str(f.get("label") or f.get("entity") or f.get("evidence_id"))
+                    for f in best_group
                 ]
-                metric_name = num_figs[0].get("measure") or "Reported figure"
-                raw_unit = num_figs[0].get("unit")
-                cur = num_figs[0].get("currency") or ""
-                y_unit = (
-                    f"{cur} {raw_unit}".strip()
-                    if cur and raw_unit not in (None, "", "other", "value")
-                    else (raw_unit if raw_unit not in (None, "", "other", "value") else "Value")
-                )
+                metric_name = first.get("measure") or "Reported figure"
                 fb_chart = make_chart(
                     x_labels,
-                    {metric_name: [f["value"] for f in num_figs]},
+                    {metric_name: [f["value"] for f in best_group]},
                     f"Key reported figures: {_upper_first(metric_name)}",
-                    "Item / Entity",
+                    "Source / Item",
                     y_unit,
                     "key_figures",
                     job_id=job_id,
                 )
                 if fb_chart:
                     fb_chart["section"] = "Market Insights"
-                    fb_chart["description"] = "Key numeric figures extracted from confirmed evidence."
+                    fb_chart["description"] = f"Comparable {y_unit} figures from confirmed evidence."
                     charts.append(fb_chart)
         insights["charts"] = [c for c in charts if c]
 

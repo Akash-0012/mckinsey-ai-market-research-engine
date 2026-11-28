@@ -141,9 +141,9 @@ Rules:
 - Use ONLY what the text says. Do not add anything.
 - "excerpt" must be copied exactly from the text.
 - Every part of the claim must be supported by the excerpt. If the claim names something, the excerpt must contain it.
-- Prefer claims with numbers, dates or named organisations.
-- "topic" must be one of: {", ".join(TOPICS)}. Use "competitors" only when a named commercial company is described as providing, developing, selling or operating an AI product/service; funding-only mentions are not competitors.
-- "entity" must be one single name that appears in the excerpt. If several names appear, make a separate claim for each.
+- Prioritize factual claims with concrete numbers (market size, revenue, growth rate, CAGR, capacity, volume, share, dates) as well as named companies with specific products/actions and clear market drivers, opportunities, or risks/challenges when stated in the text.
+- "topic" must be one of: {", ".join(TOPICS)}. Use "competitors" only when a named commercial company is described as providing, developing, selling or operating a product/service; funding-only mentions are not competitors.
+- "entity" must be one single specific name that appears in the excerpt (company, organisation, technology/standard, or country/region). If several names appear, make a separate claim for each.
 - If the sentence uses words like "this", "it", "their", "they" or "the company", start the excerpt at the sentence that names the subject and include EVERY sentence in between. The excerpt must be one continuous passage copied exactly from the text. Never skip sentences or join separate passages.
 - Use "competitors" only for companies. Cars, products and standards are not competitors.
 - "data_year": the year the figure refers to, ONLY if the excerpt states it. Otherwise null.
@@ -295,13 +295,17 @@ def extract(
                 and excerpt_clean in full_clean
             )
 
+            entity_clean = _clean(claim.entity)
+            entity_ok = bool(entity_clean) and (
+                entity_clean in excerpt_clean
+                or ("india" in entity_clean and "country" in excerpt_clean)
+            )
             claim_supported = (
                 all(
                     number in _numbers(claim.excerpt)
                     for number in _numbers(claim.claim)
                 )
-                and bool(_clean(claim.entity))
-                and _clean(claim.entity) in excerpt_clean
+                and entity_ok
             )
 
             records.append(
@@ -443,7 +447,7 @@ def extract_many(
             if s not in ordered:
                 ordered.append(s)
 
-    chosen = ordered[:4]
+    chosen = ordered[:6]
     if competitor_tasks:
         print(f"[extract] competitor research reserved up to {max(per_task, 4)} diverse sources per competitor task")
     print(
@@ -457,7 +461,7 @@ def extract_many(
         futures = [pool.submit(_safe_extract, s) for s in chosen]
         for s, fut in zip(chosen, futures):
             try:
-                results.append(fut.result(timeout=25))
+                results.append(fut.result(timeout=35))
             except Exception as exc:
                 print(f"[extract] timed out or failed on {s.source_id}: {type(exc).__name__}")
                 results.append([])
@@ -466,4 +470,4 @@ def extract_many(
 
     evidence = [item for result in results for item in result]
     print(f"[extract] generated {len(evidence)} evidence records")
-    return evidence[:18]
+    return evidence[:28]

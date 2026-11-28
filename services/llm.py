@@ -15,7 +15,7 @@ def _make_client():
     if not key:
         raise ValueError("GEMINI_API_KEY is missing from .env")
     try:
-        return genai.Client(api_key=key, http_options={"timeout": 12000})
+        return genai.Client(api_key=key, http_options={"timeout": 20000})
     except Exception:
         return genai.Client(api_key=key)
 
@@ -42,8 +42,8 @@ def ask_json(prompt, schema=None, attempts_per_model=1, temperature=None):
 
     tries = max(1, int(attempts_per_model or 1))
     last_err = None
-    for model in MODELS[:3]:
-        for _ in range(1):
+    for model in MODELS[:4]:
+        for _ in range(tries):
             try:
                 resp = client.models.generate_content(
                     model=model,

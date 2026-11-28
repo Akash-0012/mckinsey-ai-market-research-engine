@@ -7,7 +7,7 @@ import requests
 import trafilatura
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; MarketResearchBot/1.0)"}
-TIMEOUT = (5, 15)        # seconds to connect, seconds to read
+TIMEOUT = (4, 10)         # seconds to connect, seconds to read
 MAX_BYTES = 3_000_000    # skip huge pages
 MIN_CHARS = 200          # shorter than this is usually a block page or cookie wall
 
@@ -36,6 +36,8 @@ def _clean_date(raw) -> Optional[str]:
 def fetch_page(url: str) -> Optional[FetchedPage]:
     """Download a page and return its article text and publish date,
     or None if the page can't be read."""
+    if (url or "").lower().split("?", 1)[0].endswith(".pdf"):
+        return None
     try:
         resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
         resp.raise_for_status()

@@ -419,7 +419,31 @@ def extract_many(
             if task_id in competitor_tasks and domain:
                 task_domains.setdefault(task_id, set()).add(domain)
 
-    chosen = list(selected.values())[:3]
+    _NOISE_DOMAINS = (
+        "linkedin.com",
+        "reddit.com",
+        "quora.com",
+        "x.com",
+        "twitter.com",
+        "facebook.com",
+        "instagram.com",
+        "youtube.com",
+        "pinterest.com",
+        "medium.com",
+    )
+
+    def _is_noise(s: Source) -> bool:
+        d = (s.domain or urlparse(s.url or "").netloc or "").lower()
+        d = d[4:] if d.startswith("www.") else d
+        return any(d == nd or d.endswith("." + nd) for nd in _NOISE_DOMAINS)
+
+    ordered = [s for s in selected.values() if not _is_noise(s)]
+    if len(ordered) < 4:
+        for s in selected.values():
+            if s not in ordered:
+                ordered.append(s)
+
+    chosen = ordered[:4]
     if competitor_tasks:
         print(f"[extract] competitor research reserved up to {max(per_task, 4)} diverse sources per competitor task")
     print(
@@ -427,10 +451,19 @@ def extract_many(
         f"{len(chosen)} selected for extraction"
     )
 
-    chosen = chosen[:3]
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        results = list(pool.map(_safe_extract, chosen))
+    results = []
+    pool = ThreadPoolExecutor(max_workers=workers)
+    try:
+        futures = [pool.submit(_safe_extract, s) for s in chosen]
+        for s, fut in zip(chosen, futures):
+            try:
+                results.append(fut.result(timeout=25))
+            except Exception as exc:
+                print(f"[extract] timed out or failed on {s.source_id}: {type(exc).__name__}")
+                results.append([])
+    finally:
+        pool.shutdown(wait=False, cancel_futures=True)
 
     evidence = [item for result in results for item in result]
     print(f"[extract] generated {len(evidence)} evidence records")
-    return evidence[:16]
+    return evidence[:18]

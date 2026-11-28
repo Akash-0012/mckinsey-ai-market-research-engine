@@ -901,6 +901,15 @@ def write_report(
             if valid_cands:
                 contents["Competitor Analysis"] = _fallback_competitors(ins, alias, by_alias, block_trend)
             else:
+                comp_recs = [
+                    r for r in pool
+                    if r.status == "accepted" and r.topic == "competitors" and r.evidence_id in alias
+                ]
+                if comp_recs:
+                    contents["Competitor Analysis"] = " ".join(
+                        _sentence(r.claim, [r.evidence_id], alias) for r in comp_recs[:5]
+                    )
+            else:
                 classification_failed = any(
                     "competitor classification could not be completed" in str(w).lower()
                     for w in warnings

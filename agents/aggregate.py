@@ -1029,15 +1029,40 @@ def aggregate(validated, plan: Optional[Plan] = None, sources: Optional[list] = 
             charts.append(chart)
         except Exception as e:
             print(f"[aggregate] competitors failed: {type(e).__name__}: {e}")
-        if not any(c for c in charts if c) and figures:
+        if not any(c for c in charts if c):
             num_figs = [
-                f for f in figures.values()
+                f for f in (figures or {}).values()
                 if isinstance(f.get("value"), (int, float)) and f.get("value") is not None
             ][:6]
-            if len(num_figs) >= 3:
+            if len(num_figs) < 2:
+                extra_figs = []
+                for r in records:
+                    if r.status != "accepted":
+                        continue
+                    nums = _plain_numbers(r.claim)
+                    if nums:
+                        try:
+                            val = float(nums[0].replace(",", ""))
+                        except ValueError:
+                            continue
+                        extra_figs.append({
+                            "entity": r.entity or r.source_id,
+                            "label": domains.get(r.source_id, r.source_id),
+                            "year": r.data_year,
+                            "measure": r.topic or "Metric",
+                            "unit": "value",
+                            "currency": "",
+                            "value": val,
+                            "evidence_id": r.evidence_id,
+                        })
+                    if len(extra_figs) >= 6:
+                        break
+                if len(extra_figs) >= 2:
+                    num_figs = extra_figs
+            if len(num_figs) >= 2:
                 x_labels = [
                     f"{f.get('entity') or f.get('label') or f.get('evidence_id')} ({f['year']})"
-                    if f.get("year") else str(f.get("entity") or f.get('label') or f.get('evidence_id'))
+                    if f.get("year") else str(f.get("entity') or f.get('label') or f.get('evidence_id'))
                     for f in num_figs
                 ]
                 metric_name = num_figs[0].get("measure") or "Reported figure"
@@ -1045,8 +1070,8 @@ def aggregate(validated, plan: Optional[Plan] = None, sources: Optional[list] = 
                 cur = num_figs[0].get("currency") or ""
                 y_unit = (
                     f"{cur} {raw_unit}".strip()
-                    if cur and raw_unit not in (None, "", "other")
-                    else (raw_unit if raw_unit not in (None, "", "other") else "Value")
+                    if cur and raw_unit not in (None, "", "other", "value")
+                    else (raw_unit if raw_unit not in (None, "", "other", "value") else "Value")
                 )
                 fb_chart = make_chart(
                     x_labels,

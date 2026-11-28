@@ -1,470 +1,240 @@
-# McKinsey AI Market Research & Strategy Engine
+<div align="center">
 
-An AI-powered market research platform that automates the process of researching industries, identifying market opportunities, validating information, and generating structured research reports.
+# AI Market Research & Strategy Engine
 
-> **Disclaimer:** This is an independent educational project. It is not affiliated with, endorsed by, or officially connected to McKinsey & Company.
+### AI-powered market intelligence. Evidence-backed insights. Automated research reports.
 
-## 1. Project Overview
+<p>
+  <a href="https://mckinsey-research-frontend.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_App-2ea44f?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  </a>
+  <a href="https://github.com/Akash-0012/mckinsey-ai-market-research-engine">
+    <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
 
-The **AI Market Research & Strategy Engine** is an intelligent research platform designed to simplify and accelerate market research using AI agents.
+<p>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/LangGraph-Workflow-orange" alt="LangGraph">
+  <img src="https://img.shields.io/badge/Google_Gemini-AI-blue?logo=google" alt="Gemini">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Tavily-Web_Search-black" alt="Tavily">
+</p>
 
-Users can submit a research question along with details such as industry, geography, timeframe, and competitors. The system then plans the research, searches public sources, extracts relevant information, evaluates evidence, and generates a structured report.
+</div>
 
-The platform uses a multi-agent workflow coordinated through LangGraph to transform raw web information into organized, evidence-backed insights.
+---
 
-## 2. Business Problem
+## Overview
 
-Market research is an important part of business strategy and decision-making. However, traditional research often involves several time-consuming activities:
+AI Market Research & Strategy Engine is an AI-powered application that transforms a research question into a structured, source-backed market research report.
 
-- Searching across multiple websites and reports.
-- Collecting information from different sources.
-- Identifying reliable and relevant information.
-- Comparing market trends and competitors.
-- Organizing findings into a structured report.
-- Verifying whether conclusions are supported by evidence.
+The application combines **LangGraph, Google Gemini, Tavily Search, FastAPI, and automated PDF generation** to conduct research, extract factual claims, validate evidence, identify market insights, and generate professional research reports.
 
-These activities can require significant time and manual effort.
+The system is designed to make market research more organized, traceable, and efficient by connecting AI-generated insights with supporting evidence.
 
-The project addresses this problem by automating key stages of the research process while maintaining a focus on source transparency and evidence validation.
+> **Disclaimer:** This is an independent educational project inspired by consulting-style market research. It is not affiliated with, endorsed by, or officially connected to McKinsey & Company.
 
-## 3. Product Goal
+## Live Demo
 
-The goal is to build an AI-powered research assistant that can:
+<div align="center">
 
-- Understand a user's research objective.
-- Create a structured research plan.
-- Search relevant public information.
-- Extract important facts and supporting evidence.
-- Evaluate the quality and relevance of collected evidence.
-- Identify information gaps and refine searches.
-- Generate structured research reports.
-- Export reports as PDF documents.
-- Allow users to submit feedback for review.
+### [🚀 Launch the AI Market Research Application](https://mckinsey-research-frontend.onrender.com/)
 
-The platform is designed to support research across different industries and geographical markets.
+</div>
 
-## 4. Key Features
+The deployed frontend communicates with the FastAPI backend through its server-side `BACKEND_URL` configuration.
 
-### AI-Powered Research Planning
-Converts a research question into smaller research tasks and defines the information required.
+---
 
-### Automated Web Research
-Uses web search to discover relevant public sources, articles, company websites, and reports.
+## Table of Contents
 
-### Information Extraction
-Extracts important claims, facts, and supporting text from retrieved web pages.
+- [Overview](#overview)
+- [Live Demo](#live-demo)
+- [Key Features](#key-features)
+- [How It Works](#how-it-works)
+- [System Architecture](#system-architecture)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Installation](#installation)
+- [Environment Configuration](#environment-configuration)
+- [Running the Application](#running-the-application)
+- [Command-Line Usage](#command-line-usage)
+- [API Endpoints](#api-endpoints)
+- [Evidence Validation](#evidence-validation)
+- [Research Output](#research-output)
+- [Testing](#testing)
+- [Current Implementation Notes](#current-implementation-notes)
+- [Limitations](#limitations)
+- [Project Links](#project-links)
 
-### Evidence Validation
-Evaluates collected information based on factors such as relevance, credibility, recency, confidence, and supporting evidence.
+---
 
-### Adaptive Research Workflow
-Identifies research gaps and can refine searches to improve information coverage.
+## Key Features
 
-### Structured Research Reports
-Combines validated findings into organized reports with supporting source references.
+| Feature | Description |
+|---|---|
+| AI Research Planning | Converts research objectives into structured research tasks |
+| Web Search | Collects relevant public web sources using Tavily |
+| Information Extraction | Extracts factual claims, entities, dates, and source excerpts |
+| Evidence Validation | Evaluates relevance, credibility, support, and evidence quality |
+| Semantic Support Checking | Uses Gemini to check whether evidence supports extracted claims |
+| Market Insights | Aggregates accepted evidence into structured findings |
+| Competitor Research | Organizes competitor-related information when supported by evidence |
+| Market Analysis | Identifies suitable market-size data for analysis |
+| Automated Charts | Generates charts when suitable structured data is available |
+| AI Report Generation | Produces a structured research report with citations |
+| PDF Export | Generates downloadable PDF reports |
+| Job Persistence | Saves research artifacts for later retrieval |
+| Feedback API | Supports feedback submission for research jobs |
 
-### Data Visualization
-Generates charts when sufficient structured data is available.
+---
 
-### PDF Export
-Allows users to export generated research reports as PDF files.
+## How It Works
 
-### Research History
-Stores research jobs and generated report data for later access.
+The application follows a multi-stage AI research workflow.
 
-### User Feedback
-Provides a feedback mechanism to support human review and improve the research process.
+1. **Research Planning**  
+   Gemini converts the user's research question into research objectives, tasks, and search queries.
 
-## 5. System Architecture
+2. **Web Search**  
+   Tavily searches the public web and collects relevant sources.
 
-The application follows a multi-agent architecture. Each agent is responsible for a specific stage of the research process, while LangGraph coordinates the overall workflow.
+3. **Content Extraction**  
+   The extraction agent retrieves webpage content and extracts factual claims with supporting excerpts.
 
-### Architecture Overview
+4. **Evidence Validation**  
+   The validation process evaluates source credibility, relevance, factual support, recency, duplicates, and conflicts.
 
-```mermaid
-flowchart TD
-    A[User Research Query] --> B[Frontend]
-    B --> C[Backend API]
-    C --> D[LangGraph Workflow]
+5. **Semantic Support Check**  
+   Gemini checks whether the extracted evidence supports the corresponding claim.
 
-    D --> E[Planning Agent]
-    E --> F[Search Agent]
-    F --> G[Extraction Agent]
-    G --> H[Validation Agent]
-    H --> I{Evidence Sufficient?}
+6. **Evidence Aggregation**  
+   Accepted evidence is organized into findings, market information, competitor information, and chart-ready data.
 
-    I -->|No| F
-    I -->|Yes| J[Aggregation Agent]
+7. **Report Generation**  
+   Gemini generates a structured research report using the available validated evidence.
 
-    J --> K[Report Generation Agent]
-    K --> L[Charts and PDF Generation]
-    L --> M[Save Research Results]
-    M --> N[Display Final Report]
+8. **PDF Generation**  
+   ReportLab creates a downloadable PDF containing the research report and supporting material.
+
+9. **Persistence**  
+   Research artifacts are saved as JSON files, PDF reports, and optional database records.
+
+---
+
+## System Architecture
+
+```text
+                    USER
+                     |
+                     v
+             FRONTEND INTERFACE
+          HTML + CSS + JavaScript
+                     |
+                     v
+               EXPRESS SERVER
+                     |
+                     v
+               FASTAPI BACKEND
+                     |
+                     v
+             LANGGRAPH WORKFLOW
+                     |
+       +-------------+-------------+
+       |             |             |
+       v             v             v
+  PLANNER AGENT  SEARCH AGENT  EXTRACT AGENT
+    (Gemini)      (Tavily)      (Gemini)
+       |             |             |
+       +-------------+-------------+
+                     |
+                     v
+             EVIDENCE VALIDATION
+                     |
+                     v
+             SEMANTIC SUPPORT CHECK
+                     |
+                     v
+              EVIDENCE AGGREGATION
+                     |
+                     v
+              MARKET INSIGHTS
+                     |
+                     v
+              REPORT GENERATION
+                     |
+                     v
+               PDF GENERATION
+                     |
+                     v
+             SAVE JSON AND PDF
+                     |
+                     v
+              DISPLAY RESULTS
 ```
 
-### Main Components
+### Workflow Components
 
 | Component | Responsibility |
 |---|---|
-| Frontend | Collects research inputs and displays results |
-| Backend API | Handles requests and application logic |
-| LangGraph | Coordinates the AI research workflow |
-| AI Agents | Perform planning, searching, extraction, validation, and reporting |
-| Services | Handle LLM calls, web fetching, credibility checks, charts, and PDFs |
-| Storage | Stores research jobs, reports, and related data |
+| Planner Agent | Creates the research plan |
+| Search Agent | Finds and collects web sources |
+| Extraction Agent | Extracts claims and supporting evidence |
+| Validation Agent | Evaluates evidence quality |
+| Aggregation Agent | Builds structured findings and insights |
+| Report Agent | Generates the final research report |
+| LangGraph | Orchestrates the research workflow |
 
-## 6. AI Workflow Explanation
+---
 
-The system uses multiple specialized agents to complete the research process.
+## Technology Stack
 
-### Step 1: Research Planning
-
-The Planning Agent analyzes the user's research question and converts it into smaller research tasks.
-
-### Step 2: Web Search
-
-The Search Agent uses the Tavily Search API to find relevant public web pages and information.
-
-### Step 3: Information Extraction
-
-The Extraction Agent processes retrieved content and extracts relevant claims, facts, and supporting excerpts.
-
-### Step 4: Evidence Validation
-
-The Validation Agent evaluates extracted evidence using factors such as:
-
-- Source credibility.
-- Information relevance.
-- Recency.
-- Confidence.
-- Supporting text.
-- Consistency with the research objective.
-
-Evidence is classified into three categories:
-
-| Status | Meaning |
-|---|---|
-| Accepted | Evidence meets the validation requirements |
-| Needs Review | Evidence requires additional verification |
-| Rejected | Evidence does not meet the validation requirements |
-
-### Step 5: Research Refinement
-
-If the collected evidence is insufficient, the workflow can identify information gaps and perform additional searches.
-
-### Step 6: Information Aggregation
-
-The Aggregation Agent organizes accepted findings and combines relevant information into a structured research dataset.
-
-### Step 7: Report Generation
-
-The Report Generation Agent prepares the final report using the aggregated findings.
-
-### Step 8: Visualization and Export
-
-The system generates charts when suitable data is available and creates a PDF version of the report.
-
-### Step 9: Storage and Feedback
-
-Research results are saved for future access, and users can submit feedback for review.
-
-## 7. Tools and Technologies Used
+### AI and Research
 
 | Technology | Purpose |
 |---|---|
-| Python | Core application and AI workflow development |
-| LangGraph | Multi-agent workflow orchestration |
-| Groq API | Large Language Model inference |
-| Tavily Search API | Web search and information discovery |
-| FastAPI | Backend API development |
-| Uvicorn | ASGI server |
-| Pydantic | Data validation and structured outputs |
-| Requests | HTTP requests |
-| Trafilatura | Web page content extraction |
-| Matplotlib | Data visualization |
-| Plotly | Interactive visualizations |
-| ReportLab | PDF report generation |
-| HTML, CSS, JavaScript | Frontend development |
-| Node.js | Frontend server runtime |
-| Express.js | Frontend server and API proxy |
-| JSON / Local Files | Local data and research storage |
-| PostgreSQL | Optional database support |
-| Pytest | Testing |
+| Google Gemini API | Research planning, extraction, support checks, report generation |
+| LangGraph | Multi-stage workflow orchestration |
+| Tavily Search API | Public web search |
+| Pydantic | Structured data models and validation |
 
-## 8. Data Sources Used
+### Backend
 
-The application uses publicly accessible online information retrieved through the Tavily Search API.
-
-Potential sources include:
-
-- Public company websites.
-- Industry and market reports available online.
-- News articles.
-- Research publications.
-- Public business and industry information.
-- Other relevant publicly accessible web pages.
-
-The platform does not claim access to private company databases or proprietary market research datasets.
-
-The availability and quality of information depend on the public sources discovered during each research task.
-
-## 9. How to Run Locally
-
-### Prerequisites
-
-Make sure the following tools are installed:
-
-- Python 3.10 or later.
-- Node.js and npm.
-- Git.
-- A Groq API key.
-- A Tavily API key.
-
-### Step 1: Clone the Repository
-
-```bash
-git clone https://github.com/Akash-0012/mckinsey-ai-market-research-engine.git
-cd mckinsey-ai-market-research-engine
-```
-
-### Step 2: Create a Python Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-Activate the environment.
-
-**Windows:**
-
-```bash
-venv\Scripts\activate
-```
-
-**macOS / Linux:**
-
-```bash
-source venv/bin/activate
-```
-
-### Step 3: Install Python Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 4: Configure Environment Variables
-
-Create a `.env` file in the project root directory and add the required API keys.
-
-```env
-GROQ_API_KEY=your_groq_api_key
-GROQ_MODEL=openai/gpt-oss-120b
-
-TAVILY_API_KEY=your_tavily_api_key
-
-# Optional database configuration
-POSTGRES_URL=
-DATABASE_URL=
-SUPABASE_DB_URL=
-```
-
-Do not share your API keys or commit your `.env` file to GitHub.
-
-### Step 5: Start the Backend
-
-From the project root directory, run:
-
-```bash
-uvicorn main:app --reload --host 127.0.0.1 --port 8000
-```
-
-The backend will be available at:
-
-```text
-http://127.0.0.1:8000
-```
-
-### Step 6: Start the Frontend
-
-Open a new terminal and run:
-
-```bash
-cd Frontend
-npm install
-```
-
-Create a frontend `.env` file if required:
-
-```env
-BACKEND_URL=http://127.0.0.1:8000
-```
-
-Start the frontend:
-
-```bash
-npm start
-```
-
-The frontend will be available at:
-
-```text
-http://localhost:3000
-```
-
-### Step 7: Start Research
-
-Open the frontend in your browser, enter a research question, provide the required details, and start the research process.
-
-### Optional: Run Through the Command Line
-
-The project also provides a command-line entry point:
-
-```bash
-python langgraph_runner.py "AI market opportunities in India" --geography "India" --timeframe "2025-2030" --industry "Artificial Intelligence"
-```
-
-## 10. Environment Variables
-
-| Variable | Required | Description |
-|---|---|---|
-| `GROQ_API_KEY` | Yes | API key for Groq |
-| `GROQ_MODEL` | Recommended | Model used for LLM inference |
-| `TAVILY_API_KEY` | Yes | API key for Tavily Search |
-| `POSTGRES_URL` | Optional | PostgreSQL connection URL |
-| `DATABASE_URL` | Optional | Alternative database connection URL |
-| `SUPABASE_DB_URL` | Optional | Supabase PostgreSQL connection URL |
-| `BACKEND_URL` | Frontend configuration | Backend API base URL |
-
-Actual configuration requirements may depend on the selected storage and deployment setup.
-
-## 11. Live Demo
-
-The application can be accessed using the following link:
-
-[Open Live Application](https://mckinsey-ai-market-research-engine-beta.vercel.app/)
-
-## 12. API Documentation
-
-The backend exposes API endpoints for research management, report retrieval, PDF export, and feedback.
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/` | Backend root endpoint |
-| POST | `/api/research-jobs` | Creates a research job |
-| GET | `/api/research-jobs` | Retrieves research jobs |
-| GET | `/api/reports/{job_id}` | Retrieves a generated report |
-| GET | `/api/reports/{job_id}/pdf` | Downloads a report as PDF |
-| POST | `/api/feedback` | Submits user feedback |
-
-The frontend Express server also exposes:
-
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | `/api/research` | Handles frontend research requests |
-
-### Example Research Request
-
-**Endpoint:**
-
-```http
-POST /api/research-jobs
-```
-
-**Example JSON Body:**
-
-```json
-{
-  "question": "What are the opportunities and challenges in India's electric vehicle market?",
-  "geography": "India",
-  "timeframe": "2025-2030",
-  "industry": "Electric Vehicles",
-  "per_task": 2,
-  "extraction_workers": 2,
-  "support_workers": 2
-}
-```
-
-The backend processes the request through the research workflow and generates the corresponding research results.
-
-## 13. Evaluation Approach
-
-The system should be evaluated based on the quality, reliability, and usefulness of its research outputs.
-
-The following criteria can be used:
-
-| Evaluation Area | What to Evaluate |
+| Technology | Purpose |
 |---|---|
-| Research Planning | Whether the generated research tasks cover the user's objective |
-| Source Relevance | Whether retrieved sources are relevant to the research topic |
-| Information Extraction | Whether extracted claims accurately represent source content |
-| Evidence Validation | Whether evidence classifications are appropriate |
-| Source Traceability | Whether findings can be traced back to supporting sources |
-| Research Coverage | Whether important parts of the research question are addressed |
-| Report Quality | Whether the final report is clear, structured, and useful |
-| Error Handling | Whether the system handles API failures and insufficient evidence |
-| User Experience | Whether the research process is easy to understand and use |
+| Python | Core research pipeline |
+| FastAPI | Backend API |
+| Uvicorn | ASGI server |
+| Requests | HTTP requests |
+| Trafilatura | Webpage content extraction |
 
-### Suggested Test Scenarios
+### Data and Reporting
 
-- Research questions with sufficient public information.
-- Research topics with limited available information.
-- Conflicting information from different sources.
-- Research questions involving multiple competitors.
-- API failures and search rate limits.
-- Topics that do not require traditional market-size or competitor analysis.
+| Technology | Purpose |
+|---|---|
+| ReportLab | PDF generation |
+| Matplotlib | Chart image generation |
+| Plotly | Chart data and visualization support |
+| SQLite | Local workflow checkpointing |
+| PostgreSQL | Optional persistent job and feedback storage |
 
-No benchmark accuracy, success rate, or performance score is claimed here. These should be added after running documented evaluations.
+### Frontend
 
-## 14. Known Limitations
+| Technology | Purpose |
+|---|---|
+| Node.js | JavaScript runtime |
+| Express.js | Frontend server and API proxy |
+| HTML | Page structure |
+| CSS | Styling and layout |
+| Vanilla JavaScript | Frontend interactions |
 
-The application has some limitations:
+---
 
-- Research quality depends on the availability of public web information.
-- Some websites may block automated content retrieval.
-- AI-generated extraction and validation can contain errors.
-- Source credibility scoring is heuristic and should not be treated as a guarantee.
-- Market figures from different sources may use different methodologies, currencies, and reporting periods.
-- Charts and competitor comparisons depend on the availability of sufficient structured evidence.
-- API rate limits, network failures, and provider availability can affect research execution.
-- Local file-based storage is not designed for production-level security, backups, or multi-user access.
-- Human review is recommended before using findings for important business decisions.
-
-## 15. Individual Contribution
-
-This is an individual project developed as part of a learning and practical implementation initiative.
-
-The project involves end-to-end development, including:
-
-- Project planning and requirement analysis.
-- Application architecture design.
-- AI agent development and workflow orchestration.
-- Backend API development.
-- Frontend development and integration.
-- Web search and information extraction.
-- Evidence validation and report generation.
-- PDF export and data visualization.
-- Testing, debugging, and documentation.
-
-All major project components were developed and integrated as part of the individual project implementation.
-
-## 16. Demo Walkthrough
-
-A typical demonstration of the application follows this sequence:
-
-1. Open the live application.
-2. Enter a market research question.
-3. Select the industry, geography, and timeframe.
-4. Submit the research request.
-5. Allow the AI workflow to perform research and validate evidence.
-6. Review the generated findings and supporting sources.
-7. Explore available charts and insights.
-8. Export the final report as a PDF.
-
-## 17. Project Structure
+## Project Structure
 
 ```text
-mckinsey-ai-market-research-engine/
+AI-Market-Research-Engine/
 │
 ├── agents/
 │   ├── planner.py
@@ -483,22 +253,27 @@ mckinsey-ai-market-research-engine/
 │
 ├── workflow/
 │   ├── graph.py
-│   ├── state.py
 │   ├── db.py
-│   └── utils.py
+│   └── ...
 │
 ├── Frontend/
 │   ├── public/
 │   │   ├── index.html
 │   │   ├── css/
-│   │   │   └── style.css
-│   │   └── js/
-│   │       └── app.js
+│   │   ├── js/
+│   │   └── images/
+│   │
 │   ├── server.js
 │   └── package.json
 │
 ├── data/
+│
 ├── storage/
+│   ├── cache/
+│   ├── jobs/
+│   ├── reports/
+│   ├── charts/
+│   └── checkpoints.sqlite
 │
 ├── main.py
 ├── langgraph_runner.py
@@ -508,28 +283,344 @@ mckinsey-ai-market-research-engine/
 └── README.md
 ```
 
-*Note: The `storage/` directory may be created or populated at runtime.*
+---
 
-## 18. Future Improvements
+## Installation
 
-Potential areas for future development include:
+<details>
+<summary><strong>Step 1 — Prerequisites</strong></summary>
 
-- More advanced source credibility evaluation.
-- Improved handling of conflicting market information.
-- Better research coverage and evidence scoring.
-- More interactive charts and dashboards.
-- Advanced competitor comparison.
-- Improved report customization.
-- Production-ready database and user authentication.
-- More comprehensive automated testing.
-- Support for additional research and export formats.
+Install the following software:
 
-## 19. Project Links
+- Python 3.10 or compatible version
+- Node.js 18 or later
+- npm
+- Gemini API key
+- Tavily API key
 
-- **GitHub Repository:** [View Source Code](https://github.com/Akash-0012/mckinsey-ai-market-research-engine)
-- **Live Application:** [Open Project](https://mckinsey-ai-market-research-engine-beta.vercel.app/)
-- **Demo Video:** [Watch Project Demo](https://drive.google.com/file/d/1RqSxV6iYUBraAJwa5GuN9wQOtFiQyxYJ/view?usp=sharing)
+Optional:
+
+- PostgreSQL database
+
+</details>
+
+<details>
+<summary><strong>Step 2 — Clone the Repository</strong></summary>
+
+```bash
+git clone https://github.com/Akash-0012/mckinsey-ai-market-research-engine.git
+```
+
+Navigate into the project:
+
+```bash
+cd mckinsey-ai-market-research-engine
+```
+
+</details>
+
+<details>
+<summary><strong>Step 3 — Create a Python Virtual Environment</strong></summary>
+
+```powershell
+python -m venv .venv
+```
+
+Activate it:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Upgrade pip:
+
+```bash
+python -m pip install --upgrade pip
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+</details>
 
 ---
 
-**Developed as an independent AI-powered market research project.**
+## Environment Configuration
+
+Create a `.env` file in the project root.
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=
+
+TAVILY_API_KEY=your_tavily_api_key
+
+POSTGRES_URL=
+DATABASE_URL=
+SUPABASE_DB_URL=
+```
+
+### Environment Variables
+
+| Variable | Description |
+|---|---|
+| `GEMINI_API_KEY` | Google Gemini API key |
+| `GEMINI_MODEL` | Optional Gemini model selection |
+| `TAVILY_API_KEY` | Tavily Search API key |
+| `POSTGRES_URL` | Optional PostgreSQL connection |
+| `DATABASE_URL` | Optional database connection |
+| `SUPABASE_DB_URL` | Optional Supabase PostgreSQL connection |
+
+**Important:** Never commit your `.env` file or expose API keys publicly.
+
+The current `.env.example` still contains older Groq settings. The current Python LLM implementation uses Gemini, so configure the Gemini variables shown above.
+
+---
+
+## Running the Application
+
+### Start the Backend
+
+From the project root:
+
+```bash
+uvicorn main:app --reload --host 127.0.0.1 --port 8000
+```
+
+Backend:
+
+```text
+http://127.0.0.1:8000
+```
+
+Interactive API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+### Start the Frontend
+
+Open a second terminal:
+
+```bash
+cd Frontend
+npm install
+```
+
+Configure the backend URL:
+
+```env
+BACKEND_URL=http://127.0.0.1:8000
+```
+
+Start the frontend:
+
+```bash
+npm start
+```
+
+Open the application:
+
+```text
+http://localhost:3000
+```
+
+### Run a Research Job
+
+Use the frontend to enter a research question and submit it.
+
+The frontend sends the request to its Express API route, which forwards it to the FastAPI backend. The backend executes the LangGraph workflow and returns the generated research results.
+
+---
+
+## Command-Line Usage
+
+The research pipeline can also be executed without the frontend.
+
+```bash
+python langgraph_runner.py "AI market opportunities in India" --geography "India" --timeframe "2025-2030" --industry "Artificial Intelligence"
+```
+
+### Optional Execution Controls
+
+| Argument | Purpose |
+|---|---|
+| `--per-task` | Maximum selected sources per task |
+| `--extraction-workers` | Number of concurrent extraction workers |
+| `--support-workers` | Number of concurrent semantic support-check workers |
+
+---
+
+## API Endpoints
+
+The FastAPI backend exposes the following endpoints:
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Backend health/status |
+| POST | `/api/research-jobs` | Run a research job |
+| GET | `/api/research-jobs` | List recent research jobs |
+| GET | `/api/research-jobs/{job_id}` | Retrieve job details |
+| GET | `/api/reports/{job_id}` | Retrieve report artifacts |
+| GET | `/api/reports/{job_id}/pdf` | Download a PDF report |
+| POST | `/api/feedback` | Submit job feedback |
+
+The Express frontend provides browser-facing proxy routes, including `/api/research`, `/api/research-jobs`, report routes, PDF downloads, and feedback.
+
+---
+
+## Evidence Validation
+
+The project uses evidence validation to improve the reliability of generated research.
+
+### Evidence Categories
+
+| Status | Meaning |
+|---|---|
+| Accepted | Passed validation and can be used in findings |
+| Needs Review | Relevant but requires additional verification |
+| Rejected | Failed validation or is unsuitable for use |
+
+### Validation Considerations
+
+- Source credibility
+- Claim relevance
+- Evidence support
+- Recency
+- Corroboration
+- Duplicate claims
+- Conflicting information
+- Unsupported numerical claims
+- Geographic and timeframe consistency
+
+Semantic support-check results are cached in:
+
+```text
+storage/cache/support_check_cache.json
+```
+
+The report includes source references and an evidence appendix to help readers trace claims back to their sources.
+
+---
+
+## Research Output
+
+Each research job saves its artifacts under:
+
+```text
+storage/jobs/<job_id>/
+```
+
+Typical files:
+
+```text
+plan.json
+validated_evidence.json
+report.json
+run_summary.json
+```
+
+Generated PDF reports are stored under:
+
+```text
+storage/reports/<job_id>.pdf
+```
+
+Chart images are stored under:
+
+```text
+storage/charts/
+```
+
+The project also maintains cache files under:
+
+```text
+storage/cache/
+```
+
+PostgreSQL can optionally store job summaries, reports, and feedback. Local JSON files and SQLite checkpointing are also used.
+
+---
+
+## Testing
+
+The repository includes tests for:
+
+- Research planning
+- Evidence extraction
+- Evidence validation
+- Aggregation rules
+- Competitor aggregation
+- Chart generation
+- Source credibility
+- PDF generation
+- Generic research topics
+- LangGraph workflow
+
+Run the complete test suite:
+
+```bash
+python -m pytest
+```
+
+Run selected regression tests:
+
+```bash
+python -m pytest test_generic_topics.py test_pdf.py test_aggregate_rules.py
+```
+
+Some AI integration tests require valid API credentials and internet access.
+
+---
+
+## Current Implementation Notes
+
+- The planner uses Gemini structured output.
+- The current planner implementation limits the generated plan to 3 tasks and 2 search queries per task.
+- Tavily search uses basic search depth, up to 5 results per query, concurrent workers, and retries.
+- Extraction processes a limited number of text chunks per source to control cost and latency.
+- Market-size and competitor charts are generated only when suitable structured evidence is available.
+- The LangGraph graph contains a `refine_search` node, but the current low-evidence conditional route maps to aggregation rather than refinement.
+- PostgreSQL is optional.
+- Local JSON artifacts and SQLite checkpointing are also used.
+- The frontend is built with Express, HTML, CSS, and Vanilla JavaScript; it does not require React or Next.js.
+
+---
+
+## Limitations
+
+- Search coverage depends on Tavily and the sources available on the public web.
+- Some websites block automated retrieval or provide incomplete content.
+- AI extraction and report generation may contain errors.
+- Evidence confidence and source credibility are heuristic signals.
+- Market estimates may differ based on definitions, geography, currency, and reporting year.
+- API rate limits, network failures, and service outages may affect research generation.
+- Generated reports should be treated as research drafts and verified before important business decisions.
+
+---
+
+## Project Links
+
+<div align="center">
+
+| Resource | Link |
+|---|---|
+| Live Application | [Launch App](https://mckinsey-research-frontend.onrender.com/) |
+| GitHub Repository | [View Source Code](https://github.com/Akash-0012/mckinsey-ai-market-research-engine) |
+| Project Demo | [Watch Demo Video](https://drive.google.com/file/d/1RqSxV6iYUBraAJwa5GuN9wQOtFiQyxYJ/view?usp=sharing) |
+
+</div>
+
+---
+
+<div align="center">
+
+### Built with Python, LangGraph, Gemini, Tavily, and FastAPI
+
+**An independent AI-powered market research project**
+
+</div>

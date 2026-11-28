@@ -336,7 +336,7 @@ def extract_figures(
     if found_figs:
         print(f"[aggregate] reused {len(found_figs)} cached figure extractions")
 
-    batches = [pending[i:i + FIG_BATCH] for i in range(0, len(pending), FIG_BATCH)][:1][:1]
+    batches = [pending[i:i + FIG_BATCH] for i in range(0, len(pending), FIG_BATCH)][:2]
     cache_dirty = False
     for batch in batches:
         try:
@@ -716,10 +716,16 @@ def build_competitors(
 
     # Only call the LLM classifier on entities that meet the 2-source threshold;
     # single-source leads already go to candidate_sink as preliminary leads.
+    _STATE_OR_POLICY_RE = re.compile(
+        r"\b(?:pradesh|bengal|gujarat|maharashtra|karnataka|tamil nadu|telangana|kerala|"
+        r"punjab|haryana|rajasthan|odisha|bihar|assam|madhya pradesh|uttar pradesh|"
+        r"delhi|ncr|policy|scheme|mission|subsidy|fame|pm e-drive|state|government)\b",
+        re.I,
+    )
     two_source_groups = {
         entity: group
         for entity, group in groups.items()
-        if len({r.source_id for r in group}) >= MIN_COMPETITOR_SOURCES
+        if not _STATE_OR_POLICY_RE.search(entity)
     }
 
     categories = {}
@@ -1014,6 +1020,36 @@ def aggregate(validated, plan: Optional[Plan] = None, sources: Optional[list] = 
             charts.append(chart)
         except Exception as e:
             print(f"[aggregate] competitors failed: {type(e).__name__}: {e}")
+        if not any(c for c in charts if c) and figures:
+            num_figs = [
+                f for f in figures.values()
+                if isinstance(f.get("value"), (int, float)) and f.get("value") is not None
+            ][:6]
+            if len(num_figs) >= 3:
+                x_labels = [
+                    f"{f.get('label') or f.get('entity') or f.get('evidence_id')} ({f['year']})"
+                    if f.get("year") else str(f.get("label") or f.get("entity") or f.get("evidence_id"))
+                    for f in num_figs
+                ]
+                metric_name = num_figs[0].get("measure") or "Reported metric"
+                y_unit = (
+                    f"{num_figs[0]['currency']} {num_figs[0]['unit']}".strip()
+                    if num_figs[0].get("currency") and num_figs[0].get("unit") not in (None, "other")
+                    else (num_figs[0].get("unit") if num_figs[0].get("unit") not in (None, "other") else "Value")
+                )
+                fb_chart = make_chart(
+                    x_labels,
+                    {metric_name: [f["value"] for f in num_figs]},
+                    f"Key reported figures: {_upper_first(metric_name)}",
+                    "Source / Item",
+                    y_unit,
+                    "key_figures",
+                    job_id=job_id,
+                )
+                if fb_chart:
+                    fb_chart["section"] = "Market Insights"
+                    fb_chart["description"] = "Key numeric figures extracted from confirmed evidence."
+                    charts.append(fb_chart)
         insights["charts"] = [c for c in charts if c]
 
     with Step("writing findings"):

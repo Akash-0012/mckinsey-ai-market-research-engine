@@ -691,6 +691,15 @@ def build_competitors(
         if entity:
             groups.setdefault(entity, []).append(r)
 
+    _NON_COMP_ENTITY_RE = re.compile(
+        r"\b(?:pradesh|bengal|gujarat|maharashtra|karnataka|tamil nadu|telangana|kerala|"
+        r"punjab|haryana|rajasthan|odisha|bihar|assam|madhya pradesh|uttar pradesh|"
+        r"delhi|ncr|policy|scheme|mission|subsidy|fame|pm e-drive|state|government|"
+        r"ministry|department|authority|commission|council|institute|university)\b",
+        re.I,
+    )
+    groups = {e: g for e, g in groups.items() if not _NON_COMP_ENTITY_RE.search(e)}
+
     if candidate_sink is not None:
         for entity, group in groups.items():
             group = sorted(group, key=lambda r: -(r.confidence or 0))
@@ -1027,21 +1036,23 @@ def aggregate(validated, plan: Optional[Plan] = None, sources: Optional[list] = 
             ][:6]
             if len(num_figs) >= 3:
                 x_labels = [
-                    f"{f.get('label') or f.get('entity') or f.get('evidence_id')} ({f['year']})"
-                    if f.get("year") else str(f.get("label") or f.get("entity") or f.get("evidence_id"))
+                    f"{f.get('entity') or f.get('label') or f.get('evidence_id')} ({f['year']})"
+                    if f.get("year") else str(f.get("entity") or f.get('label') or f.get('evidence_id'))
                     for f in num_figs
                 ]
-                metric_name = num_figs[0].get("measure") or "Reported metric"
+                metric_name = num_figs[0].get("measure") or "Reported figure"
+                raw_unit = num_figs[0].get("unit")
+                cur = num_figs[0].get("currency") or ""
                 y_unit = (
-                    f"{num_figs[0]['currency']} {num_figs[0]['unit']}".strip()
-                    if num_figs[0].get("currency") and num_figs[0].get("unit") not in (None, "other")
-                    else (num_figs[0].get("unit") if num_figs[0].get("unit") not in (None, "other") else "Value")
+                    f"{cur} {raw_unit}".strip()
+                    if cur and raw_unit not in (None, "", "other")
+                    else (raw_unit if raw_unit not in (None, "", "other") else "Value")
                 )
                 fb_chart = make_chart(
                     x_labels,
                     {metric_name: [f["value"] for f in num_figs]},
                     f"Key reported figures: {_upper_first(metric_name)}",
-                    "Source / Item",
+                    "Item / Entity",
                     y_unit,
                     "key_figures",
                     job_id=job_id,

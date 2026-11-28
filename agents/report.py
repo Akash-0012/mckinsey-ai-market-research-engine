@@ -894,7 +894,11 @@ def write_report(
             for row in ins.get("competitor_table", [])
         )
         if not has_verified_competitor_rows:
-            if ins.get("competitor_candidates"):
+            valid_cands = [
+                c for c in (ins.get("competitor_candidates") or [])
+                if any(f.get("evidence_id") in alias for f in (c.get("source_claims") or []))
+            ]
+            if valid_cands:
                 contents["Competitor Analysis"] = _fallback_competitors(ins, alias, by_alias, block_trend)
             else:
                 classification_failed = any(

@@ -395,7 +395,6 @@ def _segment(name: str) -> frozenset:
 
 
 def group_measures(figures: dict) -> None:
-    # Only group measures that are actually eligible for market-size series/charts
     names = sorted({
         f["measure"]
         for f in figures.values()
@@ -723,15 +722,13 @@ def build_competitors(
                 "source_claims": source_claims,
             })
 
-    # Only call the LLM classifier on entities that meet the 2-source threshold;
-    # single-source leads already go to candidate_sink as preliminary leads.
     _STATE_OR_POLICY_RE = re.compile(
         r"\b(?:pradesh|bengal|gujarat|maharashtra|karnataka|tamil nadu|telangana|kerala|"
         r"punjab|haryana|rajasthan|odisha|bihar|assam|madhya pradesh|uttar pradesh|"
         r"delhi|ncr|policy|scheme|mission|subsidy|fame|pm e-drive|state|government)\b",
         re.I,
     )
-    two_source_groups = {
+    candidate_groups = {
         entity: group
         for entity, group in groups.items()
         if not _STATE_OR_POLICY_RE.search(entity)
@@ -739,14 +736,20 @@ def build_competitors(
 
     categories = {}
     classification_failed = False
-    if two_source_groups:
+    if candidate_groups:
         try:
-            categories = _classify_competitor_entities(two_source_groups)
+            categories = _classify_competitor_entities(candidate_groups)
         except Exception as e:
             classification_failed = True
             print(f"[aggregate] competitor classification unavailable: {type(e).__name__}")
             if warnings is not None and COMPETITOR_CLASSIFICATION_WARNING not in warnings:
                 warnings.append(COMPETITOR_CLASSIFICATION_WARNING)
+
+    two_source_groups = {
+        entity: group
+        for entity, group in candidate_groups.items()
+        if len({r.source_id for r in group if r.source_id}) >= MIN_COMPETITOR_SOURCES
+    }
 
     missing_classifications = set(two_source_groups) - set(categories)
     if missing_classifications and not classification_failed and warnings is not None:
@@ -821,6 +824,48 @@ def build_competitors(
             chart["description"] = _describe_companies(best, measure)
 
     return rows, chart
+
+
+def _normalize_fallback_entry(fig: dict) -> Optional[dict]:
+    val = fig.get("value")
+    if not isinstance(val, (int, float)) or val is None:
+        return None
+    cur = (fig.get("currency") or "").strip().upper()
+    unit = (fig.get("unit") or "").strip().lower()
+    if not unit or unit in ("other", "value"):
+        return None
+
+    if cur and unit in UNIT_TO_BILLION:
+        return {
+            "group_key": f"{cur}:billion",
+            "y_unit": f"{cur} billion",
+            "value": float(val) * UNIT_TO_BILLION[unit],
+            "measure": fig.get("measure") or "Reported figure",
+            "label": fig.get("label") or fig.get("entity") or fig.get("evidence_id"),
+            "year": fig.get("year"),
+        }
+
+    if unit == "percent":
+        return {
+            "group_key": "percent",
+            "y_unit": "%",
+            "value": float(val),
+            "measure": fig.get("measure") or "Reported share",
+            "label": fig.get("label") or fig.get("entity") or fig.get("evidence_id"),
+            "year": fig.get("year"),
+        }
+
+    if not cur and unit not in UNIT_TO_BILLION:
+        return {
+            "group_key": f"unit:{unit}",
+            "y_unit": unit,
+            "value": float(val),
+            "measure": fig.get("measure") or "Reported figure",
+            "label": fig.get("label") or fig.get("entity") or fig.get("evidence_id"),
+            "year": fig.get("year"),
+        }
+
+    return None
 
 
 def build_themes(records: list) -> list:
@@ -995,7 +1040,6 @@ def aggregate(validated, plan: Optional[Plan] = None, sources: Optional[list] = 
     geography = plan.geography if plan and plan.geography else ""
     focus = " ".join(x for x in ((plan.industry if plan else ""), question) if x)
 
-    # Run LLM stages sequentially so threads do not collide on Groq's 8K TPM cap.
     figures = {}
     with Step("reading figures"):
         try:
@@ -1030,42 +1074,47 @@ def aggregate(validated, plan: Optional[Plan] = None, sources: Optional[list] = 
         except Exception as e:
             print(f"[aggregate] competitors failed: {type(e).__name__}: {e}")
         if not any(c for c in charts if c):
-            cand_figs = [
-                f for f in (figures or {}).values()
-                if isinstance(f.get("value"), (int, float)) and f.get("value") is not None
-            ]
-            by_unit = {}
-            for f in cand_figs:
-                cur = (f.get("currency") or "").strip().upper()
-                u = (f.get("unit") or "").strip().lower()
-                ukey = f"{cur}:{u}" if cur else u
-                if not ukey or ukey in ("other", ":other", "value", ":value"):
-                    continue
-                by_unit.setdefault(ukey, []).append(f)
-            best_group = max(by_unit.values(), key=len, default=[])[:6]
-            if len(best_group) >= 2:
-                first = best_group[0]
-                cur = (first.get("currency") or "").strip().upper()
-                u = (first.get("unit") or "").strip().lower()
-                y_unit = f"{cur} {u}".strip() if cur else u
+            norm_items = []
+            for f in (figures or {}).values():
+                item = _normalize_fallback_entry(f)
+                if item is not None:
+                    norm_items.append(item)
+            by_group: dict[str, list[dict]] = {}
+            for item in norm_items:
+                by_group.setdefault(item["group_key"], []).append(item)
+
+            non_pct_groups = [grp for key, grp in by_group.items() if key != "percent" and len(grp) >= 2]
+            pct_group = by_group.get("percent", [])
+
+            chosen_group = (
+                max(non_pct_groups, key=len)[:6]
+                if non_pct_groups
+                else (pct_group[:6] if len(pct_group) >= 2 else [])
+            )
+            if len(chosen_group) >= 2:
+                first = chosen_group[0]
+                is_pct = first["group_key"] == "percent"
                 x_labels = [
-                    f"{f.get('label') or f.get('entity') or f.get('evidence_id')} ({f['year']})"
-                    if f.get("year") else str(f.get("label") or f.get("entity") or f.get("evidence_id"))
-                    for f in best_group
+                    f"{item['label']} ({item['year']})" if item.get("year") else str(item["label"])
+                    for item in chosen_group
                 ]
-                metric_name = first.get("measure") or "Reported figure"
+                metric_name = first["measure"]
                 fb_chart = make_chart(
                     x_labels,
-                    {metric_name: [f["value"] for f in best_group]},
-                    f"Key reported figures: {_upper_first(metric_name)}",
+                    {metric_name: [round(item["value"], 4) if not is_pct else item["value"] for item in chosen_group]},
+                    f"{'Share / metric breakdown' if is_pct else 'Key reported figures'}: {_upper_first(metric_name)}",
                     "Source / Item",
-                    y_unit,
-                    "key_figures",
+                    first["y_unit"],
+                    "share_breakdown" if is_pct else "key_figures",
                     job_id=job_id,
                 )
                 if fb_chart:
                     fb_chart["section"] = "Market Insights"
-                    fb_chart["description"] = f"Comparable {y_unit} figures from confirmed evidence."
+                    fb_chart["description"] = (
+                        "Reported percentage/share figures from confirmed evidence."
+                        if is_pct
+                        else f"Normalized {first['y_unit']} figures from confirmed evidence."
+                    )
                     charts.append(fb_chart)
         insights["charts"] = [c for c in charts if c]
 

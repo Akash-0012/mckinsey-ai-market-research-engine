@@ -13,7 +13,7 @@ from typing import Optional
 from pydantic import BaseModel
 
 from agents.aggregate import Step, _records, aggregate, select_evidence
-from agents.validate import _plain_numbers, _unreliable_date_sources, numbers_supported, summarize, coverage
+from agents.validate import _plain_numbers, _unreliable_date_sources, coverage, numbers_supported, summarize
 from schemas import AppendixRow, Plan, Report, ReportChart, ReportSection, Source, ValidatedEvidence
 from services.credibility import assess
 from services.pdf import make_pdf
@@ -433,6 +433,28 @@ def _fallback_competitors(ins, alias, by_alias, block_trend=False):
             + " Verify these organizations across independent sources before making competitive comparisons."
         )
     return "No company product or service claims were confirmed from the accepted evidence. This does not mean that competitors do not exist."
+
+
+def _tiered_context_lines(pool_records: list, by_alias: dict, block_trend: bool, topics: tuple, limit: int = 3) -> list:
+    """Tiered fallback context for sparse sections using only accepted, cited pool claims."""
+    id_to_alias = {record.evidence_id: cite for cite, record in by_alias.items()}
+    lines = []
+    seen = set()
+    ranked = sorted(
+        (r for r in pool_records if r.status == "accepted" and r.evidence_id in id_to_alias and r.topic in topics),
+        key=lambda r: -(r.confidence or 0),
+    )
+    for rec in ranked:
+        key = re.sub(r"\W+", " ", rec.claim.lower()).strip()
+        if key in seen:
+            continue
+        cleaned = clean_text(_attach_citations(rec.claim, [rec.evidence_id], id_to_alias), by_alias, block_trend)
+        if cleaned:
+            seen.add(key)
+            lines.append("\u2022 " + cleaned)
+            if len(lines) >= limit:
+                break
+    return lines
 
 
 def _recommendations_from_insights(ins, alias, by_alias, pool_records, block_trend=False):
@@ -925,12 +947,20 @@ def write_report(
                         )
                     else:
                         market = f"the {plan.industry} market" if plan and plan.industry else "this market"
+                        tier_lines = _tiered_context_lines(
+                            pool, by_alias, block_trend,
+                            ("growth", "policy", "technology", "infrastructure", "market size", "other"),
+                            limit=2,
+                        )
+                        base_note = (
+                            f"The accepted evidence does not identify enough verified companies providing "
+                            f"products or services in {market} to support a company-level competitor comparison. "
+                            "Funding and investor activity may provide market context, but do not establish that "
+                            "an organisation is a competitor."
+                        )
                         contents["Competitor Analysis"] = (
-                        f"The accepted evidence does not identify enough verified companies providing "
-                        f"products or services in {market} to support a company-level competitor comparison. "
-                        "Funding and investor activity may provide market context, but do not establish that "
-                        "an organisation is a competitor."
-                    )
+                            base_note + ("\nAdjacent market context from confirmed evidence:\n" + "\n".join(tier_lines) if tier_lines else "")
+                        )
 
     opp = ins.get("opportunities", [])
     risks = ins.get("risks", [])
@@ -941,8 +971,18 @@ def write_report(
         parts.append("Risks:\n" + _bullets(risks, by_alias, block_trend))
     if ins.get("findings_unavailable") or (written is None and not parts):
         contents["Opportunities and Risks"] = UNAVAILABLE
+    elif parts:
+        contents["Opportunities and Risks"] = "\n".join(parts)
     else:
-        contents["Opportunities and Risks"] = "\n".join(parts) or "The confirmed evidence does not support specific opportunities or risks."
+        tier_lines = _tiered_context_lines(
+            pool, by_alias, block_trend,
+            ("growth", "policy", "technology", "infrastructure", "market size", "other"),
+            limit=3,
+        )
+        contents["Opportunities and Risks"] = (
+            "The confirmed evidence does not support dedicated opportunity or risk items. "
+            + ("Supporting context from confirmed evidence:\n" + "\n".join(tier_lines) if tier_lines else "")
+        ).strip()
 
     raw_recommendations = written.recommendations if written else []
     model_recommendations = []
@@ -1099,4 +1139,3 @@ def write_report(
             )
 
     return report
-
